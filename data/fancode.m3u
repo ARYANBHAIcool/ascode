@@ -1,19 +1,13 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 11/28/2026, 7:11:42 PM IST
+# Verified: 11/29/2026, 12:32:53 AM IST
 
-#EXTINF:-1 tvg-id="4251151" tvg-name="Brescia Lions Vs Rome Gladiators [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Brescia-Lions-vs-Rome-Gladiators_web.png" tvg-language="English" group-title="Cricket",ENG | Brescia Lions Vs Rome Gladiators [English]
-https://in-mc-vod.fancode.com/mumbai/4251151_english_hls_acdf23ee4415372_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251057" tvg-name="Mi Emirates Vs Desert Vipers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251057_53162_MIE_DV_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Mi Emirates Vs Desert Vipers [English]
-https://in-mc-vod.fancode.com/mumbai/4251057_english_hls_532c94c02873604_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250913" tvg-name="Sohar Smashers Women Vs Ghubra Giants Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Sohar Smashers Women Vs Ghubra Giants Women [English]
-https://in-mc-vod.fancode.com/mumbai/4250913_english_hls_5dc23e5c3848724_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250971" tvg-name="Al Hazem Fc Vs Al Nassr Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250971_53025_HAZ_ANF_FC-App_1795077051519.png" tvg-language="English" group-title="Football",ENG | Al Hazem Fc Vs Al Nassr Fc [English]
-https://in-mc-vod.fancode.com/mumbai/4250971_english_hls_3f6d3e461972940_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250017" tvg-name="Preston North End F.c. Vs Norwich City F.c. [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250017_52993_PST_NOR_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Preston North End F.c. Vs Norwich City F.c. [English]
-https://in-mc-vod.fancode.com/mumbai/4250017_english_hls_0f3078357e4413_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4247698" tvg-name="[DRM] ENG | Real Betis Vs Rayo Vallecano [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247698_53004_RB_RVL_FC-Web.png" tvg-language="English" group-title="Football",ENG | [DRM] ENG | Real Betis Vs Rayo Vallecano [English]
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247698_english_924643/ad-drm-h264/master.mpd
-#EXTINF:-1 tvg-id="4250888" tvg-name="Day 3 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg" tvg-language="English" group-title="Golf",ENG | Day 3 [English]
-https://in-mc-vod.fancode.com/mumbai/4250888_english_hls_2b8e33f44e79993_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251058" tvg-name="Gulf Giants Vs Dubai Capitals [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251058_53162_GG_DC_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Gulf Giants Vs Dubai Capitals [English]
+https://in-mc-vod.fancode.com/mumbai/4251058_english_hls_eefd7de0ee19658_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250973" tvg-name="Al Ahli Saudi Fc Vs Al Taawoun Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250973_53025_AAS_ALTW_FC-App_1795077051519.png" tvg-language="English" group-title="Football",ENG | Al Ahli Saudi Fc Vs Al Taawoun Fc [English]
+https://in-mc-vod.fancode.com/mumbai/4250973_english_hls_357cacc57522237_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251118" tvg-name="Eibar Vs Burgos Cf [English]" tvg-logo="https://images.fancode.com/aig/match/v1795678540540/4251118_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Eibar Vs Burgos Cf [English]
+https://in-mc-vod.fancode.com/mumbai/4251118_english_hls_b52a318e9f33808_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="139525" tvg-name="Qualifying [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-QATAR_fc-web_1795503370459.jpg" tvg-language="English" group-title="Formula 1",ENG | Qualifying [English]
+https://in-mc-flive.fancode.com/mumbai/139525_english_dash_36747_1drmta-di_h264/index.mpd
