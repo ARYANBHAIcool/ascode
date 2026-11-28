@@ -560,14 +560,21 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
                         video.play().catch(function(){});
                         buildShakaQMenu(targetRes);
                     }).catch(function(err) {
-                        console.error("Shaka load error:", err);
+                        console.error("Shaka load error:", err && err.code ? ("Code " + err.code) : err);
+                        if (err && err.category === 6) {
+                            hideLoading();
+                            qMenu.innerHTML = '<div class="q-item active">DRM</div>';
+                            showError("This DRM-protected stream requires a license key not provided by the upstream feed.", true);
+                            return;
+                        }
                         if (currentProxyIdx < PROXIES.length - 1) {
                             currentProxyIdx++;
                             proxiedMpd = toProxiedUrl(cleanMpd, currentProxyIdx);
                             loadMpd();
                         } else {
                             hideLoading();
-                            showError("Stream unavailable or blocked by upstream CDN.");
+                            qMenu.innerHTML = '<div class="q-item active">Auto</div>';
+                            showError("Stream unavailable or blocked by upstream CDN.", true);
                         }
                     });
                 }
@@ -577,13 +584,18 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
                 shakaInstance.addEventListener("error", function(ev) {
                     var err = ev.detail;
                     if (err && err.severity === shaka.util.Error.Severity.RECOVERABLE) return;
+                    if (err && err.category === 6) {
+                        hideLoading();
+                        showError("This DRM-protected stream requires a license key not provided by the upstream feed.", true);
+                        return;
+                    }
                     if (drmRetryCount < 2) {
                         drmRetryCount++;
                         showError("Playback interrupted – retrying...");
                         setTimeout(function(){ if (shakaInstance) loadMpd(); }, 3000);
                     } else {
                         hideLoading();
-                        showError("Stream unavailable or blocked by upstream CDN.");
+                        showError("Stream unavailable or blocked by upstream CDN.", true);
                     }
                 });
             }).catch(function(e) {
