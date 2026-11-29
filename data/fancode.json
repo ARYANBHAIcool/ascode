@@ -3,34 +3,14 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "11/29/2026, 10:23:54 PM IST",
+  "last_updated": "11/30/2026, 12:24:55 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 41,
-  "live_matches": 9,
+  "total_matches": 39,
+  "live_matches": 3,
   "matches": [
-    {
-      "match_id": 4247706,
-      "title": "RC Celta vs Villarreal CF (LALIGA 2026-27)",
-      "match_name": "RC Celta vs Villarreal CF",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247706_53004_CEV_VIL_FC-Web_1792660540636.png",
-      "event_category": "Football",
-      "event_name": "LALIGA 2026-27",
-      "language": "English",
-      "startTime": "11:00:00 PM 29-11-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
     {
       "match_id": 4247701,
       "title": "Real Sociedad vs Sevilla FC (LALIGA 2026-27)",
@@ -92,14 +72,14 @@
       }
     },
     {
-      "match_id": 4250616,
-      "title": "BOS vs NY vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "BOS vs NY",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/5_web.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
+      "match_id": 4247700,
+      "title": "RCD Espanyol vs Getafe CF (LALIGA 2026-27)",
+      "match_name": "RCD Espanyol vs Getafe CF",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247700_53004_ESL_GEF_FC-Web.png",
+      "event_category": "Football",
+      "event_name": "LALIGA 2026-27",
       "language": "English",
-      "startTime": "11:30:00 PM 29-11-2026",
+      "startTime": "01:30:00 AM 01-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -120,26 +100,6 @@
       "event_name": "WTGL 2026",
       "language": "English",
       "startTime": "02:00:00 AM 30-11-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4247700,
-      "title": "RCD Espanyol vs Getafe CF (LALIGA 2026-27)",
-      "match_name": "RCD Espanyol vs Getafe CF",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247700_53004_ESL_GEF_FC-Web.png",
-      "event_category": "Football",
-      "event_name": "LALIGA 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 AM 01-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -652,13 +612,133 @@
       }
     },
     {
+      "match_id": 4249678,
+      "title": "Victoria vs Queensland (Sheffield Shield, 2026/27)",
+      "match_name": "Victoria vs Queensland",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg",
+      "event_category": "Cricket",
+      "event_name": "Sheffield Shield, 2026/27",
+      "language": "English",
+      "startTime": "05:00:00 AM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249679,
+      "title": "South Australia vs Tasmania (Sheffield Shield, 2026/27)",
+      "match_name": "South Australia vs Tasmania",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+      "event_category": "Cricket",
+      "event_name": "Sheffield Shield, 2026/27",
+      "language": "English",
+      "startTime": "05:30:00 AM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4250428,
+      "title": "Perth Scorchers Women vs TBC (Women's Big Bash League, 2026)",
+      "match_name": "Perth Scorchers Women vs TBC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "event_category": "Cricket",
+      "event_name": "Women's Big Bash League, 2026",
+      "language": "English",
+      "startTime": "01:40:00 PM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249043,
+      "title": "Lion City Sailors vs Tai Po FC (AFC Champions League Two 2026-27)",
+      "match_name": "Lion City Sailors vs Tai Po FC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249043_53057_LIO_WTP_fc-web_1789025066745.jpg",
+      "event_category": "Football",
+      "event_name": "AFC Champions League Two 2026-27",
+      "language": "English",
+      "startTime": "03:30:00 PM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249044,
+      "title": "Adelaide United vs BG Pathum United (AFC Champions League Two 2026-27)",
+      "match_name": "Adelaide United vs BG Pathum United",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249044_53057_ADL_PNU_fc-web_1789025065771.jpg",
+      "event_category": "Football",
+      "event_name": "AFC Champions League Two 2026-27",
+      "language": "English",
+      "startTime": "03:30:00 PM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249045,
+      "title": "Machida Zelvia vs Tampines Rovers FC (AFC Champions League Two 2026-27)",
+      "match_name": "Machida Zelvia vs Tampines Rovers FC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249045_53057_MZ_TAM_fc-web_1789025065549.jpg",
+      "event_category": "Football",
+      "event_name": "AFC Champions League Two 2026-27",
+      "language": "English",
+      "startTime": "03:30:00 PM 03-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": "4251060",
       "match_name": "Desert Vipers Vs Gulf Giants [English]",
       "title": "Desert Vipers Vs Gulf Giants [English]",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "streams": {
@@ -686,203 +766,13 @@
       }
     },
     {
-      "match_id": "4250915",
-      "match_name": "Muscat Shaheens  Women Vs Danube Titans  Women [English]",
-      "title": "Muscat Shaheens  Women Vs Danube Titans  Women [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250915_english_hls_d6819fddee35729_1ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "match_id": "4251119",
-      "match_name": "Rcd Mallorca Vs Castellón [English]",
-      "title": "Rcd Mallorca Vs Castellón [English]",
-      "src": "https://images.fancode.com/aig/match/v1795678540543/4251119_CASACARDS_SPORTY_APP.png",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4251119_english_hls_8f0fe4eb1679833_1ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "match_id": "4250889",
-      "match_name": "Day 4 [English]",
-      "title": "Day 4 [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Andalucia-Costa-Del-Sol-Open-De-Espana_1080_x_810.jpg",
-      "language": "English",
-      "event_category": "Golf",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/1080p.m3u8",
-        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/index.m3u8",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/240p.m3u8",
-            "360p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/360p.m3u8",
-            "480p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/480p.m3u8",
-            "540p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/540p.m3u8",
-            "720p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/720p.m3u8",
-            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250889_english_hls_c3220f3f8e95199_1ta-di_h264/1080p.m3u8"
-          },
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
-      "match_id": "139526_tam",
-      "match_name": "Race [Tamil]",
-      "title": "Race [Tamil]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-QATAR_fc-web_1795503370459.jpg",
-      "language": "Tamil",
-      "event_category": "Formula 1",
-      "kid": "a9ebe62295ff41e48c34e1ed0f2aed52",
-      "key": "e6d986736929da7b9a3773b86e5336ed",
-      "stream_url": "https://in-mc-flive.fancode.com/mumbai/139526_tamil_dash_18197_1drmta-di_h264/index.mpd",
-      "STREAMING_CDN": {
-        "is_drm": true,
-        "Primary_Playback_URL": "https://in-mc-flive.fancode.com/mumbai/139526_tamil_dash_18197_1drmta-di_h264/index.mpd",
-        "drm": {
-          "clearkey": "a9ebe62295ff41e48c34e1ed0f2aed52:e6d986736929da7b9a3773b86e5336ed"
-        }
-      },
-      "status": "LIVE",
-      "startTime": "Live Now"
-    },
-    {
-      "match_id": "139526_hin",
-      "match_name": "Race [Hindi]",
-      "title": "Race [Hindi]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-QATAR_fc-web_1795503370459.jpg",
-      "language": "Hindi",
-      "event_category": "Formula 1",
-      "kid": "cd9306c5b4ee48058b9ceca95c687662",
-      "key": "86b6cdda7db22c8ccd983d31df503d94",
-      "stream_url": "https://in-mc-flive.fancode.com/mumbai/139526_hindi_dash_43227_1drmta-di_h264/index.mpd",
-      "STREAMING_CDN": {
-        "is_drm": true,
-        "Primary_Playback_URL": "https://in-mc-flive.fancode.com/mumbai/139526_hindi_dash_43227_1drmta-di_h264/index.mpd",
-        "drm": {
-          "clearkey": "cd9306c5b4ee48058b9ceca95c687662:86b6cdda7db22c8ccd983d31df503d94"
-        }
-      },
-      "status": "LIVE",
-      "startTime": "Live Now"
-    },
-    {
-      "match_id": "139526",
-      "match_name": "Race [English]",
-      "title": "Race [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-QATAR_fc-web_1795503370459.jpg",
-      "language": "English",
-      "event_category": "Formula 1",
-      "kid": "3fd060e405d44388bb2790bec8c1011d",
-      "key": "3da6e788a84a6de0098347eb11f0371a",
-      "stream_url": "https://in-mc-flive.fancode.com/mumbai/139526_english_dash_32206_1drmta-di_h264/index.mpd",
-      "STREAMING_CDN": {
-        "is_drm": true,
-        "Primary_Playback_URL": "https://in-mc-flive.fancode.com/mumbai/139526_english_dash_32206_1drmta-di_h264/index.mpd",
-        "drm": {
-          "clearkey": "3fd060e405d44388bb2790bec8c1011d:3da6e788a84a6de0098347eb11f0371a"
-        }
-      },
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/139526_english_dash_32206_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/139526_english_dash_32206_1drmta-di_h264/index.mpd",
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": null,
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        },
-        "HINDI": {
-          "streams": null,
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        },
-        "TAMIL": {
-          "streams": null,
-          "cookie": null,
-          "expires": null,
-          "expire_date": null
-        }
-      }
-    },
-    {
       "match_id": "4251311",
       "match_name": "Fim Awards Ceremony [English]",
       "title": "Fim Awards Ceremony [English]",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg",
       "language": "English",
       "event_category": "Motogp",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "streams": {
@@ -910,27 +800,18 @@
       }
     },
     {
-      "match_id": "4251202",
-      "match_name": "F1 Kids 2026 [English]",
-      "title": "F1 Kids 2026 [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1_Kids_China_GP_web_1777734590623.jpg",
+      "match_id": "4250616",
+      "match_name": "Bos Vs Ny [English]",
+      "title": "Bos Vs Ny [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/5_web.png",
       "language": "English",
-      "event_category": "Motorsports",
-      "kid": "a0e81410d53a4e03b78ea98d9f6f2a22",
-      "key": "fcd2221ed797e7e56a0b4b30471638c5",
-      "stream_url": "https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd",
-      "STREAMING_CDN": {
-        "is_drm": true,
-        "Primary_Playback_URL": "https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd",
-        "drm": {
-          "clearkey": "a0e81410d53a4e03b78ea98d9f6f2a22:fcd2221ed797e7e56a0b4b30471638c5"
-        }
-      },
+      "event_category": "Golf",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "streams": {
-        "primary": "https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd",
-        "fancode_cdn": "https://in-mc-flive.fancode.com/mumbai/4251202_english_dash_9311_1drmta-di_h264/index.mpd",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/1080p.m3u8",
+        "fancode_cdn": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/index.m3u8",
         "fancode_bd_cdn": null,
         "fancode_np_cdn": null,
         "fancode_lk_cdn": null,
@@ -938,7 +819,14 @@
       },
       "auto_streams": {
         "ENGLISH": {
-          "streams": null,
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/1080p.m3u8"
+          },
           "cookie": null,
           "expires": null,
           "expire_date": null
