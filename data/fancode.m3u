@@ -1,9 +1,13 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 11/29/2026, 1:25:57 PM IST
+# Verified: 11/29/2026, 4:18:50 PM IST
 
-#EXTINF:-1 tvg-id="4250426" tvg-name="Adelaide Strikers Women Vs Hobart Hurricanes Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250426_53125_AS-W_HB-W_fc-web_1793352701264.jpg" tvg-language="English" group-title="Cricket",ENG | Adelaide Strikers Women Vs Hobart Hurricanes Women [English]
-https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250958" tvg-name="South Asia Vs Sub Saharan Africa [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Test_Twenty_2026FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Asia Vs Sub Saharan Africa [English]
-https://in-mc-vod.fancode.com/mumbai/4250958_english_hls_4d16b10aff76633_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250646" tvg-name="England Vs Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/wevb.png" tvg-language="English" group-title="Cricket",ENG | England Vs Australia [English]
+https://in-mc-vod.fancode.com/mumbai/4250646_english_hls_8d86f1035015061_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251059" tvg-name="Abu Dhabi Knight Riders Vs Sharjah Warriorz [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251059_53162_ADKR_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Abu Dhabi Knight Riders Vs Sharjah Warriorz [English]
+https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251089" tvg-name="Yalla Shabab Giants Vs Royal Oman Stallions [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251089_53163_ROS_MAT_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Yalla Shabab Giants Vs Royal Oman Stallions [English]
+https://in-mc-vod.fancode.com/mumbai/4251089_english_hls_294d9020d065283_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="139989" tvg-name="Race Day [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="Motogp",ENG | Race Day [English]
+https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/index.m3u8
