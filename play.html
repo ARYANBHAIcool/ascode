@@ -2,109 +2,149 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
     <meta name="referrer" content="no-referrer">
     <title>⚡ AryanStreams Player • FanCode Pro</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-        html, body { width:100%; height:100%; background:#000; overflow:hidden; font-family:'Inter',sans-serif; user-select:none; -webkit-user-select:none; }
-        .player-shell { position:absolute; inset:0; background:#000; }
+        html, body { width:100%; height:100%; height:100dvh; background:#000; overflow:hidden; font-family:'Inter',sans-serif; user-select:none; -webkit-user-select:none; }
+        .player-shell { position:fixed; inset:0; width:100%; height:100%; background:#000; }
         .video-area { position:absolute; inset:0; background:#000; cursor:pointer; -webkit-tap-highlight-color:transparent; outline:none; }
         #video { position:absolute; inset:0; width:100%!important; height:100%!important; object-fit:contain; background:#000; display:block; outline:none; }
         button:focus, a:focus, #video:focus { outline:none; }
 
-        #back-btn {
-            position:fixed; top:14px; left:14px; z-index:9999;
-            background:rgba(0,0,0,0.55); border:1px solid rgba(255,255,255,0.12);
-            color:rgba(255,255,255,0.9); padding:7px 15px; border-radius:8px;
-            font-size:12px; font-weight:700; cursor:pointer; text-decoration:none;
-            backdrop-filter:blur(8px); transition:0.2s;
+        /* Top bar */
+        .top-bar {
+            position:absolute; top:max(12px, env(safe-area-inset-top)); left:max(12px, env(safe-area-inset-left)); right:max(12px, env(safe-area-inset-right));
+            z-index:30; display:flex; align-items:center; justify-content:space-between; gap:8px; pointer-events:none;
+            transition:opacity 0.3s, transform 0.3s;
         }
-        #back-btn:hover { background:rgba(0,0,0,0.8); }
+        .hide-controls .top-bar { opacity:0; transform:translateY(-12px); }
+        .top-left { display:flex; align-items:center; gap:8px; pointer-events:auto; min-width:0; }
+        .top-pill {
+            background:rgba(18,18,22,0.72); border:1px solid rgba(255,255,255,0.14);
+            color:rgba(255,255,255,0.92); padding:7px 12px; border-radius:10px;
+            font-size:12px; font-weight:700; cursor:pointer; text-decoration:none;
+            backdrop-filter:blur(12px); transition:background 0.15s; touch-action:manipulation;
+            display:inline-flex; align-items:center; gap:6px; white-space:nowrap;
+        }
+        .top-pill:hover { background:rgba(30,30,36,0.9); color:#fff; }
+        #top-lang-bar { pointer-events:auto; background:rgba(18,18,22,0.78); border:1px solid rgba(255,255,255,0.14); padding:4px 8px; border-radius:10px; backdrop-filter:blur(12px); display:none; align-items:center; gap:6px; }
+
+        /* Unmute pill */
+        #unmute-pill {
+            position:absolute; top:max(58px, calc(env(safe-area-inset-top) + 46px)); left:50%; transform:translateX(-50%);
+            z-index:35; background:rgba(239,68,68,0.92); color:#fff; border:1px solid rgba(255,255,255,0.22);
+            padding:8px 16px; border-radius:999px; font-size:12px; font-weight:800; cursor:pointer;
+            box-shadow:0 6px 24px rgba(0,0,0,0.45); backdrop-filter:blur(10px);
+            display:none; align-items:center; gap:6px; touch-action:manipulation; transition:transform 0.15s, opacity 0.2s;
+        }
+        #unmute-pill:active { transform:translateX(-50%) scale(0.95); }
 
         /* Bottom bar */
         .bottom-bar {
-            position:absolute; bottom:16px; left:50%; transform:translateX(-50%);
-            z-index:30; width:calc(100% - 28px); max-width:860px;
-            display:flex; flex-direction:column; gap:8px;
-            transition:opacity 0.4s, transform 0.4s;
+            position:absolute; bottom:max(14px, env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
+            z-index:30; width:calc(100% - max(24px, env(safe-area-inset-left) + env(safe-area-inset-right))); max-width:860px;
+            display:flex; flex-direction:column; gap:6px;
+            transition:opacity 0.3s, transform 0.3s;
         }
         .hide-controls .bottom-bar { opacity:0; transform:translateX(-50%) translateY(16px); pointer-events:none; }
 
         /* Progress */
-        .progress-track { width:100%; height:20px; display:flex; align-items:center; cursor:pointer; padding:6px 0; }
-        .progress-rail { width:100%; height:3px; background:rgba(255,255,255,0.2); border-radius:99px; position:relative; transition:height 0.12s; }
+        .progress-track { width:100%; height:20px; display:flex; align-items:center; cursor:pointer; padding:6px 0; touch-action:none; }
+        .progress-rail { width:100%; height:3px; background:rgba(255,255,255,0.22); border-radius:99px; position:relative; transition:height 0.12s; }
         .progress-track:hover .progress-rail { height:5px; }
-        .progress-filled { position:absolute; left:0; top:0; height:100%; background:#fff; border-radius:99px; pointer-events:none; }
+        .progress-filled { position:absolute; left:0; top:0; height:100%; background:#ef4444; border-radius:99px; pointer-events:none; }
         .progress-thumb { position:absolute; top:50%; width:12px; height:12px; background:#fff; border-radius:50%; transform:translate(-50%,-50%) scale(0); pointer-events:none; box-shadow:0 2px 8px rgba(0,0,0,0.4); transition:transform 0.12s; }
         .progress-track:hover .progress-thumb { transform:translate(-50%,-50%) scale(1); }
 
         /* Controls pill */
         .pill-bar {
-            width:100%; background:rgba(28,28,32,0.85); backdrop-filter:blur(40px) saturate(180%);
-            border:1px solid rgba(255,255,255,0.08); border-radius:22px;
-            padding:6px 10px; display:flex; align-items:center; gap:3px;
-            box-shadow:0 8px 32px rgba(0,0,0,0.4);
+            width:100%; background:rgba(22,22,26,0.88); backdrop-filter:blur(32px) saturate(180%);
+            border:1px solid rgba(255,255,255,0.1); border-radius:20px;
+            padding:6px 10px; display:flex; align-items:center; gap:4px;
+            box-shadow:0 8px 32px rgba(0,0,0,0.45);
         }
-        .ctrl-btn { background:none; border:none; width:38px; height:38px; display:grid; place-items:center; cursor:pointer; color:rgba(255,255,255,0.9); border-radius:50%; transition:all 0.12s; }
-        .ctrl-btn:hover { background:rgba(255,255,255,0.1); }
-        .ctrl-btn:active { transform:scale(0.9); }
-        .ctrl-btn svg { width:20px; height:20px; }
-        .time-label { font-size:11px; font-weight:600; color:rgba(255,255,255,0.65); font-variant-numeric:tabular-nums; padding:0 6px; user-select:none; }
+        .ctrl-btn { background:none; border:none; min-width:38px; height:38px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer; color:rgba(255,255,255,0.92); border-radius:12px; transition:background 0.12s, transform 0.1s; touch-action:manipulation; }
+        .ctrl-btn:hover { background:rgba(255,255,255,0.12); }
+        .ctrl-btn:active { transform:scale(0.92); }
+        .ctrl-btn svg { width:20px; height:20px; pointer-events:none; }
+        .q-pill-btn { padding:0 10px; gap:5px; background:rgba(255,255,255,0.08); font-size:11px; font-weight:700; }
+        .live-pill {
+            display:inline-flex; align-items:center; gap:5px; border:none; cursor:pointer;
+            background:rgba(239,68,68,0.18); color:#fca5a5; border-radius:8px; padding:4px 8px;
+            font-size:10px; font-weight:800; letter-spacing:0.04em; touch-action:manipulation; transition:background 0.15s;
+        }
+        .live-pill:hover { background:rgba(239,68,68,0.35); color:#fff; }
+        .live-dot { width:6px; height:6px; border-radius:50%; background:#ef4444; }
+        .time-label { font-size:11px; font-weight:600; color:rgba(255,255,255,0.72); font-variant-numeric:tabular-nums; padding:0 4px; user-select:none; }
         .spacer { flex:1; }
 
         /* Quality menu */
         .menu-wrap { position:relative; }
         .quality-popup {
             position:absolute; bottom:calc(100% + 10px); right:0;
-            background:rgba(28,28,32,0.95); backdrop-filter:blur(40px);
-            border:1px solid rgba(255,255,255,0.08); border-radius:16px;
-            padding:5px; min-width:110px; z-index:40;
-            box-shadow:0 12px 40px rgba(0,0,0,0.5);
-            transform-origin:bottom right; transition:all 0.2s;
-            opacity:0; pointer-events:none; transform:scale(0.85);
+            background:rgba(24,24,28,0.96); backdrop-filter:blur(40px);
+            border:1px solid rgba(255,255,255,0.12); border-radius:14px;
+            padding:5px; min-width:115px; z-index:40;
+            box-shadow:0 12px 40px rgba(0,0,0,0.55);
+            transform-origin:bottom right; transition:all 0.18s;
+            opacity:0; pointer-events:none; transform:scale(0.9);
         }
         .quality-popup.open { opacity:1; pointer-events:auto; transform:scale(1); }
         .q-item {
             padding:9px 14px; border-radius:10px; cursor:pointer; font-size:13px; font-weight:600;
-            color:rgba(255,255,255,0.55); transition:all 0.1s; display:flex; align-items:center; justify-content:space-between;
+            color:rgba(255,255,255,0.65); transition:all 0.1s; display:flex; align-items:center; justify-content:space-between; touch-action:manipulation;
         }
         .q-item:hover { background:rgba(255,255,255,0.08); color:#fff; }
-        .q-item.active { color:#fff; background:rgba(255,255,255,0.08); }
-        .q-item.active::after { content:'✓'; font-size:13px; margin-left:6px; }
+        .q-item.active { color:#fff; background:rgba(239,68,68,0.18); }
+        .q-item.active::after { content:'✓'; font-size:13px; margin-left:6px; color:#ef4444; }
 
         /* Center flash */
         .center-flash { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; z-index:15; pointer-events:none; opacity:0; transition:opacity 0.2s; }
         .center-flash.show { opacity:1; }
-        .center-circle { width:66px; height:66px; background:rgba(0,0,0,0.4); backdrop-filter:blur(16px); border-radius:50%; display:grid; place-items:center; transform:scale(0.6); transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+        .center-circle { width:64px; height:64px; background:rgba(0,0,0,0.5); backdrop-filter:blur(16px); border-radius:50%; display:grid; place-items:center; transform:scale(0.75); transition:transform 0.25s cubic-bezier(0.34,1.56,0.64,1); }
         .center-flash.show .center-circle { transform:scale(1); }
         .center-circle svg { width:28px; height:28px; color:#fff; }
 
         /* Loading */
         #loading { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:#000; z-index:100; transition:opacity 0.3s; }
         #loading.hidden { opacity:0; pointer-events:none; }
-        .spinner { width:40px; height:40px; border:3px solid rgba(255,255,255,0.1); border-top-color:#6366f1; border-radius:50%; animation:spin 0.8s linear infinite; }
+        .spinner { width:40px; height:40px; border:3px solid rgba(255,255,255,0.1); border-top-color:#ef4444; border-radius:50%; animation:spin 0.8s linear infinite; }
         @keyframes spin { to{transform:rotate(360deg)} }
-        #error-msg { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:rgba(239,68,68,0.9); color:#fff; padding:7px 16px; border-radius:8px; font-size:12px; display:none; z-index:200; }
+        #error-msg { position:fixed; bottom:84px; left:50%; transform:translateX(-50%); background:rgba(239,68,68,0.94); color:#fff; padding:8px 16px; border-radius:10px; font-size:12px; font-weight:600; display:none; z-index:200; max-width:90vw; text-align:center; box-shadow:0 8px 24px rgba(0,0,0,0.45); }
         .hidden { display:none!important; }
 
-        @media(max-width:640px) { .ctrl-btn{width:34px;height:34px} .ctrl-btn svg{width:18px;height:18px} .pill-bar{padding:5px 7px;border-radius:18px} .bottom-bar{bottom:10px;width:calc(100%-14px)} }
+        @media(max-width:640px) {
+            .ctrl-btn { min-width:34px; height:36px; }
+            .ctrl-btn svg { width:18px; height:18px; }
+            .pill-bar { padding:5px 7px; border-radius:16px; gap:2px; }
+            .top-pill { padding:6px 10px; font-size:11px; }
+            #brand-badge { display:none!important; }
+        }
     </style>
 </head>
 <body>
     <div id="loading"><div class="spinner"></div></div>
-    <a href="index.html" id="back-btn">← Back to Hub</a>
-    <div id="brand-badge" style="position:fixed;top:14px;left:135px;z-index:9999;background:rgba(15,20,30,0.75);border:1px solid rgba(255,255,255,0.12);padding:6px 12px;border-radius:8px;font-size:11px;font-weight:800;color:#fff;backdrop-filter:blur(10px);display:flex;align-items:center;gap:6px;box-shadow:0 4px 16px rgba(0,0,0,0.3);"><span style="color:#ef4444;">⚡</span> AryanStreams</div>
-    <div id="top-lang-bar" style="position:fixed;top:14px;right:14px;z-index:9999;display:none;background:rgba(20,20,25,0.8);border:1px solid rgba(255,255,255,0.15);padding:4px 8px;border-radius:10px;backdrop-filter:blur(12px);align-items:center;gap:6px;">
-        <span style="font-size:11px;color:rgba(255,255,255,0.75);font-weight:700;">🎙️ Audio:</span>
-        <div id="top-lang-buttons" style="display:flex;align-items:center;gap:4px;"></div>
-    </div>
 
-    <div class="player-shell">
+    <div id="player-shell" class="player-shell">
         <div id="video-area" class="video-area">
             <video id="video" autoplay muted playsinline webkit-playsinline referrerpolicy="no-referrer"></video>
+
+            <div class="top-bar">
+                <div class="top-left">
+                    <a href="index.html" id="back-btn" class="top-pill">← Back to Hub</a>
+                    <div id="brand-badge" class="top-pill" style="cursor:default;"><span style="color:#ef4444;">⚡</span> AryanStreams</div>
+                </div>
+                <div id="top-lang-bar">
+                    <span style="font-size:11px;color:rgba(255,255,255,0.75);font-weight:700;">🎙️ Audio:</span>
+                    <div id="top-lang-buttons" style="display:flex;align-items:center;gap:4px;"></div>
+                </div>
+            </div>
+
+            <button id="unmute-pill" type="button">🔇 Tap to Unmute</button>
 
             <div id="center-flash" class="center-flash">
                 <div class="center-circle">
@@ -121,28 +161,30 @@
                     </div>
                 </div>
                 <div class="pill-bar">
-                    <button id="play-btn" class="ctrl-btn" title="Play/Pause">
+                    <button id="play-btn" type="button" class="ctrl-btn" title="Play/Pause">
                         <svg id="i-play" fill="currentColor" viewBox="0 0 24 24" class="hidden"><path d="M8 5v14l11-7z"/></svg>
                         <svg id="i-pause" fill="currentColor" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1.5"/><rect x="14" y="4" width="4" height="16" rx="1.5"/></svg>
                     </button>
-                    <button id="mute-btn" class="ctrl-btn" title="Mute (M)">
+                    <button id="mute-btn" type="button" class="ctrl-btn" title="Mute (M)">
                         <svg id="i-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
                         <svg id="i-unmuted" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" class="hidden"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 010 7.07"/><path d="M19.07 4.93a10 10 0 010 14.14"/></svg>
                     </button>
+                    <button id="live-pill" type="button" class="live-pill" title="Jump to Live"><span class="live-dot"></span>LIVE</button>
                     <span class="time-label"><span id="cur-time">0:00</span></span>
                     <div class="spacer"></div>
-                    <div class="menu-wrap" style="display:flex;align-items:center;gap:4px;">
-                        <span id="q-badge" style="font-size:11px;font-weight:700;color:rgba(255,255,255,0.8);background:rgba(255,255,255,0.1);padding:3px 8px;border-radius:8px;cursor:pointer;">Auto</span>
-                        <button id="q-btn" class="ctrl-btn" title="Quality">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                    <div class="menu-wrap">
+                        <button id="q-btn" type="button" class="ctrl-btn q-pill-btn" title="Quality">
+                            <span id="q-badge">Auto</span>
+                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
                         </button>
                         <div id="q-menu" class="quality-popup"></div>
                     </div>
-                    <button id="share-btn" class="ctrl-btn" title="Share Match">
+                    <button id="share-btn" type="button" class="ctrl-btn" title="Share Match">
                         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="width:17px;height:17px;"><path stroke-linecap="round" stroke-linejoin="round" d="M8.684 10.742l4.636-2.318M8.684 13.258l4.636 2.318m6-4.576a3 3 0 11-6 0 3 3 0 016 0zm-6-5.736a3 3 0 11-6 0 3 3 0 016 0zm0 11.472a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
                     </button>
-                    <button id="fs-btn" class="ctrl-btn" title="Fullscreen">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                    <button id="fs-btn" type="button" class="ctrl-btn" title="Fullscreen">
+                        <svg id="i-fs-enter" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                        <svg id="i-fs-exit" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" class="hidden"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="10" y1="14" x2="3" y2="21"/></svg>
                     </button>
                 </div>
             </div>
@@ -1175,22 +1217,63 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
         function updateMuteIcons() {
             var m = video.muted || video.volume === 0;
             iMuted.classList.toggle("hidden", !m); iUnmuted.classList.toggle("hidden", m);
+            var up = document.getElementById("unmute-pill");
+            if (up) up.style.display = m ? "inline-flex" : "none";
         }
         function fmtTime(t) { if(!t||!isFinite(t)) return "0:00"; var h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=Math.floor(t%60); return h>0 ? h+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0") : m+":"+String(s).padStart(2,"0"); }
 
-        playBtn.onclick = togglePlay;
-        videoArea.addEventListener("click", function(e) { if(e.target.closest(".ctrl-btn")||e.target.closest(".quality-popup")||e.target.closest("#back-btn")) return; togglePlay(); });
+        playBtn.onclick = function(e) { e.stopPropagation(); togglePlay(); };
+        var isCoarsePointer = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+        videoArea.addEventListener("click", function(e) {
+            if (e.target.closest(".ctrl-btn") || e.target.closest(".quality-popup") || e.target.closest(".bottom-bar") || e.target.closest(".top-bar") || e.target.closest("#unmute-pill") || e.target.closest("#error-msg")) return;
+            if (isCoarsePointer && videoArea.classList.contains("hide-controls")) {
+                resetAutoHide();
+                return;
+            }
+            togglePlay();
+        });
         video.addEventListener("play", updatePlayIcons);
         video.addEventListener("pause", updatePlayIcons);
         video.addEventListener("volumechange", updateMuteIcons);
         video.addEventListener("timeupdate", function() { if(isDragging) return; if(video.duration){ var p=video.currentTime/video.duration*100; progFilled.style.width=p+"%"; progThumb.style.left=p+"%"; curTime.textContent=fmtTime(video.currentTime); } });
-        muteBtn.onclick = function(e) { e.stopPropagation(); video.muted=!video.muted; if(!video.muted&&video.volume===0) video.volume=0.5; };
+        function toggleMute(e) {
+            if (e) e.stopPropagation();
+            video.muted = !video.muted;
+            if (!video.muted && video.volume === 0) video.volume = 0.8;
+            updateMuteIcons();
+            resetAutoHide();
+        }
+        muteBtn.onclick = toggleMute;
+        var unmutePill = document.getElementById("unmute-pill");
+        if (unmutePill) {
+            unmutePill.onclick = function(e) {
+                e.stopPropagation();
+                video.muted = false;
+                if (video.volume === 0) video.volume = 0.8;
+                updateMuteIcons();
+                resetAutoHide();
+            };
+        }
+        updateMuteIcons();
+
+        var livePill = document.getElementById("live-pill");
+        if (livePill) {
+            livePill.onclick = function(e) {
+                e.stopPropagation();
+                if (video.duration && isFinite(video.duration)) {
+                    video.currentTime = Math.max(0, video.duration - 2);
+                }
+                if (video.paused) togglePlay();
+                resetAutoHide();
+            };
+        }
 
         // Keyboard
         document.addEventListener("keydown", function(e) {
             if(e.key===" ") { e.preventDefault(); togglePlay(); }
-            if(e.key==="m"||e.key==="M") { e.preventDefault(); video.muted=!video.muted; }
-            if(e.key==="Escape"&&document.fullscreenElement) document.exitFullscreen();
+            if(e.key==="m"||e.key==="M") { e.preventDefault(); toggleMute(); }
+            if(e.key==="f"||e.key==="F") { e.preventDefault(); toggleFullscreen(); }
+            if(e.key==="Escape"&&(document.fullscreenElement||document.webkitFullscreenElement)) exitFs();
         });
 
         // Progress drag
@@ -1214,19 +1297,63 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
         function resetAutoHide() {
             videoArea.classList.remove("hide-controls");
             clearTimeout(controlsTimer);
-            if(!video.paused&&!isDragging&&!isQMenuOpen) controlsTimer=setTimeout(function(){videoArea.classList.add("hide-controls")},3000);
+            if(!video.paused&&!isDragging&&!isQMenuOpen) controlsTimer=setTimeout(function(){videoArea.classList.add("hide-controls")},3500);
         }
 
-        // Fullscreen
-        fsBtn.onclick = function() { if(!document.fullscreenElement){document.documentElement.requestFullscreen();} else{document.exitFullscreen();} resetAutoHide(); };
-        video.addEventListener("dblclick", function() { if(!document.fullscreenElement){document.documentElement.requestFullscreen();} else{document.exitFullscreen();} });
+        // Fullscreen (Desktop, Android landscape lock, and iOS native webkitEnterFullscreen fallback)
+        var playerShell = document.getElementById("player-shell") || document.documentElement;
+        var iFsEnter = document.getElementById("i-fs-enter"), iFsExit = document.getElementById("i-fs-exit");
+        function updateFsIcons() {
+            var isFs = !!(document.fullscreenElement || document.webkitFullscreenElement);
+            if (iFsEnter) iFsEnter.classList.toggle("hidden", isFs);
+            if (iFsExit) iFsExit.classList.toggle("hidden", !isFs);
+        }
+        function exitFs() {
+            var fn = document.exitFullscreen || document.webkitExitFullscreen;
+            if (fn) try { fn.call(document); } catch(_) {}
+            if (screen.orientation && screen.orientation.unlock) try { screen.orientation.unlock(); } catch(_) {}
+        }
+        function toggleFullscreen(e) {
+            if (e) e.stopPropagation();
+            var isFs = !!(document.fullscreenElement || document.webkitFullscreenElement);
+            if (isFs) {
+                exitFs();
+                resetAutoHide();
+                return;
+            }
+            var req = playerShell.requestFullscreen || playerShell.webkitRequestFullscreen || document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen;
+            if (req) {
+                try {
+                    var res = req.call(playerShell);
+                    if (res && typeof res.then === "function") {
+                        res.then(function() {
+                            if (screen.orientation && screen.orientation.lock) {
+                                screen.orientation.lock("landscape").catch(function(){});
+                            }
+                        }).catch(function() {
+                            if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+                        });
+                    } else if (screen.orientation && screen.orientation.lock) {
+                        screen.orientation.lock("landscape").catch(function(){});
+                    }
+                } catch(_) {
+                    if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+                }
+            } else if (video.webkitEnterFullscreen) {
+                video.webkitEnterFullscreen();
+            }
+            resetAutoHide();
+        }
+        fsBtn.onclick = toggleFullscreen;
+        video.addEventListener("dblclick", toggleFullscreen);
+        document.addEventListener("fullscreenchange", updateFsIcons);
+        document.addEventListener("webkitfullscreenchange", updateFsIcons);
 
         // Quality menu
         var qBadge = document.getElementById("q-badge");
         function toggleQMenu(e) { e.stopPropagation(); qMenu.classList.toggle("open"); isQMenuOpen=qMenu.classList.contains("open"); resetAutoHide(); }
         qBtn.addEventListener("click", toggleQMenu);
-        if (qBadge) qBadge.addEventListener("click", toggleQMenu);
-        document.addEventListener("click", function(e) { if(isQMenuOpen&&!qMenu.contains(e.target)&&e.target!==qBtn&&e.target!==qBadge) { qMenu.classList.remove("open"); isQMenuOpen=false; } });
+        document.addEventListener("click", function(e) { if(isQMenuOpen&&!qMenu.contains(e.target)&&!qBtn.contains(e.target)) { qMenu.classList.remove("open"); isQMenuOpen=false; } });
 
         function buildQMenu() {
             if (shakaInstance) {
@@ -1288,8 +1415,6 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
             }
         }
 
-        // Unmute on click
-        document.addEventListener("click", function unmute() { video.muted=false; document.removeEventListener("click",unmute); }, {once:true});
         var shareBtn = document.getElementById("share-btn");
         if (shareBtn) {
             shareBtn.addEventListener("click", function(e) {
@@ -1315,8 +1440,6 @@ var rawUrl = cleanStreamUrl(params.get("url") || params.get("play") || "");
                 }
             });
         }
-
-        document.addEventListener("touchstart", function unmute() { video.muted=false; document.removeEventListener("touchstart",unmute); }, {once:true});
 
     })();
     </script>
