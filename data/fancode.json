@@ -3,7 +3,7 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/1/2026, 4:26:54 AM IST",
+  "last_updated": "12/1/2026, 11:34:43 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -40,6 +40,26 @@
       "event_name": "Women's Big Bash League, 2026",
       "language": "English",
       "startTime": "01:40:00 PM 01-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251062,
+      "title": "Gulf Giants vs Sharjah Warriorz (DP World ILT20 2026)",
+      "match_name": "Gulf Giants vs Sharjah Warriorz",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
+      "event_category": "Cricket",
+      "event_name": "DP World ILT20 2026",
+      "language": "English",
+      "startTime": "08:00:00 PM 01-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -172,26 +192,6 @@
       }
     },
     {
-      "match_id": 4251062,
-      "title": "Gulf Giants vs Sharjah Warriorz (DP World ILT20 2026)",
-      "match_name": "Gulf Giants vs Sharjah Warriorz",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
-      "event_category": "Cricket",
-      "event_name": "DP World ILT20 2026",
-      "language": "English",
-      "startTime": "08:00:00 PM 01-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4250741,
       "title": "FC Bayern Munich vs Hertha BSC (DFB Pokal 2026-27)",
       "match_name": "FC Bayern Munich vs Hertha BSC",
@@ -220,26 +220,6 @@
       "event_name": "England tour of Australia, 2026",
       "language": "English",
       "startTime": "01:45:00 PM 02-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4250618,
-      "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "NY vs DET",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
-      "language": "English",
-      "startTime": "06:30:00 AM 02-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -352,6 +332,26 @@
       }
     },
     {
+      "match_id": 4250618,
+      "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
+      "match_name": "NY vs DET",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
+      "event_category": "Golf",
+      "event_name": "WTGL 2026",
+      "language": "English",
+      "startTime": "06:30:00 AM 02-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": 4248775,
       "title": "Port FC vs Kashima Antlers (AFC Champions League Elite 2026-27)",
       "match_name": "Port FC vs Kashima Antlers",
@@ -360,6 +360,26 @@
       "event_name": "AFC Champions League Elite 2026-27",
       "language": "English",
       "startTime": "05:45:00 PM 02-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251332,
+      "title": "Moto GP vs Valencia (Valencia Official Test 2027)",
+      "match_name": "Official Test",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Default_Moto_GP.jpg",
+      "event_category": "Motogp",
+      "event_name": "Valencia Official Test 2027",
+      "language": "English",
+      "startTime": "02:00:00 PM 01-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -780,26 +800,6 @@
       "event_name": "Hero World Challenge 2026",
       "language": "English",
       "startTime": "12:00:00 AM 04-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251174,
-      "title": "Nepal vs Italy (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-      "match_name": "Nepal vs Italy",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-      "event_category": "Cricket",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "language": "English",
-      "startTime": "08:45:00 AM 04-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
