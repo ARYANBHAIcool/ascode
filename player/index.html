@@ -478,12 +478,14 @@
                 var triedFallback = false;
                 var networkRetries = 0;
                 var mediaRetries = 0;
-                var vodSafetyMarginMs = 4000;
+                var vodEdgeCalibrated = false;
+                var vodEdgeCalibSeq = 0;
+                var vodEdgeCalibTime = 0;
                 var vodExtendDisabled = false;
                 var vod404Count = 0;
 
-                function extendStaleVodPlaylist(text) {
-                    if (vodExtendDisabled || !text || text.indexOf("#EXTINF:") === -1 || text.indexOf("#EXT-X-STREAM-INF") !== -1 || text.indexOf("#EXT-X-ENDLIST") !== -1) return text;
+                function parseVodPlaylist(text) {
+                    if (!text || text.indexOf("#EXTINF:") === -1 || text.indexOf("#EXT-X-STREAM-INF") !== -1 || text.indexOf("#EXT-X-ENDLIST") !== -1) return null;
                     var lines = text.split("\n");
                     var entries = [], headerLines = [], inHeader = true, curDur = "4.000", curPdt = "";
                     for (var i = 0; i < lines.length; i++) {
@@ -504,40 +506,51 @@
                             curPdt = "";
                         }
                     }
-                    if (!entries.length) return text;
+                    if (!entries.length) return null;
                     var last = entries[entries.length - 1];
-                    if (!last.pdt) return text;
+                    if (!last.pdt) return null;
                     var lastMs = Date.parse(last.pdt);
-                    if (!lastMs || isNaN(lastMs)) return text;
+                    if (!lastMs || isNaN(lastMs)) return null;
                     var segMatch = last.uri.match(/^(.*-)(\d+)(\.ts.*)$/i);
-                    if (!segMatch) return text;
-
-                    var prefix = segMatch[1], lastSeq = parseInt(segMatch[2], 10), suffix = segMatch[3];
-                    var segDurMs = Math.max(1000, Math.round((parseFloat(last.dur) || 4) * 1000));
-                    var elapsedSegs = Math.floor((Date.now() - lastMs - vodSafetyMarginMs) / segDurMs);
-                    if (elapsedSegs <= 0 || elapsedSegs > 10800) return text;
-
-                    var windowSize = 75;
+                    if (!segMatch) return null;
                     var seqMatch = text.match(/#EXT-X-MEDIA-SEQUENCE:(\d+)/);
                     var baseSeq = seqMatch ? parseInt(seqMatch[1], 10) : 0;
+                    var segDurMs = Math.max(1000, Math.round((parseFloat(last.dur) || 4) * 1000));
+                    return {
+                        entries: entries,
+                        headerLines: headerLines,
+                        lastMs: lastMs,
+                        lastDur: last.dur,
+                        prefix: segMatch[1],
+                        lastSeq: parseInt(segMatch[2], 10),
+                        suffix: segMatch[3],
+                        baseSeq: baseSeq,
+                        segDurMs: segDurMs
+                    };
+                }
+
+                function buildVodWindow(parsed, targetEndSeq) {
+                    var windowSize = 75;
+                    var elapsedSegs = targetEndSeq - parsed.lastSeq;
+                    if (elapsedSegs <= 0 || elapsedSegs > 14400) return null;
+
                     var startOffset = Math.max(1, elapsedSegs - (windowSize - 1));
-                    var totalVirtual = entries.length + elapsedSegs;
-                    var newBaseSeq = baseSeq + Math.max(0, totalVirtual - windowSize);
+                    var totalVirtual = parsed.entries.length + elapsedSegs;
+                    var newBaseSeq = parsed.baseSeq + Math.max(0, totalVirtual - windowSize);
 
                     var finalEntries = [];
                     if (startOffset === 1) {
-                        var keepFromOrig = Math.max(0, entries.length - (windowSize - elapsedSegs));
-                        finalEntries = entries.slice(keepFromOrig);
+                        var keepFromOrig = Math.max(0, parsed.entries.length - (windowSize - elapsedSegs));
+                        finalEntries = parsed.entries.slice(keepFromOrig);
                     }
                     for (var k = startOffset; k <= elapsedSegs; k++) {
                         finalEntries.push({
-                            dur: last.dur,
-                            pdt: new Date(lastMs + k * segDurMs).toISOString(),
-                            uri: prefix + (lastSeq + k) + suffix
+                            dur: parsed.lastDur,
+                            pdt: new Date(parsed.lastMs + k * parsed.segDurMs).toISOString(),
+                            uri: parsed.prefix + (parsed.lastSeq + k) + parsed.suffix
                         });
                     }
-
-                    var out = headerLines.slice();
+                    var out = parsed.headerLines.slice();
                     out.push("#EXT-X-MEDIA-SEQUENCE:" + newBaseSeq);
                     for (var j = 0; j < finalEntries.length; j++) {
                         out.push("#EXTINF:" + finalEntries[j].dur + ",");
@@ -545,6 +558,61 @@
                         out.push(finalEntries[j].uri);
                     }
                     return out.join("\n") + "\n";
+                }
+
+                function probeSegHead(baseUrl, uri) {
+                    var fullUrl = uri;
+                    try { fullUrl = new URL(uri, baseUrl).href; } catch (_) {}
+                    return fetch(fullUrl, { method: "HEAD", cache: "no-store" }).then(function(r) { return r.ok; }).catch(function() { return false; });
+                }
+
+                function calibrateLiveEdge(playlistUrl, parsed) {
+                    var estOffset = Math.floor((Date.now() - parsed.lastMs) / parsed.segDurMs);
+                    if (estOffset <= 0 || estOffset > 14400) return Promise.resolve();
+                    var estSeq = parsed.lastSeq + estOffset;
+                    var mkUri = function(s) { return parsed.prefix + s + parsed.suffix; };
+
+                    return probeSegHead(playlistUrl, mkUri(estSeq)).then(function(ok) {
+                        var step = 16;
+                        if (ok) {
+                            var lo = estSeq;
+                            var findHi = function(cur, tries) {
+                                if (tries >= 6) return Promise.resolve({ lo: lo, hi: cur });
+                                return probeSegHead(playlistUrl, mkUri(cur)).then(function(isOk) {
+                                    if (isOk) { lo = cur; return findHi(cur + step * (tries + 1), tries + 1); }
+                                    return { lo: lo, hi: cur };
+                                });
+                            };
+                            return findHi(estSeq + step, 0);
+                        } else {
+                            var hi = estSeq;
+                            var findLo = function(cur, tries) {
+                                if (cur <= parsed.lastSeq) return Promise.resolve({ lo: parsed.lastSeq, hi: hi });
+                                if (tries >= 6) return Promise.resolve({ lo: parsed.lastSeq, hi: hi });
+                                return probeSegHead(playlistUrl, mkUri(cur)).then(function(isOk) {
+                                    if (isOk) return { lo: cur, hi: hi };
+                                    hi = cur;
+                                    return findLo(Math.max(parsed.lastSeq, cur - step * (tries + 1)), tries + 1);
+                                });
+                            };
+                            return findLo(Math.max(parsed.lastSeq, estSeq - step), 0);
+                        }
+                    }).then(function(bounds) {
+                        if (!bounds) return;
+                        var lo = bounds.lo, hi = bounds.hi;
+                        var bsearch = function(l, h) {
+                            if (h - l <= 1) return Promise.resolve(l);
+                            var mid = Math.floor((l + h) / 2);
+                            return probeSegHead(playlistUrl, mkUri(mid)).then(function(isOk) {
+                                return isOk ? bsearch(mid, h) : bsearch(l, mid);
+                            });
+                        };
+                        return bsearch(lo, hi).then(function(edgeSeq) {
+                            vodEdgeCalibSeq = Math.max(parsed.lastSeq, edgeSeq - 2);
+                            vodEdgeCalibTime = Date.now();
+                            vodEdgeCalibrated = true;
+                        });
+                    }).catch(function() {});
                 }
 
                 function NoCachePlaylistLoader() {
@@ -566,15 +634,28 @@
                         }
                         return res.text().then(function(data) {
                             if (self.aborted) return;
-                            var t2 = performance.now();
-                            var finalData = isDirectCorsHost(context.url) ? extendStaleVodPlaylist(data) : data;
-                            self.stats.loading.end = t2;
-                            self.stats.loaded = finalData.length;
-                            self.stats.total = finalData.length;
-                            self.stats.trequest = t0;
-                            self.stats.tfirst = t1;
-                            self.stats.tload = t2;
-                            callbacks.onSuccess({ url: context.url, data: finalData }, self.stats, context, res);
+                            var parsed = (!vodExtendDisabled && isDirectCorsHost(context.url)) ? parseVodPlaylist(data) : null;
+                            var finish = function(finalData) {
+                                if (self.aborted) return;
+                                var t2 = performance.now();
+                                self.stats.loading.end = t2;
+                                self.stats.loaded = finalData.length;
+                                self.stats.total = finalData.length;
+                                self.stats.trequest = t0;
+                                self.stats.tfirst = t1;
+                                self.stats.tload = t2;
+                                callbacks.onSuccess({ url: context.url, data: finalData }, self.stats, context, res);
+                            };
+                            if (!parsed) { finish(data); return; }
+
+                            var ready = vodEdgeCalibrated ? Promise.resolve() : calibrateLiveEdge(context.url, parsed);
+                            ready.then(function() {
+                                var targetEnd = vodEdgeCalibrated
+                                    ? (vodEdgeCalibSeq + Math.floor((Date.now() - vodEdgeCalibTime) / parsed.segDurMs))
+                                    : (parsed.lastSeq + Math.floor((Date.now() - parsed.lastMs - 4000) / parsed.segDurMs));
+                                var extended = buildVodWindow(parsed, targetEnd);
+                                finish(extended || data);
+                            });
                         });
                     }).catch(function(err) {
                         if (self.aborted) return;
@@ -629,8 +710,8 @@
                 hlsInstance.on(Hls.Events.ERROR, function(ev, data) {
                     if (data && data.details === Hls.ErrorDetails.FRAG_LOAD_ERROR && data.response && data.response.code === 404) {
                         vod404Count++;
-                        vodSafetyMarginMs = Math.min(60000, vodSafetyMarginMs + 4000);
-                        if (vod404Count >= 5) vodExtendDisabled = true;
+                        if (vodEdgeCalibrated) vodEdgeCalibSeq = Math.max(0, vodEdgeCalibSeq - 2);
+                        if (vod404Count >= 6) vodExtendDisabled = true;
                     }
                     if (!data.fatal) return;
                     if (data.type === Hls.ErrorTypes.NETWORK_ERROR) {
