@@ -335,8 +335,9 @@ async function syncFanCode() {
     const verifiedLiveList = Array.from(verifiedLiveMap.values());
     console.log(`\n🎯 Verified ${verifiedLiveList.length} directly reachable live streams.\n`);
 
-    // 5. Fetch from drmlive & kajju027 schedule + live stream catalogs
+    // 5. Fetch from sportlink, drmlive & kajju027 schedule + live stream catalogs
     const catalogSources = [
+        { name: 'sportlink', url: 'https://sportlink-fancode10.pages.dev/fan.json' },
         { name: 'drmlive', url: 'https://raw.githubusercontent.com/drmlive/fancode-live-events/main/fancode.json' },
         { name: 'kajju027', url: 'https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json' }
     ];

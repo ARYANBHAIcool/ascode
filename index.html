@@ -686,18 +686,23 @@ function cleanCategory(cat) {
 
             
 
-            const resOrder = { "1080p": 6, "720p": 5, "540p": 4, "480p": 3, "360p": 2, "240p": 1 };
+            const resOrder = { "Auto": 7, "1080p": 6, "720p": 5, "540p": 4, "480p": 3, "360p": 2, "240p": 1 };
+            if (!qualities.some(q => q.res === "Auto") && qualities.length > 1) {
+                qualities.unshift({ res: "Auto", url: qualities[0].url, isHd: true, targetRes: "Auto" });
+            }
             qualities.sort((a, b) => (resOrder[b.res] || parseInt(b.res) || 0) - (resOrder[a.res] || parseInt(a.res) || 0));
 
             qualities.forEach(q => {
                 const btn = document.createElement("button");
                 btn.className = "w-full bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 hover:border-red-500 text-white py-2.5 rounded-xl text-xs sm:text-sm font-bold flex justify-between items-center px-4 transition duration-200 shadow-sm";
                 const isHd = q.isHd || parseInt(q.res) >= 720;
-                const isRecommended = (q.res === "720p");
+                const isRecommended = (q.res === "Auto");
                 
                 let badgeText = '';
                 if (isRecommended) {
-                    badgeText = '<span class="bg-emerald-600 px-2 py-0.5 rounded text-[10px] font-black text-white">Recommended • Smooth</span>';
+                    badgeText = '<span class="bg-emerald-600 px-2 py-0.5 rounded text-[10px] font-black text-white">Recommended • Zero Lag</span>';
+                } else if (q.res === "720p") {
+                    badgeText = '<span class="bg-indigo-600 px-2 py-0.5 rounded text-[10px] font-black text-white">HD Smooth</span>';
                 } else if (isHd) {
                     badgeText = '<span class="bg-red-600 px-2 py-0.5 rounded text-[10px] font-black text-white">Full HD</span>';
                 }
@@ -1024,6 +1029,7 @@ function cleanCategory(cat) {
         async function fetchJsonMatches() {
             const jsonMap = new Map();
             const urls = [
+                "https://sportlink-fancode10.pages.dev/fan.json?t=" + Date.now(),
                 BACKUP_JSON_API + "?t=" + Date.now(),
                 "https://raw.githubusercontent.com/kajju027/Fancode-Events-Json/refs/heads/main/fancode.json?t=" + Date.now(),
                 JSON_API + "?t=" + Date.now(),
