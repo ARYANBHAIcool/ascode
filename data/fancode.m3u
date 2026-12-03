@@ -1,11 +1,17 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/3/2026, 6:36:33 AM IST
+# Verified: 12/3/2026, 5:24:17 PM IST
 
-#EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania [English]
-https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868249655_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia [English]
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa850260_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249678" tvg-name="Victoria Vs Queensland [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | Victoria Vs Queensland [English]
-https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6898281_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250428" tvg-name="Perth Scorchers Women Vs Brisbane Heat Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WBBL_Mini_Play.jpg" tvg-language="English" group-title="Cricket",ENG | Perth Scorchers Women Vs Brisbane Heat Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250428_english_hls_ff85c8c0b063956_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Muscat Thunderers [English]
+https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249043" tvg-name="Lion City Sailors Vs Tai Po Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249043_53057_LIO_WTP_fc-web_1789025066745.jpg" tvg-language="English" group-title="Football",ENG | Lion City Sailors Vs Tai Po Fc [English]
+https://in-mc-vod.fancode.com/mumbai/4249043_english_hls_8a4aaba59e21847_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249044" tvg-name="Adelaide United Vs Bg Pathum United [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249044_53057_ADL_PNU_fc-web_1789025065771.jpg" tvg-language="English" group-title="Football",ENG | Adelaide United Vs Bg Pathum United [English]
+https://in-mc-vod.fancode.com/mumbai/4249044_english_hls_a1d51b555550171_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249045" tvg-name="Machida Zelvia Vs Tampines Rovers Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249045_53057_MZ_TAM_fc-web_1789025065549.jpg" tvg-language="English" group-title="Football",ENG | Machida Zelvia Vs Tampines Rovers Fc [English]
+https://in-mc-vod.fancode.com/mumbai/4249045_english_hls_0464ad59f364549_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249046" tvg-name="Shanghai Shenhua Vs Preah Khan Reach Svay Rieng Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249046_53057_SHN_PRK_fc-web_1789025065664.jpg" tvg-language="English" group-title="Football",ENG | Shanghai Shenhua Vs Preah Khan Reach Svay Rieng Fc [English]
+https://in-mc-vod.fancode.com/mumbai/4249046_english_hls_ccab6712e681618_1ta-di_h264/index.m3u8
