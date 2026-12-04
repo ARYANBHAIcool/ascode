@@ -1,11 +1,17 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/4/2026, 7:30:14 AM IST
+# Verified: 12/4/2026, 12:59:48 PM IST
 
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia [English]
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa819655_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania [English]
-https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868286352_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249678" tvg-name="Victoria Vs Queensland [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | Victoria Vs Queensland [English]
-https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6824603_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251174" tvg-name="Nepal Vs Italy [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251174_53172_NEP_ITA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs Italy [English]
+https://in-mc-vod.fancode.com/mumbai/4251174_english_hls_0690411d3d75945_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251175" tvg-name="Namibia Vs Uganda [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251175_53172_NAM_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Uganda [English]
+https://in-mc-vod.fancode.com/mumbai/4251175_english_hls_358f42e95f77762_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251317" tvg-name="Bhutan Vs Nepal A [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Bhutan Vs Nepal A [English]
+https://in-mc-vod.fancode.com/mumbai/4251317_english_hls_a6912d29588142_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250918" tvg-name="Wadi Kabir Royals Women Vs Sohar Smashers Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Wadi Kabir Royals Women Vs Sohar Smashers Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250918_english_hls_cc9d776a9d54220_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Maldives [English]
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="139662" tvg-name="[DRM] ENG | Practice Session [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg" tvg-language="English" group-title="Motorsports",ENG | [DRM] ENG | Practice Session [English]
+https://in-mc-flive.fancode.com/mumbai/139662_english_dash_68760_1drmta-di_h264/index.mpd
