@@ -1,11 +1,9 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/4/2026, 9:51:01 PM IST
+# Verified: 12/5/2026, 3:11:25 AM IST
 
-#EXTINF:-1 tvg-id="4251066" tvg-name="Desert Vipers Vs Sharjah Warriorz [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251066_53162_DV_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Desert Vipers Vs Sharjah Warriorz [English]
-https://in-mc-vod.fancode.com/mumbai/4251066_english_hls_4c344897481406_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250920" tvg-name="Muscat Shaheens  Women Vs Oca Strikers Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Muscat Shaheens  Women Vs Oca Strikers Women [English]
-https://in-mc-vod.fancode.com/mumbai/4250920_english_hls_3e10d6933f18301_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4250979" tvg-name="Al Ahli Saudi Fc Vs Al Faisaly Saudi [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250979_53025_AAS_ALF_FC-App_1795077050601.png" tvg-language="English" group-title="Football",ENG | Al Ahli Saudi Fc Vs Al Faisaly Saudi [English]
-https://in-mc-vod.fancode.com/mumbai/4250979_english_hls_21cc946f7f68574_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250020" tvg-name="Sheffield United F.c. Vs West Ham United [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250020_52993_SHF_WHU_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Sheffield United F.c. Vs West Ham United [English]
+https://in-mc-vod.fancode.com/mumbai/4250020_english_hls_0930e4667f8908_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251153" tvg-name="Day 2   World Feed [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 2   World Feed [English]
+https://in-mc-vod.fancode.com/mumbai/4251153_english_hls_94ba410d486460_1ta-di_h264/index.m3u8
