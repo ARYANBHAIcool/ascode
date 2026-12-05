@@ -3,14 +3,35 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/5/2026, 4:56:00 AM IST",
+  "last_updated": "12/5/2026, 8:38:58 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 39,
-  "live_matches": 2,
+  "total_matches": 40,
+  "live_matches": 3,
   "matches": [
+    {
+      "match_id": "4249679",
+      "match_name": "South Australia Vs Tasmania [English]",
+      "title": "South Australia Vs Tasmania [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868296175_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868296175_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
     {
       "match_id": "4249677",
       "match_name": "New South Wales Vs Western Australia [English]",
@@ -30,9 +51,7 @@
         "fancode_lk_cdn": "",
         "backup": {}
       },
-      "auto_streams": {},
-      "team_1": "South Australia",
-      "team_2": "Tasmania"
+      "auto_streams": {}
     },
     {
       "match_id": "4249678",
@@ -196,6 +215,26 @@
       }
     },
     {
+      "match_id": 4251067,
+      "title": "Abu Dhabi Knight Riders vs Gulf Giants (DP World ILT20 2026)",
+      "match_name": "Abu Dhabi Knight Riders vs Gulf Giants",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-WEB.jpg",
+      "event_category": "Cricket",
+      "event_name": "DP World ILT20 2026",
+      "language": "English",
+      "startTime": "08:00:00 PM 05-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": 4250021,
       "title": "Bolton Wanderers vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
       "match_name": "Bolton Wanderers vs Blackburn Rovers F.C.",
@@ -224,26 +263,6 @@
       "event_name": "LALIGA 2026-27",
       "language": "English",
       "startTime": "06:30:00 PM 05-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251067,
-      "title": "Abu Dhabi Knight Riders vs Gulf Giants (DP World ILT20 2026)",
-      "match_name": "Abu Dhabi Knight Riders vs Gulf Giants",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-WEB.jpg",
-      "event_category": "Cricket",
-      "event_name": "DP World ILT20 2026",
-      "language": "English",
-      "startTime": "08:00:00 PM 05-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -376,6 +395,46 @@
       }
     },
     {
+      "match_id": 4251178,
+      "title": "Nepal vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+      "match_name": "Nepal vs Uganda",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-Web.png",
+      "event_category": "Cricket",
+      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "language": "English",
+      "startTime": "08:45:00 AM 06-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251179,
+      "title": "Italy vs Namibia (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+      "match_name": "Italy vs Namibia",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-Web.png",
+      "event_category": "Cricket",
+      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "language": "English",
+      "startTime": "08:45:00 AM 06-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": 4249866,
       "title": "Western Sydney Wanderers vs Perth Glory (A-League 2026-27)",
       "match_name": "Western Sydney Wanderers vs Perth Glory",
@@ -444,46 +503,6 @@
       "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
       "language": "English",
       "startTime": "07:30:00 PM 05-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251178,
-      "title": "Nepal vs Uganda (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-      "match_name": "Nepal vs Uganda",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-Web.png",
-      "event_category": "Cricket",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "language": "English",
-      "startTime": "08:45:00 AM 06-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251179,
-      "title": "Italy vs Namibia (ICC Cricket World Cup Qualifiers Playoff, 2026)",
-      "match_name": "Italy vs Namibia",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-Web.png",
-      "event_category": "Cricket",
-      "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
-      "language": "English",
-      "startTime": "08:45:00 AM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -736,14 +755,14 @@
       }
     },
     {
-      "match_id": 139531,
-      "title": "Race vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
-      "match_name": "Race",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
-      "event_category": "Formula 1",
-      "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "match_id": 4247711,
+      "title": "Getafe CF vs Valencia CF (LALIGA 2026-27)",
+      "match_name": "Getafe CF vs Valencia CF",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-Web.png",
+      "event_category": "Football",
+      "event_name": "LALIGA 2026-27",
       "language": "English",
-      "startTime": "06:30:00 PM 06-12-2026",
+      "startTime": "11:00:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -756,14 +775,14 @@
       }
     },
     {
-      "match_id": 4247711,
-      "title": "Getafe CF vs Valencia CF (LALIGA 2026-27)",
-      "match_name": "Getafe CF vs Valencia CF",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-Web.png",
-      "event_category": "Football",
-      "event_name": "LALIGA 2026-27",
+      "match_id": 139531,
+      "title": "Race vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
+      "match_name": "Race",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+      "event_category": "Formula 1",
+      "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
       "language": "English",
-      "startTime": "11:00:00 PM 06-12-2026",
+      "startTime": "06:30:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
