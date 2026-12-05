@@ -1,13 +1,9 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/5/2026, 10:07:05 AM IST
+# Verified: 12/5/2026, 5:30:26 PM IST
 
-#EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania [English]
-https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868296175_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251176" tvg-name="Jersey Vs United Arab Emirates [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Jersey Vs United Arab Emirates [English]
-https://in-mc-vod.fancode.com/mumbai/4251176_english_hls_6a83c9d69310054_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251177" tvg-name="Canada Vs Kuwait [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Canada Vs Kuwait [English]
-https://in-mc-vod.fancode.com/mumbai/4251177_english_hls_e6cd81359a15764_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251319" tvg-name="Bahrain Vs Bhutan [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251319_53177_BRN_BHU_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Bahrain Vs Bhutan [English]
-https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250429" tvg-name="Perth Scorchers Women Vs Sydney Sixers Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WBBL_1796304689833.jpg" tvg-language="English" group-title="Cricket",ENG | Perth Scorchers Women Vs Sydney Sixers Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250429_english_hls_bb65b3e9688148_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250921" tvg-name="Oca Strikers Women Vs Sohar Smashers Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Oca Strikers Women Vs Sohar Smashers Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250921_english_hls_9689696ed016358_1ta-di_h264/1080p.m3u8
