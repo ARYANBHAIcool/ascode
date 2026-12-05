@@ -1,11 +1,13 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/5/2026, 8:38:58 AM IST
+# Verified: 12/5/2026, 10:07:05 AM IST
 
 #EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania [English]
-https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868296175_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia [English]
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa891298_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249678" tvg-name="Victoria Vs Queensland [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | Victoria Vs Queensland [English]
-https://in-mc-vod.fancode.com/mumbai/4249678_english_hls_cc94a2df6890242_1ta-di_h264/index.m3u8
+https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868296175_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251176" tvg-name="Jersey Vs United Arab Emirates [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Jersey Vs United Arab Emirates [English]
+https://in-mc-vod.fancode.com/mumbai/4251176_english_hls_6a83c9d69310054_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251177" tvg-name="Canada Vs Kuwait [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Canada Vs Kuwait [English]
+https://in-mc-vod.fancode.com/mumbai/4251177_english_hls_e6cd81359a15764_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251319" tvg-name="Bahrain Vs Bhutan [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251319_53177_BRN_BHU_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Bahrain Vs Bhutan [English]
+https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/index.m3u8
