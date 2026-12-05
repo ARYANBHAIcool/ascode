@@ -3,7 +3,7 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/6/2026, 1:51:00 AM IST",
+  "last_updated": "12/6/2026, 3:03:30 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
       "language": "English",
       "event_category": "Golf",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251154_english_hls_28ce28c84210668_1ta-di_h264/1080p.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251154_english_hls_28ce28c84210668_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Golf",
