@@ -3,14 +3,35 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/6/2026, 7:20:17 AM IST",
+  "last_updated": "12/6/2026, 8:12:41 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
   "total_matches": 40,
-  "live_matches": 2,
+  "live_matches": 3,
   "matches": [
+    {
+      "match_id": "4249679",
+      "match_name": "South Australia Vs Tasmania [English]",
+      "title": "South Australia Vs Tasmania [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
     {
       "match_id": "4249677",
       "match_name": "New South Wales Vs Western Australia [English]",
@@ -33,18 +54,18 @@
       "auto_streams": {}
     },
     {
-      "match_id": "4249679",
-      "match_name": "South Australia Vs Tasmania [English]",
-      "title": "South Australia Vs Tasmania [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+      "match_id": "4249865",
+      "match_name": "Wellington Phoenix Vs Adelaide United [English]",
+      "title": "Wellington Phoenix Vs Adelaide United [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249865_53101_WEL_ADL_fc-Web_1792223292290.jpg",
       "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+      "event_category": "Football",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249865_english_hls_f912f82e2528750_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
-      "event_name": "Cricket",
+      "event_name": "Football",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249865_english_hls_f912f82e2528750_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -282,26 +303,6 @@
       "event_name": "LALIGA Hypermotion 2026-27",
       "language": "English",
       "startTime": "08:45:00 PM 06-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4249865,
-      "title": "Wellington Phoenix vs Adelaide United (A-League 2026-27)",
-      "match_name": "Wellington Phoenix vs Adelaide United",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249865_53101_WEL_ADL_fc-Web_1792223292290.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "07:30:00 AM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
