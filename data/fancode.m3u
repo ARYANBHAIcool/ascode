@@ -1,11 +1,9 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/6/2026, 8:12:41 AM IST
+# Verified: 12/6/2026, 3:15:00 PM IST
 
-#EXTINF:-1 tvg-id="4249679" tvg-name="South Australia Vs Tasmania [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | South Australia Vs Tasmania [English]
-https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia [English]
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4249865" tvg-name="Wellington Phoenix Vs Adelaide United [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249865_53101_WEL_ADL_fc-Web_1792223292290.jpg" tvg-language="English" group-title="Football",ENG | Wellington Phoenix Vs Adelaide United [English]
-https://in-mc-vod.fancode.com/mumbai/4249865_english_hls_f912f82e2528750_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="139665" tvg-name="Feature Race [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg" tvg-language="English" group-title="Motorsports",ENG | Feature Race [English]
+https://in-mc-flive.fancode.com/mumbai/139665_english_dash_5260_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4251068" tvg-name="Mi Emirates Vs Sharjah Warriorz [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Mi Emirates Vs Sharjah Warriorz [English]
+https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/1080p.m3u8
