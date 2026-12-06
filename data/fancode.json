@@ -3,36 +3,55 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/6/2026, 3:03:30 AM IST",
+  "last_updated": "12/6/2026, 7:20:17 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 36,
-  "live_matches": 1,
+  "total_matches": 40,
+  "live_matches": 2,
   "matches": [
     {
-      "match_id": "4251154",
-      "match_name": "Day 3   World Feed [English]",
-      "title": "Day 3   World Feed [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+      "match_id": "4249677",
+      "match_name": "New South Wales Vs Western Australia [English]",
+      "title": "New South Wales Vs Western Australia [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg",
       "language": "English",
-      "event_category": "Golf",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251154_english_hls_28ce28c84210668_1ta-di_h264/index.m3u8",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
-      "event_name": "Golf",
+      "event_name": "Cricket",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251154_english_hls_28ce28c84210668_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
         "fancode_lk_cdn": "",
         "backup": {}
       },
-      "auto_streams": {},
-      "team_1": "Day 4 - World Feed",
-      "team_2": "Albany - New Providence, Bahamas"
+      "auto_streams": {}
+    },
+    {
+      "match_id": "4249679",
+      "match_name": "South Australia Vs Tasmania [English]",
+      "title": "South Australia Vs Tasmania [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249679_english_hls_b1d82b868299385_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
     },
     {
       "match_id": 4251178,
@@ -135,14 +154,14 @@
       }
     },
     {
-      "match_id": 4247717,
-      "title": "CA Osasuna vs Elche CF (LALIGA 2026-27)",
-      "match_name": "CA Osasuna vs Elche CF",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-Web.png",
-      "event_category": "Football",
-      "event_name": "LALIGA 2026-27",
+      "match_id": 4251069,
+      "title": "Desert Vipers vs Dubai Capitals (DP World ILT20 2026)",
+      "match_name": "Desert Vipers vs Dubai Capitals",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-WEB.jpg",
+      "event_category": "Cricket",
+      "event_name": "DP World ILT20 2026",
       "language": "English",
-      "startTime": "06:30:00 PM 06-12-2026",
+      "startTime": "08:00:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -155,14 +174,14 @@
       }
     },
     {
-      "match_id": 4251069,
-      "title": "Desert Vipers vs Dubai Capitals (DP World ILT20 2026)",
-      "match_name": "Desert Vipers vs Dubai Capitals",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-WEB.jpg",
-      "event_category": "Cricket",
-      "event_name": "DP World ILT20 2026",
+      "match_id": 4247717,
+      "title": "CA Osasuna vs Elche CF (LALIGA 2026-27)",
+      "match_name": "CA Osasuna vs Elche CF",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-Web.png",
+      "event_category": "Football",
+      "event_name": "LALIGA 2026-27",
       "language": "English",
-      "startTime": "08:00:00 PM 06-12-2026",
+      "startTime": "06:30:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -235,26 +254,6 @@
       }
     },
     {
-      "match_id": 4251170,
-      "title": "Castellón vs Almería (LALIGA Hypermotion 2026-27)",
-      "match_name": "Castellón vs Almería",
-      "src": "https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_APP.png",
-      "event_category": "Football",
-      "event_name": "LALIGA Hypermotion 2026-27",
-      "language": "English",
-      "startTime": "08:45:00 PM 06-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4247715,
       "title": "Atletico de Madrid vs Real Betis (LALIGA 2026-27)",
       "match_name": "Atletico de Madrid vs Real Betis",
@@ -275,14 +274,14 @@
       }
     },
     {
-      "match_id": 4251171,
-      "title": "Sporting de Gijón vs Granada (LALIGA Hypermotion 2026-27)",
-      "match_name": "Sporting de Gijón vs Granada",
-      "src": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
+      "match_id": 4251170,
+      "title": "Castellón vs Almería (LALIGA Hypermotion 2026-27)",
+      "match_name": "Castellón vs Almería",
+      "src": "https://images.fancode.com/aig/match/v1795678540546/4251170_CASACARDS_APP.png",
       "event_category": "Football",
       "event_name": "LALIGA Hypermotion 2026-27",
       "language": "English",
-      "startTime": "11:00:00 PM 06-12-2026",
+      "startTime": "08:45:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -315,54 +314,14 @@
       }
     },
     {
-      "match_id": 4249867,
-      "title": "Sydney FC vs Melbourne Victory (A-League 2026-27)",
-      "match_name": "Sydney FC vs Melbourne Victory",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg",
+      "match_id": 4251171,
+      "title": "Sporting de Gijón vs Granada (LALIGA Hypermotion 2026-27)",
+      "match_name": "Sporting de Gijón vs Granada",
+      "src": "https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_APP.png",
       "event_category": "Football",
-      "event_name": "A-League 2026-27",
+      "event_name": "LALIGA Hypermotion 2026-27",
       "language": "English",
-      "startTime": "11:30:00 AM 06-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 139665,
-      "title": "Feature Race vs Yas Island (F2 ABU DHABI 2026)",
-      "match_name": "Feature Race",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
-      "event_category": "Motorsports",
-      "event_name": "F2 ABU DHABI 2026",
-      "language": "English",
-      "startTime": "02:45:00 PM 06-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 139531,
-      "title": "Race vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
-      "match_name": "Race",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
-      "event_category": "Formula 1",
-      "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
-      "language": "English",
-      "startTime": "06:30:00 PM 06-12-2026",
+      "startTime": "11:00:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -435,14 +394,74 @@
       }
     },
     {
-      "match_id": 4250619,
-      "title": "ATL vs LA vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "ATL vs LA",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
+      "match_id": 4249867,
+      "title": "Sydney FC vs Melbourne Victory (A-League 2026-27)",
+      "match_name": "Sydney FC vs Melbourne Victory",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249867_53101_SYD_MLV_fc-Web_1792223293951.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
       "language": "English",
-      "startTime": "05:30:00 AM 07-12-2026",
+      "startTime": "11:30:00 AM 06-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 139665,
+      "title": "Feature Race vs Yas Island (F2 ABU DHABI 2026)",
+      "match_name": "Feature Race",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg",
+      "event_category": "Motorsports",
+      "event_name": "F2 ABU DHABI 2026",
+      "language": "English",
+      "startTime": "02:45:00 PM 06-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 139531,
+      "title": "Race vs Yas Marina Circuit (F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026)",
+      "match_name": "Race",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png",
+      "event_category": "Formula 1",
+      "event_name": "F1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "language": "English",
+      "startTime": "06:30:00 PM 06-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251155,
+      "title": "Day 4 - World Feed vs Albany - New Providence, Bahamas (Hero World Challenge 2026)",
+      "match_name": "Day 4 - World Feed",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg",
+      "event_category": "Golf",
+      "event_name": "Hero World Challenge 2026",
+      "language": "English",
+      "startTime": "10:00:00 PM 06-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -463,6 +482,26 @@
       "event_name": "Gelephu Men's T20I Series 2026",
       "language": "English",
       "startTime": "01:00:00 PM 07-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4250619,
+      "title": "ATL vs LA vs Palm Beach Gardens, FL (WTGL 2026)",
+      "match_name": "ATL vs LA",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/8_web.png",
+      "event_category": "Golf",
+      "event_name": "WTGL 2026",
+      "language": "English",
+      "startTime": "05:30:00 AM 07-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -723,6 +762,46 @@
       "event_name": "DP World ILT20 2026",
       "language": "English",
       "startTime": "08:00:00 PM 08-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4248766,
+      "title": "Al Gharafa vs Al-Nassr FC (AFC Champions League Elite 2026-27)",
+      "match_name": "Al Gharafa vs Al-Nassr FC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4248766_53053_AGH_ANF_fc-web.jpg",
+      "event_category": "Football",
+      "event_name": "AFC Champions League Elite 2026-27",
+      "language": "English",
+      "startTime": "09:30:00 PM 08-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249039,
+      "title": "Al Hussein vs Al Seeb Club (AFC Champions League Two 2026-27)",
+      "match_name": "Al Hussein vs Al Seeb Club",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249039_53057_HUS_ALS_fc-web_1789025065907.jpg",
+      "event_category": "Football",
+      "event_name": "AFC Champions League Two 2026-27",
+      "language": "English",
+      "startTime": "09:30:00 PM 08-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
