@@ -1,11 +1,13 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/6/2026, 4:26:42 PM IST
+# Verified: 12/6/2026, 11:54:04 PM IST
 
-#EXTINF:-1 tvg-id="4251068" tvg-name="Sharjah Warriorz Vs Mi Emirates [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Sharjah Warriorz Vs Mi Emirates [English]
-https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251093" tvg-name="Muscat Thunderers Vs Yalla Shabab Giants [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Muscat Thunderers Vs Yalla Shabab Giants [English]
-https://in-mc-vod.fancode.com/mumbai/4251093_english_hls_0d7257c7fa32817_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="139665" tvg-name="Feature Race [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Formula2_old_Match_card_1795686330431.jpg" tvg-language="English" group-title="Motorsports",ENG | Feature Race [English]
-https://in-mc-flive.fancode.com/mumbai/139665_english_dash_5260_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4251069" tvg-name="Dubai Capitals Vs Desert Vipers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Dubai Capitals Vs Desert Vipers [English]
+https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4247711" tvg-name="Getafe Cf Vs Valencia Cf [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-App.png" tvg-language="English" group-title="Football",ENG | Getafe Cf Vs Valencia Cf [English]
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247711_english_850428/ad-drm-h264/master.mpd
+#EXTINF:-1 tvg-id="4251171" tvg-name="Sporting De Gijón Vs Granada [English]" tvg-logo="https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Sporting De Gijón Vs Granada [English]
+https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251155" tvg-name="Day 4   World Feed [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 4   World Feed [English]
+https://in-mc-vod.fancode.com/mumbai/4251155_english_hls_72dc693e8037702_1ta-di_h264/index.m3u8
