@@ -1,13 +1,7 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/7/2026, 12:34:50 AM IST
+# Verified: 12/7/2026, 6:02:29 AM IST
 
-#EXTINF:-1 tvg-id="4251069" tvg-name="Dubai Capitals Vs Desert Vipers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251069_53162_DV_DC_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Dubai Capitals Vs Desert Vipers [English]
-https://in-mc-vod.fancode.com/mumbai/4251069_english_hls_6f109413f571623_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4247711" tvg-name="Getafe Cf Vs Valencia Cf [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247711_53004_GEF_VAL_FC-App.png" tvg-language="English" group-title="Football",ENG | Getafe Cf Vs Valencia Cf [English]
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247711_english_850428/ad-drm-h264/master.mpd
-#EXTINF:-1 tvg-id="4251171" tvg-name="Sporting De Gijón Vs Granada [English]" tvg-logo="https://images.fancode.com/aig/match/v1795678540546/4251171_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Sporting De Gijón Vs Granada [English]
-https://in-mc-vod.fancode.com/mumbai/4251171_english_hls_7a4cd8ce3014827_7ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251155" tvg-name="Day 4   World Feed [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Golf",ENG | Day 4   World Feed [English]
-https://in-mc-vod.fancode.com/mumbai/4251155_english_hls_72dc693e8037702_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250619" tvg-name="Atl Vs La [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/8_web.png" tvg-language="English" group-title="Golf",ENG | Atl Vs La [English]
+https://in-mc-vod.fancode.com/mumbai/4250619_english_hls_245a309c6c89562_1ta-di_h264/index.m3u8
