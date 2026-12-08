@@ -3,35 +3,14 @@
   "Brand": "AryanStreams",
   "Telegram": "https://t.me/aryanstreams",
   "name": "AryanStreams FanCode Live API",
-  "last_updated": "12/8/2026, 1:27:52 PM IST",
+  "last_updated": "12/8/2026, 1:55:55 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
   "total_matches": 38,
-  "live_matches": 2,
+  "live_matches": 1,
   "matches": [
-    {
-      "match_id": "4251323",
-      "match_name": "Nepal A Vs Bahrain [English]",
-      "title": "Nepal A Vs Bahrain [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_NEP-A_BRN_fc-app.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251323_english_hls_b737109c1032859_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251323_english_hls_b737109c1032859_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
     {
       "match_id": "4251324",
       "match_name": "Maldives Vs Bhutan [English]",
@@ -762,6 +741,26 @@
       "event_name": "ICC Cricket World Cup Qualifiers Playoff, 2026",
       "language": "English",
       "startTime": "08:45:00 AM 10-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251421,
+      "title": "Argentina Women vs China Women (FIH Pro League Women's Season 8 2026)",
+      "match_name": "Argentina Women vs China Women",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Hockey-old-copy-2.jpg",
+      "event_category": "Hockey",
+      "event_name": "FIH Pro League Women's Season 8 2026",
+      "language": "English",
+      "startTime": "06:00:00 AM 10-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
