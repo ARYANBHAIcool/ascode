@@ -1,13 +1,17 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/11/2026, 6:58:01 AM IST
+# Verified: 12/11/2026, 10:29:33 PM IST
 
-#EXTINF:-1 tvg-id="4251261" tvg-name="Pakistan Women Vs West Indies Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png" tvg-language="English" group-title="Cricket",ENG | Pakistan Women Vs West Indies Women [English]
-https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251422" tvg-name="Argentina Women Vs Great Britain Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251422_53183_ARG-W_GBR-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs Great Britain Women [English]
-https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251342" tvg-name="Court 2 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2 [English]
-https://in-mc-vod.fancode.com/mumbai/4251342_english_hls_cf941337dc86052_2ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251341" tvg-name="Court 1 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1 [English]
-https://in-mc-vod.fancode.com/mumbai/4251341_english_hls_4fd7dee48637484_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251074" tvg-name="Mi Emirates Vs Sharjah Warriorz [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251074_53162_SW_MIE_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Mi Emirates Vs Sharjah Warriorz [English]
+https://in-mc-vod.fancode.com/mumbai/4251074_english_hls_1710677e6810476_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251566" tvg-name="Mumbai Xtreme Vs Bihar Yoddhas [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Mumbai Xtreme Vs Bihar Yoddhas [English]
+https://in-mc-vod.fancode.com/mumbai/4251566_english_hls_a0a75a907353732_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4250926" tvg-name="Danube Titans  Women Vs Oca Strikers Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Cricket",ENG | Danube Titans  Women Vs Oca Strikers Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250926_english_hls_292a2fd38978060_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250988" tvg-name="Al Kholood Club Vs Al Hilal Sfc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250988_53025_ALK_AHS_FC-App_1795077050683.png" tvg-language="English" group-title="Football",ENG | Al Kholood Club Vs Al Hilal Sfc [English]
+https://in-mc-vod.fancode.com/mumbai/4250988_english_hls_8f83b739f55890_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251158" tvg-name="Atp Next Gen Finals 2026 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="Tennis",ENG | Atp Next Gen Finals 2026 [English]
+https://in-mc-vod.fancode.com/mumbai/4251158_english_hls_40f5e24b0261888_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250891" tvg-name="Day 1   Featured Groups [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="Golf",ENG | Day 1   Featured Groups [English]
+https://in-mc-vod.fancode.com/mumbai/4250891_english_hls_330a7ed5bd70597_2ta-di_h264/index.m3u8
