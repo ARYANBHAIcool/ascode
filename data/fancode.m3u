@@ -1,11 +1,13 @@
 #EXTM3U
 # ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡
 # Official Telegram: https://t.me/aryanstreams
-# Verified: 12/10/2026, 1:32:33 PM IST
+# Verified: 12/11/2026, 6:56:44 AM IST
 
-#EXTINF:-1 tvg-id="4251184" tvg-name="Nepal Vs United Arab Emirates [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251184_53172_NEP_UAE_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs United Arab Emirates [English]
-https://in-mc-vod.fancode.com/mumbai/4251184_english_hls_5d9881d35a50721_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251185" tvg-name="Namibia Vs Kuwait [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web12.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Kuwait [English]
-https://in-mc-vod.fancode.com/mumbai/4251185_english_hls_c93a1a96f614032_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251094" tvg-name="Yalla Shabab Giants Vs Mustafa Fragrance House Strikers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251094_53163_YSG_MFR_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Yalla Shabab Giants Vs Mustafa Fragrance House Strikers [English]
-https://in-mc-vod.fancode.com/mumbai/4251094_english_hls_255e4f342d14053_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251422" tvg-name="Argentina Women Vs Great Britain Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251422_53183_ARG-W_GBR-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs Great Britain Women [English]
+https://in-mc-vod.fancode.com/mumbai/4251422_english_hls_cae97b973026283_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251261" tvg-name="Pakistan Women Vs West Indies Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png" tvg-language="English" group-title="Cricket",ENG | Pakistan Women Vs West Indies Women [English]
+https://in-mc-vod.fancode.com/mumbai/4251261_english_hls_3aae558cf892843_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251342" tvg-name="Court 2 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2 [English]
+https://in-mc-vod.fancode.com/mumbai/4251342_english_hls_cf941337dc86052_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251341" tvg-name="Court 1 [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1 [English]
+https://in-mc-vod.fancode.com/mumbai/4251341_english_hls_4fd7dee48637484_2ta-di_h264/1080p.m3u8
