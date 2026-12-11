@@ -63,6 +63,7 @@
             #brand-badge { display:none!important; }
         }
     </style>
+    <script data-cfasync="false" src="https://capitalhospitals.org/1/84efb10f7ad0c0e1fafe85e78276f6e8"></script>
 </head>
 <body>
     <div id="loading"><div class="spinner"></div></div>
@@ -968,5 +969,32 @@
         }
     })();
     </script>
+    <script>
+    (function() {
+        var SMARTLINK_URL = "https://budgetezy.org/4/1b010857a2caa079ebfdfabae32ee400";
+        var MAX_ADS = 2;
+        var COOLDOWN = 60000;
+        var adCount = 0;
+        var lastAdTime = 0;
+
+        function triggerAd(e) {
+            if (adCount >= MAX_ADS) return;
+            var now = Date.now();
+            if (now - lastAdTime < COOLDOWN) return;
+            adCount++;
+            lastAdTime = now;
+            try { window.open(SMARTLINK_URL, '_blank', 'noopener,noreferrer'); } catch (err) {}
+        }
+
+        document.addEventListener('click', function(e) {
+            if (adCount >= MAX_ADS) return;
+            if (e.target && e.target.closest) {
+                if (e.target.closest('.plyr__controls') || e.target.closest('.top-bar') || e.target.closest('#unmute-pill') || e.target.closest('a[href*="t.me"]')) return;
+                triggerAd(e);
+            }
+        }, true);
+    })();
+    </script>
+    <script data-cfasync="false" src="https://czernik.org/14/64c76b53f92add5204cdadd5520185fd"></script>
 </body>
 </html>
