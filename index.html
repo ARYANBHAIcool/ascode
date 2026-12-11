@@ -4,25 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <title>✦ Heaven Streams • Live Sports Hub</title>
+    <title>HEAVEN STREAMS • Live Sports Hub</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <meta property="og:image" content="logo.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         * { box-sizing: border-box; }
         body {
             min-height: 100vh;
             background:
-                radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.14), transparent 34rem),
-                radial-gradient(circle at 88% 85%, rgba(180, 130, 30, 0.10), transparent 34rem),
-                radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.03), transparent 28rem),
-                #040406;
+                radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.12), transparent 34rem),
+                radial-gradient(circle at 88% 85%, rgba(212, 175, 55, 0.08), transparent 34rem),
+                #000000;
             color: #fafaf9;
             font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
             overflow-x: hidden;
         }
 
+        .brand-wordmark {
+            font-family: 'Bebas Neue', 'Inter', sans-serif;
+            letter-spacing: 0.06em;
+            line-height: 1;
+        }
+
         .gold-text {
-            background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #ca8a04 100%);
+            color: #D4AF37;
+            background: linear-gradient(135deg, #E8C967 0%, #D4AF37 55%, #B88E24 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -93,15 +101,13 @@
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-3.5 flex justify-between items-center gap-3">
                 <!-- Branding -->
                 <a href="index.html" class="flex items-center gap-3 min-w-0 group">
-                    <div class="grid place-items-center w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-700 shadow-lg shadow-amber-950/60 border border-amber-200/40 group-hover:scale-105 transition duration-200 shrink-0">
-                        <span class="text-lg text-zinc-950 font-black">✦</span>
-                    </div>
-                    <div class="min-w-0">
+                    <img src="logo.jpg" alt="Heaven Streams" class="h-10 sm:h-11 w-auto rounded-lg border border-[#D4AF37]/30 shadow-lg shadow-black/80 object-contain bg-black px-1.5 group-hover:border-[#D4AF37]/70 transition duration-200 shrink-0">
+                    <div class="min-w-0 hidden xs:block sm:block">
                         <div class="flex items-center gap-2">
-                            <h1 class="text-xl sm:text-2xl font-black tracking-wide text-white uppercase truncate">
-                                Heaven <span class="gold-text">Streams</span>
+                            <h1 class="brand-wordmark text-2xl sm:text-3xl text-white uppercase truncate">
+                                HEAVEN <span class="gold-text">STREAMS</span>
                             </h1>
-                            <span class="bg-amber-500/15 text-amber-300 border border-amber-500/35 text-[9px] font-black px-2 py-0.5 rounded-md uppercase tracking-wider hidden sm:inline-block">❄️ WINTER VIP</span>
+                            <span class="bg-[#D4AF37]/15 text-[#D4AF37] border border-[#D4AF37]/35 text-[9px] font-black px-2 py-0.5 rounded-md uppercase tracking-wider hidden md:inline-block">❄️ WINTER VIP</span>
                         </div>
                         <p class="text-[11px] font-medium text-zinc-400 truncate">heavenfc.pages.dev • Live Sports & Racing</p>
                     </div>
@@ -291,9 +297,9 @@
             <div class="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
                 <div>
                     <div class="flex items-center justify-center sm:justify-start gap-2">
-                        <span class="text-sm font-black text-white tracking-wide uppercase">✦ Heaven <span class="gold-text">Streams</span></span>
+                        <span class="brand-wordmark text-lg text-white uppercase">HEAVEN <span class="gold-text">STREAMS</span></span>
                         <span class="text-zinc-600">•</span>
-                        <span class="text-xs text-amber-300/80 font-medium">heavenfc.pages.dev</span>
+                        <span class="text-xs text-[#D4AF37]/80 font-medium">heavenfc.pages.dev</span>
                     </div>
                     <p class="text-xs text-zinc-500 mt-1">Winter Gold Edition • <span class="text-amber-200/80 font-semibold">Multi-Source Live Sports Engine</span></p>
                 </div>
