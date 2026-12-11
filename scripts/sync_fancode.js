@@ -264,7 +264,7 @@ function parseFanCodeDate(str) {
 
 async function syncFanCode() {
     const timestamp = new Date().toLocaleString('en-US', { timeZone: 'Asia/Kolkata' });
-    console.log(`[${timestamp} IST] 🔄 Starting AryanStreams Real-Time Stream Verification & Ingestion Engine...`);
+    console.log(`[${timestamp} IST] 🔄 Starting Heaven Streams Real-Time Stream Verification & Ingestion Engine...`);
 
     const rawStreamsPool = [];
     const matchesMap = new Map();
@@ -515,8 +515,8 @@ async function syncFanCode() {
 
     // Generate verified data/fancode.m3u
     let m3uOutput = '#EXTM3U\n';
-    m3uOutput += '# ⚡ ARYANSTREAMS • FANCODE PRO LIVE HUB ⚡\n';
-    m3uOutput += '# Official Telegram: https://t.me/aryanstreams\n';
+    m3uOutput += '# ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦\n';
+    m3uOutput += '# Official Telegram: https://t.me/HavenStreams\n';
     m3uOutput += `# Verified: ${timestamp} IST\n\n`;
 
     let liveCount = 0;
@@ -536,10 +536,10 @@ async function syncFanCode() {
 
     // Generate verified data/fancode.json
     const jsonOutput = {
-        Author: '✨ ARYAN ✨',
-        Brand: 'AryanStreams',
-        Telegram: 'https://t.me/aryanstreams',
-        name: 'AryanStreams FanCode Live API',
+        Author: '✦ HEAVEN STREAMS ✦',
+        Brand: 'Heaven Streams',
+        Telegram: 'https://t.me/HavenStreams',
+        name: 'Heaven Streams FanCode Live API',
         last_updated: `${timestamp} IST`,
         headers: {
             'User-Agent': 'ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1',

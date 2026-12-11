@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <title>⚡ AryanStreams • FanCode Live Sports Hub</title>
+    <title>✦ Heaven Streams • Live Sports Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
@@ -12,40 +12,49 @@
         body {
             min-height: 100vh;
             background:
-                radial-gradient(circle at 10% 10%, rgba(239, 68, 68, 0.16), transparent 32rem),
-                radial-gradient(circle at 90% 90%, rgba(99, 102, 241, 0.14), transparent 32rem),
-                #070a12;
-            color: #f8fafc;
+                radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.14), transparent 34rem),
+                radial-gradient(circle at 88% 85%, rgba(180, 130, 30, 0.10), transparent 34rem),
+                radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.03), transparent 28rem),
+                #040406;
+            color: #fafaf9;
             font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
             overflow-x: hidden;
         }
 
+        .gold-text {
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #ca8a04 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
         .glass-nav {
-            background: rgba(7, 10, 18, 0.82);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(5, 5, 7, 0.86);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.65);
         }
 
         .match-card {
-            background: rgba(15, 23, 42, 0.55);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            backdrop-filter: blur(14px);
+            background: linear-gradient(180deg, rgba(16, 16, 20, 0.88) 0%, rgba(9, 9, 12, 0.92) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.16);
+            backdrop-filter: blur(16px);
             transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .match-card:hover {
             transform: translateY(-4px);
-            border-color: rgba(239, 68, 68, 0.45);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55), 0 0 25px rgba(239, 68, 68, 0.15);
+            border-color: rgba(234, 179, 8, 0.55);
+            box-shadow: 0 20px 44px rgba(0, 0, 0, 0.78), 0 0 26px rgba(212, 175, 55, 0.16);
         }
 
         .match-card.is-live {
-            border-color: rgba(239, 68, 68, 0.3);
+            border-color: rgba(234, 179, 8, 0.36);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(253, 224, 71, 0.1);
         }
         .match-card.is-live:hover {
-            border-color: #ef4444;
-            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6), 0 0 30px rgba(239, 68, 68, 0.25);
+            border-color: #eab308;
+            box-shadow: 0 22px 48px rgba(0, 0, 0, 0.82), 0 0 32px rgba(234, 179, 8, 0.25);
         }
 
         .filter-btn {
@@ -56,9 +65,9 @@
         }
 
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #070a12; }
-        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
-        ::-webkit-scrollbar-thumb:hover { background: #ef4444; }
+        ::-webkit-scrollbar-track { background: #040406; }
+        ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ca8a04; }
 
         body.modal-open { overflow: hidden; }
 
@@ -71,48 +80,45 @@
             border: none;
         }
 
-        @keyframes pulse-subtle {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.85; transform: scale(1.02); }
-        }
         .live-glow {
-            box-shadow: 0 0 20px rgba(239, 68, 68, 0.45);
+            box-shadow: 0 0 18px rgba(234, 179, 8, 0.55);
         }
     </style>
 </head>
 <body>
-    <div class="min-h-screen flex flex-col justify-between">
+    <canvas id="snow-canvas" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:35;"></canvas>
+    <div class="min-h-screen flex flex-col justify-between relative z-10">
         <!-- Top Navigation -->
         <header class="glass-nav sticky top-0 z-40 w-full">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 py-3.5 flex justify-between items-center gap-3">
                 <!-- Branding -->
                 <a href="index.html" class="flex items-center gap-3 min-w-0 group">
-                    <div class="grid place-items-center w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 via-rose-600 to-indigo-600 shadow-lg shadow-red-950/50 group-hover:scale-105 transition duration-200 shrink-0">
-                        <span class="text-lg">⚡</span>
+                    <div class="grid place-items-center w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-700 shadow-lg shadow-amber-950/60 border border-amber-200/40 group-hover:scale-105 transition duration-200 shrink-0">
+                        <span class="text-lg text-zinc-950 font-black">✦</span>
                     </div>
                     <div class="min-w-0">
                         <div class="flex items-center gap-2">
                             <h1 class="text-xl sm:text-2xl font-black tracking-wide text-white uppercase truncate">
-                                Aryan<span class="text-red-500">Streams</span>
+                                Heaven <span class="gold-text">Streams</span>
                             </h1>
-                            <span class="bg-red-500/20 text-red-400 border border-red-500/30 text-[9px] font-black px-1.5 py-0.5 rounded uppercase tracking-wider hidden sm:inline-block">FANCODE PRO</span>
+                            <span class="bg-amber-500/15 text-amber-300 border border-amber-500/35 text-[9px] font-black px-2 py-0.5 rounded-md uppercase tracking-wider hidden sm:inline-block">❄️ WINTER VIP</span>
                         </div>
-                        <p class="text-[11px] font-medium text-slate-400 truncate">Official Live Sports & Racing Hub</p>
+                        <p class="text-[11px] font-medium text-zinc-400 truncate">heavenfc.pages.dev • Live Sports & Racing</p>
                     </div>
                 </a>
 
                 <!-- Right Action Buttons -->
                 <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-                    <div class="flex items-center gap-2 text-xs font-bold text-slate-200 bg-slate-900/80 px-3 py-1.5 rounded-xl border border-slate-700/80 shadow-inner">
+                    <div class="flex items-center gap-2 text-xs font-bold text-amber-100 bg-zinc-950/90 px-3 py-1.5 rounded-xl border border-amber-500/30 shadow-inner">
                         <span class="w-2 h-2 bg-red-500 rounded-full animate-ping"></span>
-                        <span id="live-count" class="text-red-400 font-extrabold">0</span> <span class="hidden sm:inline">LIVE</span>
+                        <span id="live-count" class="text-amber-400 font-extrabold">0</span> <span class="hidden sm:inline text-zinc-300">LIVE</span>
                     </div>
 
-                    <a href="https://t.me/aryanstreams" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold bg-[#2AABEE] hover:bg-[#2298D6] text-white px-3 sm:px-3.5 py-1.5 rounded-xl transition duration-200 shadow-lg shadow-[#2AABEE]/20 hover:scale-105 shrink-0">
+                    <a href="https://t.me/HavenStreams" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-extrabold bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600 hover:from-amber-200 hover:to-amber-500 text-zinc-950 px-3 sm:px-3.5 py-1.5 rounded-xl transition duration-200 shadow-lg shadow-amber-900/30 hover:scale-105 shrink-0">
                         <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                             <path d="M21.944 4.667a1.45 1.45 0 0 0-1.63-.252L3.41 11.07c-.94.37-.91 1.71.047 2.038l4.253 1.456 1.626 5.081c.292.913 1.46 1.18 2.12.486l2.44-2.565 4.364 3.176c.827.602 2.006.129 2.205-.876l2.284-13.608a1.45 1.45 0 0 0-.805-1.591ZM8.18 13.29l8.307-5.113c.385-.237.781.283.452.594l-6.86 6.49-.268 2.793-1.03-3.224a1.25 1.25 0 0 0-.601-1.54Z"/>
                         </svg>
-                        <span class="hidden sm:inline">Join Telegram</span>
+                        <span class="hidden sm:inline">@HavenStreams</span>
                         <span class="sm:hidden">Telegram</span>
                     </a>
                 </div>
@@ -125,154 +131,154 @@
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 sm:mb-8">
                 <!-- Instant Search Input -->
                 <div class="relative w-full md:max-w-md">
-                    <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                    <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-amber-500/70">
                         <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
                         </svg>
                     </div>
-                    <input type="text" id="match-search" placeholder="Search matches, F1, teams (e.g. F1, Paris, Derby)..." class="w-full bg-slate-900/80 border border-slate-700/80 focus:border-red-500 rounded-xl pl-10 pr-9 py-2 text-xs sm:text-sm text-slate-100 placeholder-slate-400 backdrop-blur-md focus:outline-none transition">
-                    <button id="clear-search" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-white">✕</button>
+                    <input type="text" id="match-search" placeholder="Search matches, F1, teams (e.g. F1, Paris, Derby)..." class="w-full bg-zinc-950/90 border border-amber-500/25 focus:border-amber-400 rounded-xl pl-10 pr-9 py-2.5 text-xs sm:text-sm text-zinc-100 placeholder-zinc-500 backdrop-blur-md focus:outline-none transition shadow-inner">
+                    <button id="clear-search" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-zinc-400 hover:text-amber-300">✕</button>
                 </div>
 
                 <!-- Live Auto-Sync Status Indicator -->
-                <div class="flex items-center gap-2 text-xs text-slate-400 shrink-0">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                    <span>Multi-Source Engine: <strong class="text-slate-300 font-semibold">Active</strong></span>
+                <div class="flex items-center gap-2 text-xs text-zinc-400 shrink-0 bg-zinc-950/70 border border-amber-500/15 px-3 py-1.5 rounded-xl">
+                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                    <span>Winter Gold Engine: <strong class="text-amber-300 font-semibold">Active</strong></span>
                 </div>
             </div>
 
             <!-- Filter Categories -->
             <div id="filters" class="flex flex-wrap gap-2 mb-8">
-                <button class="filter-btn bg-red-600 text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold shadow-lg shadow-red-950/30">🔥 All</button>
+                <button class="filter-btn bg-gradient-to-r from-amber-400 to-yellow-600 text-zinc-950 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold shadow-lg shadow-amber-950/40">✦ All</button>
             </div>
 
             <!-- Loader -->
             <div id="loader" class="flex flex-col items-center justify-center py-32">
-                <div class="w-12 h-12 border-4 border-slate-700 border-t-red-500 rounded-full animate-spin mb-4"></div>
-                <p class="text-slate-400 font-medium tracking-wide">Syncing AryanStreams live feeds...</p>
+                <div class="w-12 h-12 border-4 border-zinc-800 border-t-amber-400 rounded-full animate-spin mb-4"></div>
+                <p class="text-amber-200/70 font-medium tracking-wide">Syncing Heaven Streams live feeds...</p>
             </div>
 
             <!-- Live Matches Grid Section -->
             <div id="live-section" class="mb-12 hidden">
-                <div class="flex items-center justify-between gap-3 mb-5 border-b border-slate-800/80 pb-3">
+                <div class="flex items-center justify-between gap-3 mb-5 border-b border-amber-500/20 pb-3">
                     <h2 class="text-xl sm:text-2xl font-black text-white flex items-center gap-2.5">
-                        <span class="w-3 h-3 bg-red-500 rounded-full animate-pulse live-glow"></span>
-                        Live Matches
+                        <span class="w-3 h-3 bg-amber-400 rounded-full animate-pulse live-glow"></span>
+                        Live <span class="gold-text">Matches</span>
                     </h2>
-                    <span class="text-xs font-bold text-red-400 bg-red-500/10 border border-red-500/20 px-2.5 py-1 rounded-lg uppercase tracking-wider">Broadcasting Now</span>
+                    <span class="text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 rounded-lg uppercase tracking-wider">Broadcasting Now</span>
                 </div>
                 <div id="live-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
             </div>
 
             <!-- Upcoming Events Grid Section -->
             <div id="upcoming-section" class="mb-12 hidden">
-                <div class="flex items-center justify-between gap-3 mb-5 border-b border-slate-800/80 pb-3">
-                    <h2 class="text-xl sm:text-2xl font-black text-slate-300 flex items-center gap-2.5">
-                        <span class="w-2.5 h-2.5 bg-indigo-500 rounded-full"></span>
+                <div class="flex items-center justify-between gap-3 mb-5 border-b border-zinc-800/80 pb-3">
+                    <h2 class="text-xl sm:text-2xl font-black text-zinc-200 flex items-center gap-2.5">
+                        <span class="w-2.5 h-2.5 bg-amber-500/70 rounded-full"></span>
                         Upcoming Schedule
                     </h2>
-                    <span class="text-xs font-medium text-slate-400">All times in IST (Indian Standard Time)</span>
+                    <span class="text-xs font-medium text-zinc-400">All times in IST (Indian Standard Time)</span>
                 </div>
                 <div id="upcoming-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
             </div>
 
             <!-- No Matches Empty State -->
             <div id="empty-state" class="hidden text-center py-20">
-                <div class="text-4xl mb-3">🔍</div>
-                <h3 class="text-lg font-bold text-white mb-1">No Matches Found</h3>
-                <p class="text-xs text-slate-400">Try searching with a different term or clearing your category filter.</p>
+                <div class="text-4xl mb-3">❄️</div>
+                <h3 class="text-lg font-bold text-amber-200 mb-1">No Matches Found</h3>
+                <p class="text-xs text-zinc-400">Try searching with a different term or clearing your category filter.</p>
             </div>
         </main>
 
         <!-- Video Player Modal -->
         <div id="player-modal" class="fixed inset-0 bg-black/95 hidden z-50 flex-col items-center justify-center p-2 sm:p-5 backdrop-blur-md">
             <div class="w-full max-w-5xl relative flex flex-col gap-3">
-                <div class="flex items-center justify-between gap-3 rounded-xl border border-slate-800 bg-slate-950/90 px-3 sm:px-4 py-3 shadow-2xl">
+                <div class="flex items-center justify-between gap-3 rounded-xl border border-amber-500/25 bg-zinc-950/95 px-3 sm:px-4 py-3 shadow-2xl">
                     <div class="min-w-0">
                         <div class="flex items-center gap-2">
-                            <span class="inline-flex items-center gap-1.5 text-white font-black text-xs bg-red-600 px-2 py-0.5 rounded shadow">
-                                <span class="w-1.5 h-1.5 bg-white rounded-full animate-pulse"></span>LIVE
+                            <span class="inline-flex items-center gap-1.5 text-zinc-950 font-black text-xs bg-gradient-to-r from-amber-300 to-yellow-500 px-2 py-0.5 rounded shadow">
+                                <span class="w-1.5 h-1.5 bg-red-600 rounded-full animate-pulse"></span>LIVE
                             </span>
-                            <span id="player-event" class="text-xs text-slate-400 truncate"></span>
+                            <span id="player-event" class="text-xs text-zinc-400 truncate"></span>
                         </div>
-                        <h2 id="player-title" class="mt-1 text-base sm:text-lg font-bold text-slate-100 truncate"></h2>
+                        <h2 id="player-title" class="mt-1 text-base sm:text-lg font-bold text-zinc-100 truncate"></h2>
                         <div id="modal-lang-selector" class="mt-2 flex items-center gap-2 flex-wrap hidden">
-                            <span class="text-xs text-indigo-400 font-bold flex items-center gap-1">🌐 Audio:</span>
+                            <span class="text-xs text-amber-400 font-bold flex items-center gap-1">🌐 Audio:</span>
                             <div id="modal-lang-buttons" class="flex items-center gap-1.5 flex-wrap"></div>
                         </div>
                     </div>
 
                     <div class="flex items-center gap-2 shrink-0 flex-wrap sm:flex-nowrap">
-                        <a href="https://t.me/aryanstreams" target="_blank" rel="noreferrer" class="border border-[#2AABEE] hover:bg-[#2AABEE] text-[#2AABEE] hover:text-white rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-[#2AABEE]/10 shrink-0">
+                        <a href="https://t.me/HavenStreams" target="_blank" rel="noreferrer" class="border border-amber-500/50 hover:bg-amber-500 text-amber-300 hover:text-zinc-950 rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-amber-500/10 shrink-0">
                             <svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24"><path d="M21.944 4.667a1.45 1.45 0 0 0-1.63-.252L3.41 11.07c-.94.37-.91 1.71.047 2.038l4.253 1.456 1.626 5.081c.292.913 1.46 1.18 2.12.486l2.44-2.565 4.364 3.176c.827.602 2.006.129 2.205-.876l2.284-13.608a1.45 1.45 0 0 0-.805-1.591ZM8.18 13.29l8.307-5.113c.385-.237.781.283.452.594l-6.86 6.49-.268 2.793-1.03-3.224a1.25 1.25 0 0 0-.601-1.54Z"/></svg>
                             Telegram
                         </a>
-                        <a id="btn-full-player" href="player.html" target="_blank" class="border border-slate-700 hover:border-slate-400 text-slate-300 hover:text-white rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-slate-900/60 shrink-0">
+                        <a id="btn-full-player" href="player.html" target="_blank" class="border border-zinc-700 hover:border-amber-400 text-zinc-300 hover:text-white rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-zinc-900/80 shrink-0">
                             ⛶ Full Player
                         </a>
                         <div class="relative inline-block text-left" id="modal-quality-wrapper">
-                            <button type="button" id="btn-modal-quality" class="border border-slate-700 hover:border-indigo-400 text-slate-200 hover:text-white rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-slate-900/60 shrink-0">
-                                <svg class="h-3.5 w-3.5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <button type="button" id="btn-modal-quality" class="border border-zinc-700 hover:border-amber-400 text-zinc-200 hover:text-white rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-bold text-xs bg-zinc-900/80 shrink-0">
+                                <svg class="h-3.5 w-3.5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
                                 </svg>
                                 <span id="current-quality-label">Auto</span>
                             </button>
-                            <div id="modal-quality-dropdown" class="hidden absolute right-0 mt-2 w-32 rounded-lg bg-slate-800 border border-slate-700 shadow-2xl py-1 z-50"></div>
+                            <div id="modal-quality-dropdown" class="hidden absolute right-0 mt-2 w-32 rounded-lg bg-zinc-900 border border-amber-500/25 shadow-2xl py-1 z-50"></div>
                         </div>
-                        <button type="button" id="btn-share-match" class="border border-indigo-700 hover:border-indigo-500 text-indigo-400 hover:text-indigo-200 rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-medium text-xs bg-indigo-950/40">
+                        <button type="button" id="btn-share-match" class="border border-amber-500/40 hover:border-amber-400 text-amber-300 hover:text-amber-100 rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-medium text-xs bg-amber-950/30">
                             <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 10.742l4.636-2.318M8.684 13.258l4.636 2.318m6-4.576a3 3 0 11-6 0 3 3 0 016 0zm-6-5.736a3 3 0 11-6 0 3 3 0 016 0zm0 11.472a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
                             Share
                         </button>
-                        <button type="button" id="close-player" onclick="closePlayer()" class="border border-slate-700 hover:border-white hover:text-white text-slate-300 rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-medium text-xs bg-slate-900/60">
+                        <button type="button" id="close-player" onclick="closePlayer()" class="border border-zinc-700 hover:border-white hover:text-white text-zinc-300 rounded-lg px-2.5 sm:px-3 py-2 transition-all flex items-center gap-1.5 font-medium text-xs bg-zinc-900/80">
                             ✕ Close
                         </button>
                     </div>
                 </div>
 
-                <div class="w-full bg-black rounded-xl overflow-hidden shadow-2xl border border-slate-800 relative" style="aspect-ratio: 16 / 9;">
+                <div class="w-full bg-black rounded-xl overflow-hidden shadow-2xl border border-amber-500/20 relative" style="aspect-ratio: 16 / 9;">
                     <video id="native-video" controls autoplay muted playsinline referrerpolicy="no-referrer"></video>
-                    <div id="player-message" class="hidden absolute inset-0 items-center justify-center bg-black/80 text-center px-6 text-sm text-slate-300"></div>
+                    <div id="player-message" class="hidden absolute inset-0 items-center justify-center bg-black/80 text-center px-6 text-sm text-zinc-300"></div>
                 </div>
             </div>
         </div>
 
         <!-- Quality Selection Modal -->
-        <div id="quality-modal" class="fixed inset-0 bg-black/90 hidden z-[60] items-center justify-center p-4 backdrop-blur-sm">
-            <div class="w-full max-w-[360px] rounded-2xl bg-[#0f1420] border border-slate-800 shadow-2xl overflow-hidden flex flex-col">
-                <div class="p-4 bg-gradient-to-r from-slate-950 to-slate-900 text-center border-b border-slate-800 flex items-center justify-center gap-2.5">
-                    <span class="text-red-500 text-lg">⚡</span>
-                    <h3 class="text-base font-black text-white">Select Stream Quality</h3>
+        <div id="quality-modal" class="fixed inset-0 bg-black/90 hidden z-[60] items-center justify-center p-4 backdrop-blur-md">
+            <div class="w-full max-w-[360px] rounded-2xl bg-[#09090c] border border-amber-500/30 shadow-2xl shadow-amber-950/30 overflow-hidden flex flex-col">
+                <div class="p-4 bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 text-center border-b border-amber-500/20 flex items-center justify-center gap-2.5">
+                    <span class="text-amber-400 text-lg">✦</span>
+                    <h3 class="text-base font-black text-white tracking-wide">Select Stream Quality</h3>
                 </div>
-                <div id="quality-lang-wrapper" class="px-4 py-2.5 bg-slate-900/90 border-b border-slate-800 hidden">
-                    <div class="text-[11px] text-slate-400 font-bold mb-1.5 flex items-center gap-1">🎙️ Commentary Language:</div>
+                <div id="quality-lang-wrapper" class="px-4 py-2.5 bg-zinc-950/90 border-b border-amber-500/15 hidden">
+                    <div class="text-[11px] text-amber-300/80 font-bold mb-1.5 flex items-center gap-1">🎙️ Commentary Language:</div>
                     <div id="quality-lang-list" class="flex gap-1.5 flex-wrap"></div>
                 </div>
                 <div class="p-5 flex flex-col gap-2.5" id="quality-list"></div>
-                <div class="p-3.5 text-center border-t border-slate-800 bg-slate-950/80">
-                    <button onclick="closeModal()" class="text-xs font-bold text-slate-400 hover:text-white transition">Cancel</button>
+                <div class="p-3.5 text-center border-t border-amber-500/15 bg-zinc-950/90">
+                    <button onclick="closeModal()" class="text-xs font-bold text-zinc-400 hover:text-amber-300 transition">Cancel</button>
                 </div>
             </div>
         </div>
 
         <!-- Telegram Modal -->
-        <div id="telegram-modal" class="fixed inset-0 bg-black/90 hidden z-[70] items-center justify-center p-4 backdrop-blur-sm">
-            <div class="w-full max-w-[340px] rounded-2xl bg-[#0f1420] border border-slate-800 shadow-2xl overflow-hidden flex flex-col text-center">
+        <div id="telegram-modal" class="fixed inset-0 bg-black/90 hidden z-[70] items-center justify-center p-4 backdrop-blur-md">
+            <div class="w-full max-w-[340px] rounded-2xl bg-[#09090c] border border-amber-500/30 shadow-2xl overflow-hidden flex flex-col text-center">
                 <div class="p-6">
-                    <div class="mx-auto mb-4 grid h-16 w-16 place-items-center rounded-2xl bg-[#2AABEE] shadow-lg shadow-[#2AABEE]/30">
-                        <svg class="h-8 w-8 text-white fill-current" viewBox="0 0 24 24">
+                    <div class="mx-auto mb-4 grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-600 shadow-lg shadow-amber-900/40">
+                        <svg class="h-8 w-8 text-zinc-950 fill-current" viewBox="0 0 24 24">
                             <path d="M21.944 4.667a1.45 1.45 0 0 0-1.63-.252L3.41 11.07c-.94.37-.91 1.71.047 2.038l4.253 1.456 1.626 5.081c.292.913 1.46 1.18 2.12.486l2.44-2.565 4.364 3.176c.827.602 2.006.129 2.205-.876l2.284-13.608a1.45 1.45 0 0 0-.805-1.591ZM8.18 13.29l8.307-5.113c.385-.237.781.283.452.594l-6.86 6.49-.268 2.793-1.03-3.224a1.25 1.25 0 0 0-.601-1.54Z"/>
                         </svg>
                     </div>
-                    <h3 class="text-xl font-black text-white mb-2">Join AryanStreams Telegram</h3>
-                    <p class="text-xs text-slate-400 mb-6">Never miss a match! Get real-time alerts, Formula 1 feeds, and backup links instantly.</p>
+                    <h3 class="text-xl font-black text-white mb-2">Join Heaven Streams</h3>
+                    <p class="text-xs text-zinc-400 mb-6">Never miss a match! Get real-time alerts, Formula 1 feeds, and backup links instantly.</p>
                     
                     <div class="flex flex-col gap-2.5">
-                        <a href="https://t.me/aryanstreams" target="_blank" rel="noreferrer" class="w-full bg-[#2AABEE] hover:bg-[#2298D6] text-white py-2.5 rounded-xl text-xs font-bold transition shadow-md flex items-center justify-center gap-1.5">
-                            Join @aryanstreams
+                        <a href="https://t.me/HavenStreams" target="_blank" rel="noreferrer" class="w-full bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600 hover:from-amber-200 hover:to-amber-500 text-zinc-950 py-2.5 rounded-xl text-xs font-extrabold transition shadow-md flex items-center justify-center gap-1.5">
+                            Join @HavenStreams
                         </a>
-                        <button id="btn-continue-stream" class="w-full bg-slate-900 border border-slate-700 hover:border-slate-400 text-slate-300 hover:text-white py-2.5 rounded-xl text-xs font-bold transition">
+                        <button id="btn-continue-stream" class="w-full bg-zinc-900 border border-zinc-700 hover:border-amber-400 text-zinc-300 hover:text-white py-2.5 rounded-xl text-xs font-bold transition">
                             Continue to Stream
                         </button>
                     </div>
@@ -281,22 +287,22 @@
         </div>
 
         <!-- Footer -->
-        <footer class="mt-20 border-t border-slate-800/80 bg-slate-950/70 backdrop-blur-md py-8">
+        <footer class="mt-20 border-t border-amber-500/20 bg-zinc-950/85 backdrop-blur-md py-8">
             <div class="mx-auto max-w-7xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
                 <div>
                     <div class="flex items-center justify-center sm:justify-start gap-2">
-                        <span class="text-sm font-black text-white tracking-wide uppercase">⚡ Aryan<span class="text-red-500">Streams</span></span>
-                        <span class="text-slate-600">•</span>
-                        <span class="text-xs text-slate-400 font-medium">FanCode Pro Live Engine</span>
+                        <span class="text-sm font-black text-white tracking-wide uppercase">✦ Heaven <span class="gold-text">Streams</span></span>
+                        <span class="text-zinc-600">•</span>
+                        <span class="text-xs text-amber-300/80 font-medium">heavenfc.pages.dev</span>
                     </div>
-                    <p class="text-xs text-slate-500 mt-1">Written and Directed by <span class="text-slate-300 font-bold">✨ ARYAN ✨</span> • Multi-Source Upstream Aggregator</p>
+                    <p class="text-xs text-zinc-500 mt-1">Winter Gold Edition • <span class="text-amber-200/80 font-semibold">Multi-Source Live Sports Engine</span></p>
                 </div>
                 <div class="flex items-center gap-3">
-                    <a href="https://t.me/aryanstreams" target="_blank" rel="noreferrer" class="text-xs font-bold text-[#2AABEE] hover:underline flex items-center gap-1">
-                        <span>✈️ Join Telegram @aryanstreams</span>
+                    <a href="https://t.me/HavenStreams" target="_blank" rel="noreferrer" class="text-xs font-bold text-amber-400 hover:text-amber-300 hover:underline flex items-center gap-1">
+                        <span>✈️ Join Telegram @HavenStreams</span>
                     </a>
-                    <span class="text-slate-600">•</span>
-                    <span class="text-xs text-slate-500 font-medium">99.9% Uptime</span>
+                    <span class="text-zinc-600">•</span>
+                    <span class="text-xs text-zinc-500 font-medium">99.9% Uptime</span>
                 </div>
             </div>
         </footer>
@@ -694,17 +700,17 @@ function cleanCategory(cat) {
 
             qualities.forEach(q => {
                 const btn = document.createElement("button");
-                btn.className = "w-full bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 hover:border-red-500 text-white py-2.5 rounded-xl text-xs sm:text-sm font-bold flex justify-between items-center px-4 transition duration-200 shadow-sm";
+                btn.className = "w-full bg-zinc-950/90 hover:bg-zinc-900 border border-amber-500/25 hover:border-amber-400 text-white py-2.5 rounded-xl text-xs sm:text-sm font-bold flex justify-between items-center px-4 transition duration-200 shadow-sm";
                 const isHd = q.isHd || parseInt(q.res) >= 720;
                 const isRecommended = (q.res === "Auto");
                 
                 let badgeText = '';
                 if (isRecommended) {
-                    badgeText = '<span class="bg-emerald-600 px-2 py-0.5 rounded text-[10px] font-black text-white">Recommended • Zero Lag</span>';
+                    badgeText = '<span class="bg-gradient-to-r from-amber-300 to-yellow-500 px-2 py-0.5 rounded text-[10px] font-black text-zinc-950">Recommended • Zero Lag</span>';
                 } else if (q.res === "720p") {
-                    badgeText = '<span class="bg-indigo-600 px-2 py-0.5 rounded text-[10px] font-black text-white">HD Smooth</span>';
+                    badgeText = '<span class="bg-amber-500/20 border border-amber-400/40 px-2 py-0.5 rounded text-[10px] font-black text-amber-300">HD Smooth</span>';
                 } else if (isHd) {
-                    badgeText = '<span class="bg-red-600 px-2 py-0.5 rounded text-[10px] font-black text-white">Full HD</span>';
+                    badgeText = '<span class="bg-zinc-800 border border-amber-500/30 px-2 py-0.5 rounded text-[10px] font-black text-amber-200">Full HD</span>';
                 }
 
                 btn.innerHTML = '<span class="flex items-center gap-1.5">📺 ' + esc(q.res) + '</span>' + badgeText;
@@ -753,8 +759,8 @@ function cleanCategory(cat) {
             });
 
             const liveBadge = isLive 
-                ? '<span class="inline-flex items-center gap-1.5 text-[10px] font-black text-white bg-red-600 px-2 py-0.5 rounded-full shadow-sm"><span class="w-1.5 h-1.5 bg-white rounded-full animate-ping"></span>LIVE NOW</span>' 
-                : '<span class="inline-flex items-center text-[10px] font-bold text-slate-400 bg-slate-800/90 px-2 py-0.5 rounded-full border border-slate-700/60">UPCOMING</span>';
+                ? '<span class="inline-flex items-center gap-1.5 text-[10px] font-black text-zinc-950 bg-gradient-to-r from-amber-300 to-yellow-500 px-2.5 py-0.5 rounded-full shadow-md"><span class="w-1.5 h-1.5 bg-red-600 rounded-full animate-ping"></span>LIVE NOW</span>' 
+                : '<span class="inline-flex items-center text-[10px] font-bold text-zinc-300 bg-zinc-900/90 px-2.5 py-0.5 rounded-full border border-amber-500/20">UPCOMING</span>';
 
             let audioBadge = '';
             if (siblings.length > 1) {
@@ -762,28 +768,28 @@ function cleanCategory(cat) {
                     const l = s.language || (String(s.match_id).includes('_tam') ? 'TAM' : (String(s.match_id).includes('_hin') ? 'HIN' : 'ENG'));
                     return l.substring(0, 3).toUpperCase();
                 });
-                audioBadge = `<span class="inline-flex items-center gap-1 text-[10px] font-extrabold text-amber-300 bg-amber-500/20 border border-amber-500/30 px-2 py-0.5 rounded shadow-sm">🎙️ ${langs.join(' • ')}</span>`;
+                audioBadge = `<span class="inline-flex items-center gap-1 text-[10px] font-extrabold text-amber-300 bg-amber-500/15 border border-amber-500/30 px-2 py-0.5 rounded shadow-sm">🎙️ ${langs.join(' • ')}</span>`;
             } else {
                 const lang = m.language || (String(m.match_id).includes('_tam') ? 'Tamil' : (String(m.match_id).includes('_hin') ? 'Hindi' : 'English'));
-                audioBadge = `<span class="inline-flex items-center text-[10px] font-bold text-indigo-300 bg-indigo-500/20 border border-indigo-500/30 px-2 py-0.5 rounded shadow-sm uppercase">${esc(lang)}</span>`;
+                audioBadge = `<span class="inline-flex items-center text-[10px] font-bold text-amber-200/90 bg-amber-500/10 border border-amber-500/25 px-2 py-0.5 rounded shadow-sm uppercase">${esc(lang)}</span>`;
             }
 
             const formattedTime = formatMatchTime(m.startTime, isLive);
 
             const btn = isLive
-                ? `<button class="w-full bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white py-2.5 rounded-xl text-xs font-black transition transform active:scale-95 shadow-lg shadow-red-900/40 flex items-center justify-center gap-1.5" onclick="openQuality('${esc(m.match_id)}')"><span>▶</span> WATCH LIVE</button>`
-                : `<button class="w-full bg-slate-800/50 hover:bg-slate-800 text-slate-400 hover:text-slate-200 py-2.5 rounded-xl text-xs font-bold border border-slate-700/50 transition flex items-center justify-center gap-1.5" onclick="openQuality('${esc(m.match_id)}')"><span>⏳</span> ${esc(formattedTime)}</button>`;
+                ? `<button class="w-full bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600 hover:from-amber-200 hover:to-amber-500 text-zinc-950 py-2.5 rounded-xl text-xs font-black transition transform active:scale-95 shadow-lg shadow-amber-950/50 flex items-center justify-center gap-1.5" onclick="openQuality('${esc(m.match_id)}')"><span>▶</span> WATCH LIVE</button>`
+                : `<button class="w-full bg-zinc-900/80 hover:bg-zinc-900 text-zinc-400 hover:text-amber-200 py-2.5 rounded-xl text-xs font-bold border border-amber-500/15 transition flex items-center justify-center gap-1.5" onclick="openQuality('${esc(m.match_id)}')"><span>⏳</span> ${esc(formattedTime)}</button>`;
 
             return `
                 <div class="match-card ${isLive ? 'is-live' : ''} rounded-2xl overflow-hidden shadow-lg flex flex-col cursor-pointer" onclick="if(!event.target.closest('button')) openQuality('${esc(m.match_id)}');">
-                    <div class="relative w-full aspect-[16/9] bg-slate-950 overflow-hidden">
+                    <div class="relative w-full aspect-[16/9] bg-zinc-950 overflow-hidden">
                         <img class="w-full h-full object-cover transition duration-300 hover:scale-105" src="${esc(img)}" loading="lazy" onerror="this.src='${FALLBACK_IMG}'" alt="">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-85"></div>
                         <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
                             ${liveBadge}
                         </div>
                         <div class="absolute top-2.5 right-2.5">
-                            <span class="text-[9px] font-black text-indigo-300 bg-indigo-950/80 border border-indigo-500/30 px-2 py-0.5 rounded-full uppercase tracking-wider backdrop-blur-md">${esc(cleanCategory(m.event_category || m.category || 'Sports'))}</span>
+                            <span class="text-[9px] font-black text-amber-200 bg-black/80 border border-amber-500/35 px-2 py-0.5 rounded-full uppercase tracking-wider backdrop-blur-md">${esc(cleanCategory(m.event_category || m.category || 'Sports'))}</span>
                         </div>
                     </div>
                     <div class="p-4 flex-grow flex flex-col justify-between gap-3">
@@ -792,11 +798,11 @@ function cleanCategory(cat) {
                                 ${audioBadge}
                             </div>
                             <h3 class="text-sm font-extrabold text-white line-clamp-2 mb-1 leading-snug tracking-tight">${esc(displayTitle)}</h3>
-                            <p class="text-[11px] text-slate-400 truncate">${esc(m.event_name || m.tournament || m.event_category || 'AryanStreams Hub')}</p>
+                            <p class="text-[11px] text-zinc-400 truncate">${esc(m.event_name || m.tournament || m.event_category || 'Heaven Streams')}</p>
                         </div>
                         <div>
-                            <div class="text-[11px] text-slate-400 mb-2.5 flex items-center gap-1.5">
-                                <svg class="h-3.5 w-3.5 text-slate-500 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <div class="text-[11px] text-zinc-400 mb-2.5 flex items-center gap-1.5">
+                                <svg class="h-3.5 w-3.5 text-amber-500/70 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                 </svg>
                                 <span class="truncate font-medium">${esc(formattedTime)}</span>
@@ -881,8 +887,8 @@ function cleanCategory(cat) {
             document.querySelectorAll(".filter-btn").forEach(b => {
                 const isSelected = b.dataset.filter === filter;
                 b.className = isSelected 
-                    ? "filter-btn bg-red-600 text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold shadow-lg shadow-red-950/30"
-                    : "filter-btn bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition";
+                    ? "filter-btn bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600 text-zinc-950 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold shadow-lg shadow-amber-950/40"
+                    : "filter-btn bg-zinc-950/90 hover:bg-zinc-900 text-zinc-300 hover:text-amber-300 border border-amber-500/20 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition";
             });
         }
 
@@ -890,8 +896,8 @@ function cleanCategory(cat) {
             const rawCats = matches.map(m => cleanCategory(m.event_category || m.category || "Sports"));
             const cats = [...new Set(rawCats)].filter(Boolean);
             const c = document.getElementById("filters");
-            c.innerHTML = '<button class="filter-btn bg-red-600 text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold" data-filter="ALL">🔥 All</button>' + 
-                cats.map(cat => '<button class="filter-btn bg-slate-900/80 text-slate-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold" data-filter="'+esc(cat)+'">'+esc(cat)+'</button>').join("");
+            c.innerHTML = '<button class="filter-btn bg-gradient-to-r from-amber-300 via-yellow-500 to-amber-600 text-zinc-950 px-4 py-1.5 rounded-full text-xs sm:text-sm font-extrabold" data-filter="ALL">✦ All</button>' + 
+                cats.map(cat => '<button class="filter-btn bg-zinc-950/90 text-zinc-300 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold border border-amber-500/20" data-filter="'+esc(cat)+'">'+esc(cat)+'</button>').join("");
             
             c.addEventListener("click", e => { 
                 var btn = e.target.closest(".filter-btn");
@@ -1162,7 +1168,7 @@ function cleanCategory(cat) {
             btnShare.addEventListener("click", function() {
                 if (!currentMatch) return;
                 const shareUrl = window.location.origin + "/player.html?id=" + encodeURIComponent(currentMatch.match_id) + (currentQuality && currentQuality.targetRes ? "&r=" + encodeURIComponent(currentQuality.targetRes) : "");
-                const shareTitle = currentMatch.title || currentMatch.match_name || "AryanStreams Live Sports";
+                const shareTitle = currentMatch.title || currentMatch.match_name || "Heaven Streams Live Sports";
                 if (navigator.share) {
                     navigator.share({ title: shareTitle, url: shareUrl }).catch(function(){});
                 } else if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1188,6 +1194,54 @@ function cleanCategory(cat) {
                 render(currentFilter);
             } catch (e) {}
         }, 60 * 1000);
+    })();
+
+    // Lightweight Winter Snowfall Canvas
+    (function() {
+        const canvas = document.getElementById("snow-canvas");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        let w = 0, h = 0, flakes = [];
+        const COUNT = 55;
+
+        function resize() {
+            w = canvas.width = window.innerWidth;
+            h = canvas.height = window.innerHeight;
+        }
+        window.addEventListener("resize", resize);
+        resize();
+
+        for (let i = 0; i < COUNT; i++) {
+            flakes.push({
+                x: Math.random() * w,
+                y: Math.random() * h,
+                r: Math.random() * 2.2 + 0.8,
+                vy: Math.random() * 0.75 + 0.35,
+                vx: Math.random() * 0.4 - 0.2,
+                gold: Math.random() < 0.28,
+                alpha: Math.random() * 0.45 + 0.2
+            });
+        }
+
+        function draw() {
+            if (!document.hidden) {
+                ctx.clearRect(0, 0, w, h);
+                for (let i = 0; i < flakes.length; i++) {
+                    const f = flakes[i];
+                    f.y += f.vy;
+                    f.x += f.vx + Math.sin(f.y * 0.015) * 0.25;
+                    if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+                    if (f.x > w + 4) f.x = -4;
+                    if (f.x < -4) f.x = w + 4;
+                    ctx.beginPath();
+                    ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                    ctx.fillStyle = f.gold ? `rgba(253, 224, 71, ${f.alpha})` : `rgba(255, 255, 255, ${f.alpha})`;
+                    ctx.fill();
+                }
+            }
+            requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
     })();
     </script>
 </body>

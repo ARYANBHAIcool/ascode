@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
     <meta name="referrer" content="no-referrer">
-    <title>⚡ AryanStreams Player • FanCode Pro</title>
+    <title>✦ Heaven Streams Player • FanCode Pro</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css">
@@ -12,7 +12,7 @@
         * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
         html, body { width:100%; height:100%; height:100dvh; background:#000; overflow:hidden; font-family:'Inter',sans-serif; user-select:none; -webkit-user-select:none; }
         .player-shell { position:fixed; inset:0; width:100%; height:100%; background:#000; display:flex; align-items:center; justify-content:center; }
-        .plyr { width:100%; height:100%; --plyr-color-main:#ef4444; --plyr-video-background:#000; --plyr-menu-background:rgba(20,20,25,0.96); --plyr-menu-color:#fff; --plyr-control-radius:8px; }
+        .plyr { width:100%; height:100%; --plyr-color-main:#eab308; --plyr-video-background:#000; --plyr-menu-background:rgba(12,12,15,0.96); --plyr-menu-color:#fff; --plyr-control-radius:8px; }
         .plyr__video-wrapper { width:100%; height:100%; background:#000; }
         #video { width:100%!important; height:100%!important; object-fit:contain; background:#000; display:block; outline:none; }
         button:focus, a:focus, #video:focus { outline:none; }
@@ -26,26 +26,26 @@
         .hide-ui .top-bar { opacity:0; transform:translateY(-10px); }
         .top-left, .top-right { display:flex; align-items:center; gap:8px; pointer-events:auto; min-width:0; }
         .top-pill {
-            background:rgba(16,16,20,0.78); border:1px solid rgba(255,255,255,0.14);
+            background:rgba(10,10,13,0.82); border:1px solid rgba(234,179,8,0.28);
             color:rgba(255,255,255,0.94); padding:7px 12px; border-radius:10px;
             font-size:12px; font-weight:700; cursor:pointer; text-decoration:none;
-            backdrop-filter:blur(12px); transition:background 0.15s; touch-action:manipulation;
+            backdrop-filter:blur(12px); transition:background 0.15s, border-color 0.15s; touch-action:manipulation;
             display:inline-flex; align-items:center; gap:6px; white-space:nowrap;
         }
-        .top-pill:hover { background:rgba(32,32,38,0.94); color:#fff; }
+        .top-pill:hover { background:rgba(24,24,28,0.95); border-color:rgba(234,179,8,0.6); color:#fef08a; }
         .live-pill {
-            background:rgba(239,68,68,0.2); border-color:rgba(239,68,68,0.45); color:#fecaca;
+            background:rgba(234,179,8,0.16); border-color:rgba(234,179,8,0.45); color:#fde047;
         }
-        .live-pill:hover { background:rgba(239,68,68,0.4); color:#fff; }
-        .live-dot { width:7px; height:7px; border-radius:50%; background:#ef4444; box-shadow:0 0 8px #ef4444; }
-        #top-lang-bar { pointer-events:auto; background:rgba(16,16,20,0.78); border:1px solid rgba(255,255,255,0.14); padding:4px 8px; border-radius:10px; backdrop-filter:blur(12px); display:none; align-items:center; gap:6px; }
+        .live-pill:hover { background:rgba(234,179,8,0.32); color:#fff; }
+        .live-dot { width:7px; height:7px; border-radius:50%; background:#eab308; box-shadow:0 0 8px #eab308; }
+        #top-lang-bar { pointer-events:auto; background:rgba(10,10,13,0.82); border:1px solid rgba(234,179,8,0.28); padding:4px 8px; border-radius:10px; backdrop-filter:blur(12px); display:none; align-items:center; gap:6px; }
 
         /* Dedicated Unmute Pill (never unmutes on Share/other buttons) */
         #unmute-pill {
             position:fixed; top:max(58px, calc(env(safe-area-inset-top) + 46px)); left:50%; transform:translateX(-50%);
-            z-index:45; background:rgba(239,68,68,0.94); color:#fff; border:1px solid rgba(255,255,255,0.25);
+            z-index:45; background:linear-gradient(135deg,#fde047,#eab308,#ca8a04); color:#09090b; border:1px solid rgba(254,240,138,0.55);
             padding:8px 16px; border-radius:999px; font-size:12px; font-weight:800; cursor:pointer;
-            box-shadow:0 6px 24px rgba(0,0,0,0.45); backdrop-filter:blur(10px);
+            box-shadow:0 6px 24px rgba(0,0,0,0.55); backdrop-filter:blur(10px);
             display:none; align-items:center; gap:6px; touch-action:manipulation; transition:transform 0.15s;
         }
         #unmute-pill:active { transform:translateX(-50%) scale(0.95); }
@@ -53,9 +53,9 @@
         /* Status / Error */
         #loading { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:#000; z-index:100; transition:opacity 0.25s; }
         #loading.hidden { opacity:0; pointer-events:none; }
-        .spinner { width:40px; height:40px; border:3px solid rgba(255,255,255,0.12); border-top-color:#ef4444; border-radius:50%; animation:spin 0.75s linear infinite; }
+        .spinner { width:40px; height:40px; border:3px solid rgba(255,255,255,0.12); border-top-color:#eab308; border-radius:50%; animation:spin 0.75s linear infinite; }
         @keyframes spin { to{transform:rotate(360deg)} }
-        #error-msg { position:fixed; bottom:72px; left:50%; transform:translateX(-50%); background:rgba(239,68,68,0.95); color:#fff; padding:9px 16px; border-radius:10px; font-size:12px; font-weight:600; display:none; z-index:200; max-width:90vw; text-align:center; box-shadow:0 8px 24px rgba(0,0,0,0.5); }
+        #error-msg { position:fixed; bottom:72px; left:50%; transform:translateX(-50%); background:rgba(24,24,27,0.95); border:1px solid rgba(234,179,8,0.4); color:#fef08a; padding:9px 16px; border-radius:10px; font-size:12px; font-weight:600; display:none; z-index:200; max-width:90vw; text-align:center; box-shadow:0 8px 24px rgba(0,0,0,0.55); }
 
         @media(max-width:640px) {
             .top-pill { padding:6px 10px; font-size:11px; }
@@ -72,7 +72,7 @@
         <div class="top-bar">
             <div class="top-left">
                 <a href="index.html" id="back-btn" class="top-pill">← Back to Hub</a>
-                <div id="brand-badge" class="top-pill" style="cursor:default;"><span style="color:#ef4444;">⚡</span> AryanStreams</div>
+                <div id="brand-badge" class="top-pill" style="cursor:default;"><span style="color:#eab308;">✦</span> Heaven Streams</div>
                 <button id="live-pill" type="button" class="top-pill live-pill" title="Jump to Live Edge"><span class="live-dot"></span>LIVE</button>
             </div>
             <div class="top-right">
@@ -893,7 +893,7 @@
                 if (!m) { hideLoading(); showError("Match not found: " + matchId, true); return; }
 
                 var rawTitle = (m.team_1 && m.team_2) ? (m.team_1 + " vs " + m.team_2) : (m.match_name || m.title || "FanCode Player");
-                document.title = rawTitle.replace(/\s*\[(English|Hindi|Tamil|Kannada|Telugu|Bengali|ENG|HIN|TAM)\]/gi, "").trim() + " · AryanStreams Live";
+                document.title = rawTitle.replace(/\s*\[(English|Hindi|Tamil|Kannada|Telugu|Bengali|ENG|HIN|TAM)\]/gi, "").trim() + " · Heaven Streams";
 
                 var baseId = String(m.match_id || "").split("_")[0].toLowerCase();
                 var siblings = matches.filter(function(x) {
@@ -950,7 +950,7 @@
             shareBtn.addEventListener("click", function(e) {
                 e.stopPropagation();
                 var shareUrl = window.location.href;
-                var shareTitle = document.title || "AryanStreams Player";
+                var shareTitle = document.title || "Heaven Streams Player";
                 if (navigator.share) {
                     navigator.share({ title: shareTitle, url: shareUrl }).catch(function() {});
                 } else if (navigator.clipboard && navigator.clipboard.writeText) {
