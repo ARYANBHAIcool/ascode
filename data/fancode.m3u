@@ -1,11 +1,13 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/12/2026, 2:10:50 PM IST
+# Verified: 12/12/2026, 2:16:52 PM IST
 
 #EXTINF:-1 tvg-id="4251097" tvg-name="Muscat Thunderers Vs Majees Titans [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Muscat Thunderers Vs Majees Titans [English]
-https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/1080p.m3u8
+https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4251329" tvg-name="Bhutan Vs Nepal A [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251317_53177_BHU_NEP-A_fc-web.jpg" tvg-language="English" group-title="Cricket",ENG | Bhutan Vs Nepal A [English]
 https://in-mc-vod.fancode.com/mumbai/4251329_english_hls_91bc58c88314168_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-id="4251568" tvg-name="Bengaluru Thunders Vs Up Challengers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Bengaluru Thunders Vs Up Challengers [English]
 https://in-mc-vod.fancode.com/mumbai/4251568_english_hls_db009152b654463_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4249872" tvg-name="Melbourne Victory Vs Newcastle Jets [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249872_53101_MLV_NJ_fc-Web_1792223292531.jpg" tvg-language="English" group-title="Football",ENG | Melbourne Victory Vs Newcastle Jets [English]
+https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/index.m3u8

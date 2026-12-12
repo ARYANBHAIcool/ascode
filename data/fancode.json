@@ -3,13 +3,13 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/12/2026, 2:10:50 PM IST",
+  "last_updated": "12/12/2026, 2:16:52 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 32,
-  "live_matches": 3,
+  "total_matches": 33,
+  "live_matches": 4,
   "matches": [
     {
       "match_id": "4251097",
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/4251097_53163_MUT_MAT_fc-App.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/1080p.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251097_english_hls_8fa820b77185874_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -119,6 +119,41 @@
       },
       "team_1": "Chennai Kings",
       "team_2": "Bengaluru Thunders"
+    },
+    {
+      "match_id": "4249872",
+      "match_name": "Melbourne Victory Vs Newcastle Jets [English]",
+      "title": "Melbourne Victory Vs Newcastle Jets [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249872_53101_MLV_NJ_fc-Web_1792223292531.jpg",
+      "language": "English",
+      "event_category": "Football",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Football",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/240p.m3u8",
+            "360p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/360p.m3u8",
+            "480p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/480p.m3u8",
+            "540p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/540p.m3u8",
+            "720p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/720p.m3u8",
+            "1080p": "https://in-mc-vod.fancode.com/mumbai/4249872_english_hls_d5144b075b20933_1ta-di_h264/1080p.m3u8"
+          },
+          "cookie": "",
+          "expires": "",
+          "expire_date": ""
+        }
+      }
     },
     {
       "match_id": 4251267,
