@@ -1,9 +1,21 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/13/2026, 6:15:01 AM IST
+# Verified: 12/13/2026, 7:21:23 PM IST
 
-#EXTINF:-1 tvg-id="4251424" tvg-name="Argentina Women Vs China Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251424_53183_ARG-W_CHN-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs China Women [English]
-https://in-mc-vod.fancode.com/mumbai/4251424_english_hls_805dbcd1bb72691_2ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251262" tvg-name="Pakistan Women Vs West Indies Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png" tvg-language="English" group-title="Cricket",ENG | Pakistan Women Vs West Indies Women [English]
-https://in-mc-vod.fancode.com/mumbai/4251262_english_hls_65c9f9cf6118195_7ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251076" tvg-name="Mi Emirates Vs Dubai Capitals [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Mi Emirates Vs Dubai Capitals [English]
+https://in-mc-vod.fancode.com/mumbai/4251076_english_hls_d72976d2df73464_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251101" tvg-name="Ias Invincibles Vs Royal Oman Stallions [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251101_53163_IAI_ROS_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Royal Oman Stallions [English]
+https://in-mc-vod.fancode.com/mumbai/4251101_english_hls_3357fabd3358626_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251573" tvg-name="Bengaluru Thunders Vs Delhi Legends [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Cricket",ENG | Bengaluru Thunders Vs Delhi Legends [English]
+https://in-mc-vod.fancode.com/mumbai/4251573_english_hls_d3e640252d90980_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4247719" tvg-name="Atletico De Madrid Vs Valencia Cf [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247719_53004_ATM_VAL_FC-App.png" tvg-language="English" group-title="Football",ENG | Atletico De Madrid Vs Valencia Cf [English]
+https://in-mc-flive.fancode.com/mumbai/4247719_english_dash_31758_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4250779" tvg-name="Manchester United Women Vs Brighton And Hove Albion Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250779_53038_MUN-W_BHA-W_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Manchester United Women Vs Brighton And Hove Albion Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250779_english_hls_86df9ca17886080_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250780" tvg-name="Crystal Palace Women Vs Manchester City Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250780_53038_CP-W_MCI-W_fc-app.jpg" tvg-language="English" group-title="Football",ENG | Crystal Palace Women Vs Manchester City Women [English]
+https://in-mc-vod.fancode.com/mumbai/4250780_english_hls_4a8187eb3767137_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251314" tvg-name="Eibar Vs Sporting De Gijón [English]" tvg-logo="https://images.fancode.com/aig/match/v1797164445597/4251314_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Eibar Vs Sporting De Gijón [English]
+https://in-mc-vod.fancode.com/mumbai/4251314_english_hls_99e8ab97dc61561_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250895" tvg-name="Day 3   Featured Groups [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="Golf",ENG | Day 3   Featured Groups [English]
+https://in-mc-vod.fancode.com/mumbai/4250895_english_hls_c5c7f51e2925461_2ta-di_h264/index.m3u8
