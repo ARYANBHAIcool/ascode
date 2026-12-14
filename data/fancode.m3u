@@ -1,11 +1,7 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/14/2026, 10:28:52 AM IST
+# Verified: 12/15/2026, 3:14:21 AM IST
 
-#EXTINF:-1 tvg-id="4249534" tvg-name="South Australian Scorpions Vs Western Australia Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg" tvg-language="English" group-title="Cricket",ENG | South Australian Scorpions Vs Western Australia Women [English]
-https://in-mc-vod.fancode.com/mumbai/4249534_english_hls_1221dbdfe429564_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251190" tvg-name="Jersey Vs Namibia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251190_53172_JSY_NAM_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Jersey Vs Namibia [English]
-https://in-mc-vod.fancode.com/mumbai/4251190_english_hls_56fdf5ad2663639_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251191" tvg-name="Canada Vs Nepal [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251191_53172_NEP_CAN_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Canada Vs Nepal [English]
-https://in-mc-vod.fancode.com/mumbai/4251191_english_hls_089ea29b2234382_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4247720" tvg-name="[DRM] ENG | Rcd Espanyol Vs Rc Celta [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247720_53004_ESL_CEV_FC-App.png" tvg-language="English" group-title="Football",ENG | [DRM] ENG | Rcd Espanyol Vs Rc Celta [English]
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd
