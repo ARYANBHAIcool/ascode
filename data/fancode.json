@@ -3,7 +3,7 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/15/2026, 3:14:21 AM IST",
+  "last_updated": "12/15/2026, 3:50:41 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -13,12 +13,21 @@
   "matches": [
     {
       "match_id": "4247720",
-      "match_name": "[DRM] ENG | Rcd Espanyol Vs Rc Celta [English]",
-      "title": "[DRM] ENG | Rcd Espanyol Vs Rc Celta [English]",
+      "match_name": "Rcd Espanyol Vs Rc Celta [English]",
+      "title": "Rcd Espanyol Vs Rc Celta [English]",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/4247720_53004_ESL_CEV_FC-App.png",
       "language": "English",
       "event_category": "Football",
+      "kid": "2bd0eb3e28c136ecab23dbc15bdb8741",
+      "key": "f90711aac91b5185def620a5195ee75f",
       "stream_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd",
+      "STREAMING_CDN": {
+        "is_drm": true,
+        "Primary_Playback_URL": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247720_english_845220/ad-drm-h264/master.mpd",
+        "drm": {
+          "clearkey": "2bd0eb3e28c136ecab23dbc15bdb8741:f90711aac91b5185def620a5195ee75f"
+        }
+      },
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Football",
