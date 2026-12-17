@@ -3,13 +3,13 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/18/2026, 12:16:08 AM IST",
+  "last_updated": "12/18/2026, 3:58:54 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 31,
-  "live_matches": 7,
+  "total_matches": 30,
+  "live_matches": 3,
   "matches": [
     {
       "match_id": "4251264",
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/1080p.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251264_english_hls_1d8db238139892_7ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -31,45 +31,22 @@
         "backup": {}
       },
       "auto_streams": {},
-      "team_1": "West Indies Women",
-      "team_2": "Pakistan Women"
+      "team_1": "Sri Lanka Women",
+      "team_2": "Australia Women"
     },
     {
-      "match_id": "4251431",
-      "match_name": "Spain Women Vs Belgium Women [English]",
-      "title": "Spain Women Vs Belgium Women [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251431_53183_SPA-W_BEL-W_FC-App.jpg",
+      "match_id": "4250740",
+      "match_name": "Fleetwood Town Vs Everton [English]",
+      "title": "Fleetwood Town Vs Everton [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250740_53016_FLW_EVE_fc-app.png",
       "language": "English",
-      "event_category": "Hockey",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251431_english_hls_841b2a0c9273946_2ta-di_h264/index.m3u8",
+      "event_category": "Football",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250740_english_hls_0e80883fc75446_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
-      "event_name": "Hockey",
+      "event_name": "Football",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251431_english_hls_841b2a0c9273946_2ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Spain",
-      "team_2": "Belgium"
-    },
-    {
-      "match_id": "4251080",
-      "match_name": "Dubai Capitals Vs Mi Emirates [English]",
-      "title": "Dubai Capitals Vs Mi Emirates [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251076_53162_MIE_DC_FC-WEB.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/1080p.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250740_english_hls_0e80883fc75446_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -79,41 +56,18 @@
       "auto_streams": {}
     },
     {
-      "match_id": "4251108",
-      "match_name": "Muscat Thunderers Vs Royal Oman Stallions [English]",
-      "title": "Muscat Thunderers Vs Royal Oman Stallions [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251108_53163_MUT_ROS_fc-App.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251108_english_hls_e8b32a9b0f13575_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Royal Oman Stallions",
-      "team_2": "IAS Invincibles"
-    },
-    {
-      "match_id": "4250999",
-      "match_name": "Al Hilal Sfc Vs Abha Club [English]",
-      "title": "Al Hilal Sfc Vs Abha Club [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250999_53025_AHS_ABC_FC-App_1795077050798.png",
+      "match_id": "4251506",
+      "match_name": "Granada Vs Athletic Club [English]",
+      "title": "Granada Vs Athletic Club [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251506_53185_GRD_ATH_FC-App.png",
       "language": "English",
       "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251506_english_hls_2b589539d77499_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Football",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250999_english_hls_4c91c6aaaf21108_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251506_english_hls_2b589539d77499_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -121,52 +75,6 @@
         "backup": {}
       },
       "auto_streams": {}
-    },
-    {
-      "match_id": "4251504",
-      "match_name": "Fc Andorra Vs Tenerife [English]",
-      "title": "Fc Andorra Vs Tenerife [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251504_53185_AND_TFE_FC-App.png",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251504_english_hls_18ca770ad475561_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251504_english_hls_18ca770ad475561_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "FC Andorra",
-      "team_2": "Tenerife"
-    },
-    {
-      "match_id": "4251505",
-      "match_name": "Cadiz Vs Sporting De Gijón [English]",
-      "title": "Cadiz Vs Sporting De Gijón [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251505_53185_CDZ_SPG_FC-App.png",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251505_english_hls_8ebc1daff686398_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251505_english_hls_8ebc1daff686398_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Cadiz",
-      "team_2": "Sporting de Gijón"
     },
     {
       "match_id": 4251271,
@@ -189,69 +97,9 @@
       }
     },
     {
-      "match_id": 4250740,
-      "title": "Fleetwood Town vs Everton (Carabao Cup 2026-27)",
-      "match_name": "Fleetwood Town vs Everton",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250740_53016_FLW_EVE_fc-web.png",
-      "event_category": "Football",
-      "event_name": "Carabao Cup 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 AM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251506,
-      "title": "Granada vs Athletic Club (Copa del Rey 2026-27)",
-      "match_name": "Granada vs Athletic Club",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251506_53185_GRD_ATH_FC-Web.png",
-      "event_category": "Football",
-      "event_name": "Copa del Rey 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 AM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251507,
-      "title": "Real Avila vs Real Madrid (Copa del Rey 2026-27)",
-      "match_name": "Real Avila vs Real Madrid",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251507_53185_RAV_RM_FC-Web.png",
-      "event_category": "Football",
-      "event_name": "Copa del Rey 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 AM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4251677,
-      "title": "Thailand vs Uzbekistan (Thailand T20I Invitational 2026)",
-      "match_name": "Thailand vs Uzbekistan",
+      "title": "Thailand vs Singapore (Thailand T20I Invitational 2026)",
+      "match_name": "Thailand vs Singapore",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "event_category": "Cricket",
       "event_name": "Thailand T20I Invitational 2026",
@@ -330,8 +178,8 @@
     },
     {
       "match_id": 4251678,
-      "title": "Singapore vs Philippines (Thailand T20I Invitational 2026)",
-      "match_name": "Singapore vs Philippines",
+      "title": "Philippines vs Thailand (Thailand T20I Invitational 2026)",
+      "match_name": "Philippines vs Thailand",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "event_category": "Cricket",
       "event_name": "Thailand T20I Invitational 2026",
@@ -409,29 +257,9 @@
       }
     },
     {
-      "match_id": 4250003,
-      "title": "Crewe Alexandra vs Salford City (League Two 2026-27)",
-      "match_name": "Crewe Alexandra vs Salford City",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png",
-      "event_category": "Football",
-      "event_name": "League Two 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 AM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4251589,
-      "title": "TBC vs TBC (Super T10 League 2026)",
-      "match_name": "TBC vs TBC",
+      "title": "Bengaluru Thunders vs Chennai Kings (Super T10 League 2026)",
+      "match_name": "Bengaluru Thunders vs Chennai Kings",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
       "event_category": "Cricket",
       "event_name": "Super T10 League 2026",
@@ -450,8 +278,8 @@
     },
     {
       "match_id": 4251081,
-      "title": "TBC vs TBC (DP World ILT20 2026)",
-      "match_name": "TBC vs TBC",
+      "title": "Gulf Giants vs Dubai Capitals (DP World ILT20 2026)",
+      "match_name": "Gulf Giants vs Dubai Capitals",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
       "event_category": "Cricket",
       "event_name": "DP World ILT20 2026",
@@ -510,33 +338,13 @@
     },
     {
       "match_id": 4251679,
-      "title": "Uzbekistan vs Philippines (Thailand T20I Invitational 2026)",
-      "match_name": "Uzbekistan vs Philippines",
+      "title": "Singapore vs Philippines (Thailand T20I Invitational 2026)",
+      "match_name": "Singapore vs Philippines",
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
       "event_category": "Cricket",
       "event_name": "Thailand T20I Invitational 2026",
       "language": "English",
       "startTime": "08:00:00 AM 19-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251349,
-      "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
-      "match_name": "Knockout Phase Draw",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
-      "event_category": "Live events",
-      "event_name": "UEFA Women's Champions League Knockout Phase Draw",
-      "language": "English",
-      "startTime": "05:30:00 PM 18-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -589,6 +397,26 @@
       }
     },
     {
+      "match_id": 4251109,
+      "title": "Royal Oman Stallions vs IAS Invincibles (Oman D20 2026)",
+      "match_name": "Royal Oman Stallions vs IAS Invincibles",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251109_53163_ROS_IAI_fc-web.jpg",
+      "event_category": "Cricket",
+      "event_name": "Oman D20 2026",
+      "language": "English",
+      "startTime": "11:30:00 AM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": 4251680,
       "title": "Thailand vs Singapore (Thailand T20I Invitational 2026)",
       "match_name": "Thailand vs Singapore",
@@ -597,6 +425,26 @@
       "event_name": "Thailand T20I Invitational 2026",
       "language": "English",
       "startTime": "12:00:00 PM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251349,
+      "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
+      "match_name": "Knockout Phase Draw",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
+      "event_category": "Live events",
+      "event_name": "UEFA Women's Champions League Knockout Phase Draw",
+      "language": "English",
+      "startTime": "05:30:00 PM 18-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -637,6 +485,126 @@
       "event_name": "Gelephu Men's T20I Tri-Series 2026",
       "language": "English",
       "startTime": "01:00:00 PM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249875,
+      "title": "Wellington Phoenix vs Auckland (A-League 2026-27)",
+      "match_name": "Wellington Phoenix vs Auckland",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "09:30:00 AM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251110,
+      "title": "Mustafa Fragrance House Strikers vs Muscat Thunderers (Oman D20 2026)",
+      "match_name": "Mustafa Fragrance House Strikers vs Muscat Thunderers",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251110_53163_MFR_MUT_fc-web.jpg",
+      "event_category": "Cricket",
+      "event_name": "Oman D20 2026",
+      "language": "English",
+      "startTime": "04:00:00 PM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249876,
+      "title": "Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27)",
+      "match_name": "Brisbane Roar vs Western Sydney Wanderers",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "11:30:00 AM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251654,
+      "title": "Vedanta Royal vs Roorkee Striker (Haridwar T20 League 2026)",
+      "match_name": "Vedanta Royal vs Roorkee Striker",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png",
+      "event_category": "Cricket",
+      "event_name": "Haridwar T20 League 2026",
+      "language": "English",
+      "startTime": "05:00:00 PM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251362,
+      "title": "Belgium vs Netherlands (FIH Pro League Men's Season 8 2026)",
+      "match_name": "Belgium vs Netherlands",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "event_category": "Hockey",
+      "event_name": "FIH Pro League Men's Season 8 2026",
+      "language": "English",
+      "startTime": "04:30:00 PM 19-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4250029,
+      "title": "Birmingham City F.C. vs West Ham United (EFL Championship 2026-27)",
+      "match_name": "Birmingham City F.C. vs West Ham United",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250029_52993_BIR_WHU_fc-web.jpg",
+      "event_category": "Football",
+      "event_name": "EFL Championship 2026-27",
+      "language": "English",
+      "startTime": "06:00:00 PM 19-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
