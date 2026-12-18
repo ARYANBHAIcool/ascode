@@ -3,7 +3,7 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/18/2026, 7:10:06 AM IST",
+  "last_updated": "12/18/2026, 7:18:10 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -213,14 +213,14 @@
       }
     },
     {
-      "match_id": 4251652,
-      "title": "Ganga Warriors vs Har Ki Pauri Knight (Haridwar T20 League 2026)",
-      "match_name": "Ganga Warriors vs Har Ki Pauri Knight",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251652_53191_GAW_HKP_FC-Web.png",
+      "match_id": 4249538,
+      "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
+      "match_name": "Tasmania Women vs Victoria Women",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
       "event_category": "Cricket",
-      "event_name": "Haridwar T20 League 2026",
+      "event_name": "Women's National Cricket League, 2026-27",
       "language": "English",
-      "startTime": "05:00:00 PM 18-12-2026",
+      "startTime": "05:00:00 AM 19-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -233,14 +233,14 @@
       }
     },
     {
-      "match_id": 4249538,
-      "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
-      "match_name": "Tasmania Women vs Victoria Women",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
+      "match_id": 4251652,
+      "title": "Ganga Warriors vs Har Ki Pauri Knight (Haridwar T20 League 2026)",
+      "match_name": "Ganga Warriors vs Har Ki Pauri Knight",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251652_53191_GAW_HKP_FC-Web.png",
       "event_category": "Cricket",
-      "event_name": "Women's National Cricket League, 2026-27",
+      "event_name": "Haridwar T20 League 2026",
       "language": "English",
-      "startTime": "05:00:00 AM 19-12-2026",
+      "startTime": "05:00:00 PM 18-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
