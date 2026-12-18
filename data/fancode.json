@@ -3,13 +3,13 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/18/2026, 12:43:25 PM IST",
+  "last_updated": "12/18/2026, 1:01:32 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 32,
-  "live_matches": 5,
+  "total_matches": 30,
+  "live_matches": 6,
   "matches": [
     {
       "match_id": "4251663",
@@ -77,27 +77,6 @@
       "auto_streams": {}
     },
     {
-      "match_id": "4251669",
-      "match_name": "Bhutan Vs Maldives [English]",
-      "title": "Bhutan Vs Maldives [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251669_53193_BHU_MDV_fc-app.png",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251669_english_hls_acac62378670725_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251669_english_hls_acac62378670725_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
-    {
       "match_id": "4251678",
       "match_name": "Philippines Vs Thailand [English]",
       "title": "Philippines Vs Thailand [English]",
@@ -119,6 +98,52 @@
       "auto_streams": {}
     },
     {
+      "match_id": "4251651",
+      "match_name": "Roorkee Striker Vs Bhagwanpur Heroes [English]",
+      "title": "Roorkee Striker Vs Bhagwanpur Heroes [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-App.png",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251651_english_hls_60a11e7e9866923_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251651_english_hls_60a11e7e9866923_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "team_1": "Roorkee Striker",
+      "team_2": "Bhagwanpur Heroes"
+    },
+    {
+      "match_id": "4251670",
+      "match_name": "Maldives Vs Bahrain [English]",
+      "title": "Maldives Vs Bahrain [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251670_53193_MDV_BRN_fc-app.png",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251670_english_hls_53a9a0e04f59795_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251670_english_hls_53a9a0e04f59795_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "team_1": "Maldives",
+      "team_2": "Bahrain"
+    },
+    {
       "match_id": 4251271,
       "title": "Melbourne Stars vs Adelaide Strikers (Big Bash League, 2026-27)",
       "match_name": "Melbourne Stars vs Adelaide Strikers",
@@ -127,46 +152,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251651,
-      "title": "Roorkee Striker vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
-      "match_name": "Roorkee Striker vs Bhagwanpur Heroes",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
-      "event_category": "Cricket",
-      "event_name": "Haridwar T20 League 2026",
-      "language": "English",
-      "startTime": "01:00:00 PM 18-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251670,
-      "title": "Maldives vs Bahrain (Gelephu Men's T20I Tri-Series 2026)",
-      "match_name": "Maldives vs Bahrain",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251670_53193_MDV_BRN_fc-web.png",
-      "event_category": "Cricket",
-      "event_name": "Gelephu Men's T20I Tri-Series 2026",
-      "language": "English",
-      "startTime": "01:00:00 PM 18-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -427,26 +412,6 @@
       "event_name": "Oman D20 2026",
       "language": "English",
       "startTime": "04:00:00 PM 19-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251654,
-      "title": "Vedanta Royal vs Roorkee Striker (Haridwar T20 League 2026)",
-      "match_name": "Vedanta Royal vs Roorkee Striker",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png",
-      "event_category": "Cricket",
-      "event_name": "Haridwar T20 League 2026",
-      "language": "English",
-      "startTime": "05:00:00 PM 19-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
