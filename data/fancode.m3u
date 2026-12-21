@@ -1,9 +1,11 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/21/2026, 7:01:31 AM IST
+# Verified: 12/21/2026, 11:57:49 AM IST
 
-#EXTINF:-1 tvg-id="4249539" tvg-name="Tasmania Women Vs Victoria Women [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249539_53075_TAS-W_VCT-W_fc-web.jpg" tvg-language="English" group-title="Cricket",ENG | Tasmania Women Vs Victoria Women [English]
-https://in-mc-vod.fancode.com/mumbai/4249539_english_hls_9d9f3a5d7578273_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Cricket",ENG | New Zealand Vs Australia [English]
-https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d91969_2ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251200" tvg-name="Canada Vs Uganda [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Canada Vs Uganda [English]
+https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251201" tvg-name="Nepal Vs Kuwait [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs Kuwait [English]
+https://in-mc-vod.fancode.com/mumbai/4251201_english_hls_1578ab36d687449_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251684" tvg-name="Thailand Vs Philippines [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Philippines [English]
+https://in-mc-vod.fancode.com/mumbai/4251684_english_hls_945f0d51f376842_1ta-di_h264/1080p.m3u8
