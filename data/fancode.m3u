@@ -1,9 +1,7 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/21/2026, 9:28:05 PM IST
+# Verified: 12/21/2026, 10:57:54 PM IST
 
-#EXTINF:-1 tvg-id="4251658" tvg-name="Ganga Warriors Vs Bhagwanpur Heroes [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Ganga Warriors Vs Bhagwanpur Heroes [English]
-https://in-mc-vod.fancode.com/mumbai/4251658_english_hls_50a1940f5016129_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251002" tvg-name="Al Riyadh Sc Vs Al Hilal Sfc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251002_53025_ALR_AHS_FC-App_1795077050677.png" tvg-language="English" group-title="Football",ENG | Al Riyadh Sc Vs Al Hilal Sfc [English]
-https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251003" tvg-name="Al Ittihad Vs Al Shabab Fc [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251003_53025_ITT_ASF_FC-App_1795077051477.png" tvg-language="English" group-title="Football",ENG | Al Ittihad Vs Al Shabab Fc [English]
+https://in-mc-vod.fancode.com/mumbai/4251003_english_hls_961e33a4d652163_1ta-di_h264/index.m3u8
