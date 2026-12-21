@@ -3,12 +3,12 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/21/2026, 6:15:43 AM IST",
+  "last_updated": "12/21/2026, 7:01:31 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 31,
+  "total_matches": 32,
   "live_matches": 2,
   "matches": [
     {
@@ -626,6 +626,26 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "03:00:00 PM 25-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251278,
+      "title": "Sydney Sixers vs Brisbane Heat (Big Bash League, 2026-27)",
+      "match_name": "Sydney Sixers vs Brisbane Heat",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-web_1797426127796.jpg",
+      "event_category": "Cricket",
+      "event_name": "Big Bash League, 2026-27",
+      "language": "English",
+      "startTime": "12:35:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
