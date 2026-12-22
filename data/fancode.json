@@ -3,14 +3,35 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/22/2026, 5:16:59 AM IST",
+  "last_updated": "12/22/2026, 9:10:12 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
   "total_matches": 36,
-  "live_matches": 0,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "4251758",
+      "match_name": "Auction [English]",
+      "title": "Auction [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
+      "language": "English",
+      "event_category": "Live events",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/1080p.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Live Events",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
     {
       "match_id": 4251275,
       "title": "Sydney Sixers vs Melbourne Renegades (Big Bash League, 2026-27)",
@@ -132,14 +153,14 @@
       }
     },
     {
-      "match_id": 4250623,
-      "title": "LA vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "LA vs DET",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Minin.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
+      "match_id": 4251276,
+      "title": "Adelaide Strikers vs Sydney Thunder (Big Bash League, 2026-27)",
+      "match_name": "Adelaide Strikers vs Sydney Thunder",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-web_1797426126344.jpg",
+      "event_category": "Cricket",
+      "event_name": "Big Bash League, 2026-27",
       "language": "English",
-      "startTime": "06:30:00 AM 22-12-2026",
+      "startTime": "01:45:00 PM 23-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -192,26 +213,6 @@
       }
     },
     {
-      "match_id": 4251276,
-      "title": "Adelaide Strikers vs Sydney Thunder (Big Bash League, 2026-27)",
-      "match_name": "Adelaide Strikers vs Sydney Thunder",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251276_53175_STR_THU_fc-web_1797426126344.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 23-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4250624,
       "title": "NY vs TBC vs Palm Beach Gardens, FL (WTGL 2026)",
       "match_name": "NY vs TBC",
@@ -220,26 +221,6 @@
       "event_name": "WTGL 2026",
       "language": "English",
       "startTime": "06:30:00 AM 23-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251758,
-      "title": "Auction vs MCA Lounge (Maharashtra Tennis Cricket CL Auction 2027)",
-      "match_name": "Auction",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
-      "event_category": "Live events",
-      "event_name": "Maharashtra Tennis Cricket CL Auction 2027",
-      "language": "English",
-      "startTime": "09:00:00 AM 22-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -720,6 +701,26 @@
       "event_name": "AFC Champions League Elite 2026-27",
       "language": "English",
       "startTime": "09:30:00 PM 27-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251246,
+      "title": "BOS vs DET vs  SoFi Center, Florida (TGL Season 3)",
+      "match_name": "BOS vs DET",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Golf-old.jpg",
+      "event_category": "Golf",
+      "event_name": "TGL Season 3",
+      "language": "English",
+      "startTime": "11:30:00 PM 27-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
