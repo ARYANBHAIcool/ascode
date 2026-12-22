@@ -3,7 +3,7 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/22/2026, 4:18:27 PM IST",
+  "last_updated": "12/22/2026, 5:56:50 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/4251275_53175_SIX_REN_fc-app_1797426126802.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251275_english_hls_ae21d76d1950388_7ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251275_english_hls_ae21d76d1950388_7ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -41,7 +41,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_1797882309858.png",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251659_english_hls_cd676f46b735240_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251659_english_hls_cd676f46b735240_1ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -83,7 +83,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/MTCC-League-Auction-2027-Web.png",
       "language": "English",
       "event_category": "Live events",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251758_english_hls_afc047edea71291_1ta-di_h264/1080p.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Live Events",
@@ -96,26 +96,6 @@
         "backup": {}
       },
       "auto_streams": {}
-    },
-    {
-      "match_id": 4251660,
-      "title": "Roorkee Striker vs Bhagwanpur Heroes (Haridwar T20 League 2026)",
-      "match_name": "Roorkee Striker vs Bhagwanpur Heroes",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
-      "event_category": "Cricket",
-      "event_name": "Haridwar T20 League 2026",
-      "language": "English",
-      "startTime": "05:00:00 PM 22-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
     },
     {
       "match_id": 4251276,
@@ -218,14 +198,14 @@
       }
     },
     {
-      "match_id": 4250624,
-      "title": "DET vs NY vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "DET vs NY",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
+      "match_id": 4251116,
+      "title": "TBC vs TBC (Oman D20 2026)",
+      "match_name": "TBC vs TBC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "event_category": "Cricket",
+      "event_name": "Oman D20 2026",
       "language": "English",
-      "startTime": "06:30:00 AM 23-12-2026",
+      "startTime": "08:30:00 PM 23-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -238,14 +218,14 @@
       }
     },
     {
-      "match_id": 4251116,
-      "title": "TBC vs TBC (Oman D20 2026)",
-      "match_name": "TBC vs TBC",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-      "event_category": "Cricket",
-      "event_name": "Oman D20 2026",
+      "match_id": 4250624,
+      "title": "DET vs NY vs Palm Beach Gardens, FL (WTGL 2026)",
+      "match_name": "DET vs NY",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
+      "event_category": "Golf",
+      "event_name": "WTGL 2026",
       "language": "English",
-      "startTime": "08:30:00 PM 23-12-2026",
+      "startTime": "06:30:00 AM 23-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -706,6 +686,26 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "03:00:00 PM 28-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4249883,
+      "title": "Sydney FC vs Macarthur (A-League 2026-27)",
+      "match_name": "Sydney FC vs Macarthur",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "01:30:00 PM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
