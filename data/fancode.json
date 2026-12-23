@@ -3,12 +3,12 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/24/2026, 3:18:47 AM IST",
+  "last_updated": "12/24/2026, 5:20:53 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 37,
+  "total_matches": 36,
   "live_matches": 0,
   "matches": [
     {
@@ -60,26 +60,6 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "06:00:00 PM 24-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4250625,
-      "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
-      "match_name": "NY vs DET",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
-      "event_category": "Golf",
-      "event_name": "WTGL 2026",
-      "language": "English",
-      "startTime": "05:30:00 AM 24-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
