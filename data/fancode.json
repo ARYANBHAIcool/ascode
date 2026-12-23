@@ -3,35 +3,14 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/24/2026, 1:03:02 AM IST",
+  "last_updated": "12/24/2026, 3:18:47 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 38,
-  "live_matches": 1,
+  "total_matches": 37,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "4251116",
-      "match_name": "Yalla Shabab Giants Vs Majees Titans [English]",
-      "title": "Yalla Shabab Giants Vs Majees Titans [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251116_english_hls_ea766a45fd26380_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251116_english_hls_ea766a45fd26380_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
     {
       "match_id": 4251277,
       "title": "Melbourne Renegades vs Hobart Hurricanes (Big Bash League, 2026-27)",
@@ -60,7 +39,7 @@
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "10:30:00 AM 24-12-2026",
+      "startTime": "12:30:00 PM 24-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -80,7 +59,7 @@
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 24-12-2026",
+      "startTime": "06:00:00 PM 24-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -140,7 +119,7 @@
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 25-12-2026",
+      "startTime": "06:00:00 PM 25-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -161,26 +140,6 @@
       "event_name": "New Zealand tour of Australia, 2026-27",
       "language": "English",
       "startTime": "05:00:00 AM 26-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251689,
-      "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Seven Rings vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "10:30:00 AM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -233,6 +192,26 @@
       }
     },
     {
+      "match_id": 4251689,
+      "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Seven Rings vs Citizens Bank",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "12:30:00 PM 26-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
       "match_id": 4251279,
       "title": "Perth Scorchers vs Melbourne Stars (Big Bash League, 2026-27)",
       "match_name": "Perth Scorchers vs Melbourne Stars",
@@ -260,7 +239,7 @@
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 26-12-2026",
+      "startTime": "06:00:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -473,26 +452,6 @@
       }
     },
     {
-      "match_id": 4251691,
-      "title": "ACME vs Walton (BCB D3 Trophy T20 2026-27)",
-      "match_name": "ACME vs Walton",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "10:30:00 AM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4251281,
       "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
       "match_name": "Brisbane Heat vs Adelaide Strikers",
@@ -513,14 +472,14 @@
       }
     },
     {
-      "match_id": 4251692,
-      "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Fortune vs Seven Rings",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg",
+      "match_id": 4251691,
+      "title": "ACME vs Walton (BCB D3 Trophy T20 2026-27)",
+      "match_name": "ACME vs Walton",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251691_53196_ACM_WAL_fc-Web.jpg",
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 28-12-2026",
+      "startTime": "12:30:00 PM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -553,14 +512,14 @@
       }
     },
     {
-      "match_id": 4251693,
-      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Blue Star vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
+      "match_id": 4251692,
+      "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Fortune vs Seven Rings",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg",
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "10:30:00 AM 29-12-2026",
+      "startTime": "06:00:00 PM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -593,14 +552,14 @@
       }
     },
     {
-      "match_id": 4251694,
-      "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
-      "match_name": "ACME vs Fortune",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg",
+      "match_id": 4251693,
+      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Blue Star vs Citizens Bank",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 29-12-2026",
+      "startTime": "12:30:00 PM 29-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -621,6 +580,26 @@
       "event_name": "A-League 2026-27",
       "language": "English",
       "startTime": "01:30:00 PM 29-12-2026",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251694,
+      "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
+      "match_name": "ACME vs Fortune",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "06:00:00 PM 29-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -700,7 +679,7 @@
       "event_category": "Cricket",
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
-      "startTime": "03:00:00 PM 30-12-2026",
+      "startTime": "06:00:00 PM 30-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
