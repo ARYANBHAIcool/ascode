@@ -3,12 +3,12 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/24/2026, 2:09:41 PM IST",
+  "last_updated": "12/24/2026, 5:28:00 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 36,
+  "total_matches": 33,
   "live_matches": 2,
   "matches": [
     {
@@ -18,7 +18,7 @@
       "src": "https://www.fancode.com/skillup-uploads/cms-media/4251277_53175_REN_HUR_fc-app_1797426126764.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251277_english_hls_588c016b3393054_7ta-di_h264/1080p.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251277_english_hls_588c016b3393054_7ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
@@ -35,45 +35,27 @@
       "team_2": "Melbourne Renegades"
     },
     {
-      "match_id": "4251686",
-      "match_name": "Walton Vs Fortune [English]",
-      "title": "Walton Vs Fortune [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251686_53196_WAL_FRT_fc-App.jpg",
+      "match_id": "4251687",
+      "match_name": "Citizens Bank Vs Acme [English]",
+      "title": "Citizens Bank Vs Acme [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
         "fancode_lk_cdn": "",
         "backup": {}
       },
-      "auto_streams": {}
-    },
-    {
-      "match_id": 4251687,
-      "title": "Citizens Bank vs ACME (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Citizens Bank vs ACME",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "05:30:00 PM 24-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "auto_streams": {},
+      "team_1": "Seven Rings",
+      "team_2": "Citizens Bank"
     },
     {
       "match_id": 4251688,
@@ -144,26 +126,6 @@
       "event_name": "England tour of South Africa, 2026-27",
       "language": "English",
       "startTime": "01:30:00 PM 26-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251689,
-      "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Seven Rings vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
@@ -476,26 +438,6 @@
       }
     },
     {
-      "match_id": 4251693,
-      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Blue Star vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 29-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4251694,
       "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
       "match_name": "ACME vs Fortune",
@@ -656,26 +598,6 @@
       }
     },
     {
-      "match_id": 4251696,
-      "title": "Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Citizens Bank vs Fortune",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 31-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
       "match_id": 4249886,
       "title": "Central Coast Mariners vs Melbourne City (A-League 2026-27)",
       "match_name": "Central Coast Mariners vs Melbourne City",
@@ -724,6 +646,26 @@
       "event_name": "ATP 250 - Brisbane 2027",
       "language": "English",
       "startTime": "03:00:00 PM 04-01-2027",
+      "status": "UPCOMING",
+      "stream_url": "",
+      "streams": {
+        "primary": null,
+        "fancode_cdn": null,
+        "fancode_bd_cdn": null,
+        "fancode_np_cdn": null,
+        "fancode_lk_cdn": null,
+        "backup": {}
+      }
+    },
+    {
+      "match_id": 4251728,
+      "title": "ATP 250 - Hong Kong vs Hong Kong (ATP 250 - Hong Kong 2027)",
+      "match_name": "ATP 250 - Hong Kong",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Default_Tennis-old.jpg",
+      "event_category": "Tennis",
+      "event_name": "ATP 250 - Hong Kong 2027",
+      "language": "English",
+      "startTime": "08:30:00 PM 04-01-2027",
       "status": "UPCOMING",
       "stream_url": "",
       "streams": {
