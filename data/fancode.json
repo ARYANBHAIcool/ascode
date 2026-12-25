@@ -3,12 +3,12 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/25/2026, 1:13:33 PM IST",
+  "last_updated": "12/25/2026, 4:24:10 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 37,
+  "total_matches": 38,
   "live_matches": 0,
   "matches": [
     {
@@ -21,35 +21,7 @@
       "language": "English",
       "startTime": "05:00:00 AM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
-    },
-    {
-      "match_id": 4251688,
-      "title": "Walton vs Blue Star (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Walton vs Blue Star",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "05:30:00 PM 25-12-2026",
-      "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251278,
@@ -61,15 +33,7 @@
       "language": "English",
       "startTime": "12:35:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251129,
@@ -81,15 +45,19 @@
       "language": "English",
       "startTime": "01:30:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251688,
+      "title": "Walton vs Blue Star (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Walton vs Blue Star",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "05:30:00 PM 25-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
     },
     {
       "match_id": 4251279,
@@ -101,15 +69,7 @@
       "language": "English",
       "startTime": "03:45:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251689,
@@ -121,15 +81,7 @@
       "language": "English",
       "startTime": "12:00:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251690,
@@ -141,15 +93,7 @@
       "language": "English",
       "startTime": "05:30:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4250031,
@@ -161,15 +105,7 @@
       "language": "English",
       "startTime": "06:00:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4250032,
@@ -181,15 +117,7 @@
       "language": "English",
       "startTime": "08:30:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249880,
@@ -201,15 +129,7 @@
       "language": "English",
       "startTime": "02:10:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249808,
@@ -221,15 +141,7 @@
       "language": "English",
       "startTime": "08:30:00 PM 26-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251280,
@@ -241,15 +153,7 @@
       "language": "English",
       "startTime": "01:45:00 PM 27-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249881,
@@ -261,15 +165,7 @@
       "language": "English",
       "startTime": "12:30:00 PM 27-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249882,
@@ -281,15 +177,7 @@
       "language": "English",
       "startTime": "02:30:00 PM 27-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4248716,
@@ -301,15 +189,7 @@
       "language": "English",
       "startTime": "09:30:00 PM 27-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251246,
@@ -321,15 +201,7 @@
       "language": "English",
       "startTime": "11:30:00 PM 27-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251247,
@@ -341,15 +213,7 @@
       "language": "English",
       "startTime": "01:30:00 AM 28-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251281,
@@ -361,15 +225,7 @@
       "language": "English",
       "startTime": "01:45:00 PM 28-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251691,
@@ -381,15 +237,7 @@
       "language": "English",
       "startTime": "12:00:00 PM 28-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251692,
@@ -401,15 +249,7 @@
       "language": "English",
       "startTime": "05:30:00 PM 28-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249883,
@@ -421,15 +261,7 @@
       "language": "English",
       "startTime": "01:30:00 PM 28-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251282,
@@ -441,15 +273,7 @@
       "language": "English",
       "startTime": "01:45:00 PM 29-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251693,
@@ -461,15 +285,7 @@
       "language": "English",
       "startTime": "12:00:00 PM 29-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251694,
@@ -481,15 +297,7 @@
       "language": "English",
       "startTime": "05:30:00 PM 29-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249884,
@@ -501,15 +309,7 @@
       "language": "English",
       "startTime": "02:15:00 PM 29-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4250033,
@@ -521,15 +321,7 @@
       "language": "English",
       "startTime": "11:30:00 PM 29-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4250034,
@@ -541,15 +333,7 @@
       "language": "English",
       "startTime": "01:45:00 AM 30-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251283,
@@ -561,15 +345,7 @@
       "language": "English",
       "startTime": "01:45:00 PM 30-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251695,
@@ -581,15 +357,7 @@
       "language": "English",
       "startTime": "05:30:00 PM 30-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249885,
@@ -601,15 +369,7 @@
       "language": "English",
       "startTime": "02:10:00 PM 30-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251284,
@@ -621,15 +381,7 @@
       "language": "English",
       "startTime": "01:45:00 PM 31-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251696,
@@ -641,15 +393,7 @@
       "language": "English",
       "startTime": "12:00:00 PM 31-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251697,
@@ -661,15 +405,7 @@
       "language": "English",
       "startTime": "05:30:00 PM 31-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4249886,
@@ -681,15 +417,7 @@
       "language": "English",
       "startTime": "01:30:00 PM 31-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251006,
@@ -701,15 +429,7 @@
       "language": "English",
       "startTime": "10:30:00 PM 31-12-2026",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
       "match_id": 4251285,
@@ -721,35 +441,31 @@
       "language": "English",
       "startTime": "10:30:00 AM 01-01-2027",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
     },
     {
-      "match_id": 4249887,
-      "title": "Auckland vs Adelaide United (A-League 2026-27)",
-      "match_name": "Auckland vs Adelaide United",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
+      "match_id": 4251286,
+      "title": "Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27)",
+      "match_name": "Brisbane Heat vs Hobart Hurricanes",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
+      "event_category": "Cricket",
+      "event_name": "Big Bash League, 2026-27",
       "language": "English",
-      "startTime": "09:30:00 AM 01-01-2027",
+      "startTime": "01:45:00 PM 01-01-2027",
       "status": "UPCOMING",
-      "stream_url": "",
-      "streams": {
-        "primary": null,
-        "fancode_cdn": null,
-        "fancode_bd_cdn": null,
-        "fancode_np_cdn": null,
-        "fancode_lk_cdn": null,
-        "backup": {}
-      }
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251698,
+      "title": "Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Citizens Bank vs Walton",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "01:15:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
     }
   ]
 }
