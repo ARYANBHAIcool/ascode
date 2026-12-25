@@ -3,37 +3,14 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/25/2026, 8:45:17 PM IST",
+  "last_updated": "12/25/2026, 11:01:37 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 35,
-  "live_matches": 1,
+  "total_matches": 38,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "4251688",
-      "match_name": "Walton Vs Blue Star [English]",
-      "title": "Walton Vs Blue Star [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251688_53196_WAL_BLS_fc-App.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Fortune",
-      "team_2": "Blue Star"
-    },
     {
       "match_id": 4250961,
       "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
@@ -91,6 +68,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "12:00:00 PM 26-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251690,
+      "title": "Fortune vs Blue Star (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Fortune vs Blue Star",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "05:30:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -275,6 +264,18 @@
       "stream_url": ""
     },
     {
+      "match_id": 4251693,
+      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Blue Star vs Citizens Bank",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "12:00:00 PM 29-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
       "match_id": 4251694,
       "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
       "match_name": "ACME vs Fortune",
@@ -383,6 +384,18 @@
       "stream_url": ""
     },
     {
+      "match_id": 4251697,
+      "title": "Blue Star vs ACME (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Blue Star vs ACME",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "05:30:00 PM 31-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
       "match_id": 4249886,
       "title": "Central Coast Mariners vs Melbourne City (A-League 2026-27)",
       "match_name": "Central Coast Mariners vs Melbourne City",
@@ -439,6 +452,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "01:15:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249887,
+      "title": "Auckland vs Adelaide United (A-League 2026-27)",
+      "match_name": "Auckland vs Adelaide United",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "09:30:00 AM 01-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
