@@ -1,13 +1,11 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/26/2026, 2:24:27 PM IST
+# Verified: 12/26/2026, 7:11:43 PM IST
 
-#EXTINF:-1 tvg-id="4251278" tvg-name="Sydney Sixers Vs Brisbane Heat [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251278_53175_SIX_HEA_fc-app_1797426127790.jpg" tvg-language="English" group-title="Cricket",ENG | Sydney Sixers Vs Brisbane Heat [English]
-https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251129" tvg-name="South Africa Vs England [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs England [English]
-https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251689" tvg-name="Seven Rings Vs Citizens Bank [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Seven Rings Vs Citizens Bank [English]
-https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Citizens Bank Vs Acme [English]
-https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251279" tvg-name="Melbourne Stars Vs Perth Scorchers [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251279_53175_SCO_STA_fc-app_1797426126958.jpg" tvg-language="English" group-title="Cricket",ENG | Melbourne Stars Vs Perth Scorchers [English]
+https://in-mc-vod.fancode.com/mumbai/4251279_english_hls_ff4e677bf359904_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251690" tvg-name="Fortune Vs Blue Star [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Fortune Vs Blue Star [English]
+https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250031" tvg-name="Sheffield United F.c. Vs Middlesbrough F.c. [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250031_52993_SHF_MIDD_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Sheffield United F.c. Vs Middlesbrough F.c. [English]
+https://in-mc-vod.fancode.com/mumbai/4250031_english_hls_7ae129262d71415_1ta-di_h264/index.m3u8
