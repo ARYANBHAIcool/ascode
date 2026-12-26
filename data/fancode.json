@@ -3,14 +3,35 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/27/2026, 3:47:15 AM IST",
+  "last_updated": "12/27/2026, 4:37:13 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 34,
-  "live_matches": 0,
+  "total_matches": 35,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "4250961",
+      "match_name": "Australia Vs New Zealand [English]",
+      "title": "Australia Vs New Zealand [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
     {
       "match_id": 4251280,
       "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
