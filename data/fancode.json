@@ -3,81 +3,14 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/26/2026, 9:08:43 PM IST",
+  "last_updated": "12/26/2026, 11:57:37 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 30,
-  "live_matches": 3,
+  "total_matches": 34,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "4251690",
-      "match_name": "Fortune Vs Blue Star [English]",
-      "title": "Fortune Vs Blue Star [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251690_53196_FRT_BLS_fc-App.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Blue Star",
-      "team_2": "Citizens Bank"
-    },
-    {
-      "match_id": "4250032",
-      "match_name": "Blackburn Rovers F.c. Vs Birmingham City F.c. [English]",
-      "title": "Blackburn Rovers F.c. Vs Birmingham City F.c. [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250032_52993_BLK_BIR_fc-web.jpg",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250032_english_hls_b7466131379173_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250032_english_hls_b7466131379173_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Wrexham A.F.C.",
-      "team_2": "Blackburn Rovers F.C."
-    },
-    {
-      "match_id": "4249808",
-      "match_name": "Peterborough United Vs Wycombe Wanderers [English]",
-      "title": "Peterborough United Vs Wycombe Wanderers [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4249808_english_hls_da46e3f2be75131_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
     {
       "match_id": 4251280,
       "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
@@ -139,18 +72,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251247,
-      "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
-      "match_name": "JUP vs LA",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
-      "event_category": "Golf",
-      "event_name": "TGL Season 3",
-      "language": "English",
-      "startTime": "01:30:00 AM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251281,
       "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
       "match_name": "Brisbane Heat vs Adelaide Strikers",
@@ -171,6 +92,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "12:00:00 PM 28-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251247,
+      "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
+      "match_name": "JUP vs LA",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
+      "event_category": "Golf",
+      "event_name": "TGL Season 3",
+      "language": "English",
+      "startTime": "01:30:00 AM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -211,6 +144,18 @@
       "stream_url": ""
     },
     {
+      "match_id": 4251693,
+      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Blue Star vs Citizens Bank",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "12:00:00 PM 29-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
       "match_id": 4251694,
       "title": "ACME vs Fortune (BCB D3 Trophy T20 2026-27)",
       "match_name": "ACME vs Fortune",
@@ -231,6 +176,18 @@
       "event_name": "A-League 2026-27",
       "language": "English",
       "startTime": "02:15:00 PM 29-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4250033,
+      "title": "Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
+      "match_name": "Wrexham A.F.C. vs Blackburn Rovers F.C.",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
+      "event_category": "Football",
+      "event_name": "EFL Championship 2026-27",
+      "language": "English",
+      "startTime": "11:30:00 PM 29-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -303,6 +260,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "12:00:00 PM 31-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251697,
+      "title": "Blue Star vs ACME (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Blue Star vs ACME",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251697_53196_ACM_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "05:30:00 PM 31-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -399,6 +368,54 @@
       "event_name": "EFL Championship 2026-27",
       "language": "English",
       "startTime": "06:00:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251699,
+      "title": "Seven Rings vs Blue Star (BCB D3 Trophy T20 2026-27)",
+      "match_name": "Seven Rings vs Blue Star",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-Web.jpg",
+      "event_category": "Cricket",
+      "event_name": "BCB D3 Trophy T20 2026-27",
+      "language": "English",
+      "startTime": "06:15:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251008,
+      "title": "Neom SC vs Al-Ahli Saudi FC (Roshn Saudi League 2026-2027)",
+      "match_name": "Neom SC vs Al-Ahli Saudi FC",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-Web_1795077036378.png",
+      "event_category": "Football",
+      "event_name": "Roshn Saudi League 2026-2027",
+      "language": "English",
+      "startTime": "07:30:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4250036,
+      "title": "Wrexham A.F.C. vs Bolton Wanderers (EFL Championship 2026-27)",
+      "match_name": "Wrexham A.F.C. vs Bolton Wanderers",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250036_52993_WRX_BOL_fc-web.jpg",
+      "event_category": "Football",
+      "event_name": "EFL Championship 2026-27",
+      "language": "English",
+      "startTime": "08:30:00 PM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4250004,
+      "title": "Accrington Stanley vs Shrewsbury Town (League Two 2026-27)",
+      "match_name": "Accrington Stanley vs Shrewsbury Town",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/Mini_Match_Card-2.png",
+      "event_category": "Football",
+      "event_name": "League Two 2026-27",
+      "language": "English",
+      "startTime": "08:30:00 PM 01-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
