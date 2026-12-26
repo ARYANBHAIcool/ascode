@@ -3,34 +3,47 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/26/2026, 7:52:13 AM IST",
+  "last_updated": "12/26/2026, 12:06:05 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 38,
-  "live_matches": 1,
+  "total_matches": 33,
+  "live_matches": 2,
   "matches": [
     {
-      "match_id": "4250961",
-      "match_name": "Australia Vs New Zealand [English]",
-      "title": "Australia Vs New Zealand [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "match_id": "4251689",
+      "match_name": "Seven Rings Vs Citizens Bank [English]",
+      "title": "Seven Rings Vs Citizens Bank [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-App.jpg",
       "language": "English",
       "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Cricket",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251689_english_hls_7fd3c2e96863079_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
         "fancode_lk_cdn": "",
         "backup": {}
       },
-      "auto_streams": {}
+      "auto_streams": {},
+      "team_1": "Fortune",
+      "team_2": "Seven Rings"
+    },
+    {
+      "match_id": "4251687",
+      "match_name": "Citizens Bank Vs Acme [English]",
+      "title": "Citizens Bank Vs Acme [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now"
     },
     {
       "match_id": 4251278,
@@ -65,18 +78,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "03:45:00 PM 26-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251689,
-      "title": "Seven Rings vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Seven Rings vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251689_53196_SER_CIB_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -129,18 +130,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4249880,
-      "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
-      "match_name": "Western Sydney Wanderers vs Newcastle Jets",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "02:10:00 PM 26-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251280,
       "title": "Sydney Thunder vs Melbourne Renegades (Big Bash League, 2026-27)",
       "match_name": "Sydney Thunder vs Melbourne Renegades",
@@ -149,6 +138,18 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 27-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249880,
+      "title": "Western Sydney Wanderers vs Newcastle Jets (A-League 2026-27)",
+      "match_name": "Western Sydney Wanderers vs Newcastle Jets",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249880_53101_SYW_NJ_fc-Web_1792223294397.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "02:10:00 PM 26-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -237,18 +238,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251692,
-      "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Fortune vs Seven Rings",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251692_53196_FRT_SER_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "05:30:00 PM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4249883,
       "title": "Sydney FC vs Macarthur (A-League 2026-27)",
       "match_name": "Sydney FC vs Macarthur",
@@ -269,18 +258,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 29-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251693,
-      "title": "Blue Star vs Citizens Bank (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Blue Star vs Citizens Bank",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251693_53196_CIB_BLS_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 29-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -345,18 +322,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251695,
-      "title": "Seven Rings vs Walton (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Seven Rings vs Walton",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251695_53196_SER_WAL_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "05:30:00 PM 30-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4249885,
       "title": "Brisbane Roar vs Perth Glory (A-League 2026-27)",
       "match_name": "Brisbane Roar vs Perth Glory",
@@ -377,18 +342,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 31-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251696,
-      "title": "Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Citizens Bank vs Fortune",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "12:00:00 PM 31-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -449,18 +402,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251698,
-      "title": "Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Citizens Bank vs Walton",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "01:15:00 PM 01-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
