@@ -3,7 +3,7 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/28/2026, 12:55:18 AM IST",
+  "last_updated": "12/28/2026, 2:33:42 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -12,18 +12,18 @@
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "4251246",
-      "match_name": "Bos Vs Det [English]",
-      "title": "Bos Vs Det [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-App.png",
+      "match_id": "4251247",
+      "match_name": "Jup Vs La [English]",
+      "title": "Jup Vs La [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-App.png",
       "language": "English",
       "event_category": "Golf",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251246_english_hls_6152809c8d45387_2ta-di_h264/index.m3u8",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251247_english_hls_c93d0c62fd97135_2ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
       "event_name": "Golf",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251246_english_hls_6152809c8d45387_2ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251247_english_hls_c93d0c62fd97135_2ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -65,18 +65,6 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "05:30:00 PM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251247,
-      "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
-      "match_name": "JUP vs LA",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
-      "event_category": "Golf",
-      "event_name": "TGL Season 3",
-      "language": "English",
-      "startTime": "01:30:00 AM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -437,6 +425,18 @@
       "event_name": "A-League 2026-27",
       "language": "English",
       "startTime": "02:15:00 PM 02-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4247743,
+      "title": "Rayo Vallecano vs Atletico de Madrid (LALIGA 2026-27)",
+      "match_name": "Rayo Vallecano vs Atletico de Madrid",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-Web.png",
+      "event_category": "Football",
+      "event_name": "LALIGA 2026-27",
+      "language": "English",
+      "startTime": "06:30:00 PM 02-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
