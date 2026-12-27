@@ -3,7 +3,7 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/27/2026, 7:10:38 AM IST",
+  "last_updated": "12/27/2026, 8:06:01 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
@@ -69,18 +69,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4249882,
-      "title": "Adelaide United vs Central Coast Mariners (A-League 2026-27)",
-      "match_name": "Adelaide United vs Central Coast Mariners",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "02:30:00 PM 27-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251281,
       "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
       "match_name": "Brisbane Heat vs Adelaide Strikers",
@@ -89,6 +77,18 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 28-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249882,
+      "title": "Adelaide United vs Central Coast Mariners (A-League 2026-27)",
+      "match_name": "Adelaide United vs Central Coast Mariners",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249882_53101_ADL_CCM_fc-Web_1792223294390.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "02:30:00 PM 27-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -117,18 +117,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251247,
-      "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
-      "match_name": "JUP vs LA",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
-      "event_category": "Golf",
-      "event_name": "TGL Season 3",
-      "language": "English",
-      "startTime": "01:30:00 AM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251692,
       "title": "Fortune vs Seven Rings (BCB D3 Trophy T20 2026-27)",
       "match_name": "Fortune vs Seven Rings",
@@ -137,6 +125,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "05:30:00 PM 28-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251247,
+      "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
+      "match_name": "JUP vs LA",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251247_53173_TGL_LOC_FC-Web.png",
+      "event_category": "Golf",
+      "event_name": "TGL Season 3",
+      "language": "English",
+      "startTime": "01:30:00 AM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
