@@ -3,14 +3,35 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/27/2026, 10:04:23 PM IST",
+  "last_updated": "12/28/2026, 12:55:18 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 34,
-  "live_matches": 0,
+  "total_matches": 35,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "4251246",
+      "match_name": "Bos Vs Det [English]",
+      "title": "Bos Vs Det [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-App.png",
+      "language": "English",
+      "event_category": "Golf",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251246_english_hls_6152809c8d45387_2ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Golf",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251246_english_hls_6152809c8d45387_2ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
     {
       "match_id": 4251281,
       "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
@@ -48,30 +69,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4249883,
-      "title": "Sydney FC vs Macarthur (A-League 2026-27)",
-      "match_name": "Sydney FC vs Macarthur",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 PM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251246,
-      "title": "BOS vs DET vs  SoFi Center, Florida (TGL Season 3)",
-      "match_name": "BOS vs DET",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251246_53173_TGL_LOC_FC-Web.png",
-      "event_category": "Golf",
-      "event_name": "TGL Season 3",
-      "language": "English",
-      "startTime": "11:30:00 PM 27-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251247,
       "title": "JUP vs LA vs SoFi Center, Florida (TGL Season 3)",
       "match_name": "JUP vs LA",
@@ -80,6 +77,18 @@
       "event_name": "TGL Season 3",
       "language": "English",
       "startTime": "01:30:00 AM 28-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249883,
+      "title": "Sydney FC vs Macarthur (A-League 2026-27)",
+      "match_name": "Sydney FC vs Macarthur",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249883_53101_SYD_MAC_fc-Web_1792223293132.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "01:30:00 PM 28-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -416,6 +425,18 @@
       "event_name": "A-League 2026-27",
       "language": "English",
       "startTime": "09:30:00 AM 02-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249890,
+      "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
+      "match_name": "Sydney FC vs Brisbane Roar",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "02:15:00 PM 02-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
