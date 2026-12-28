@@ -2,16 +2,19 @@ name: Auto-Sync FanCode Feeds
 
 on:
   schedule:
-    # Staggered schedules to avoid GitHub Actions runner queue stalls; change-gated commits prevent spam
     - cron: '*/10 * * * *'
-    - cron: '4,14,24,34,44,54 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [sync-fancode, refresh, ping]
 
+concurrency:
+  group: sync-fancode
+  cancel-in-progress: true
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: write
 
@@ -19,24 +22,28 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 10
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
 
       - name: Run FanCode Sync
         run: node scripts/sync_fancode.js
 
       - name: Commit & Push Changes
         shell: bash
+        env:
+          REPO_OWNER: ${{ github.repository_owner }}
         run: |
-          git config --global user.name "ARYANBHAIcool"
-          git config --global user.email "kingaryan69and@gmail.com"
-
-          git fetch origin main
-          git rebase -X theirs origin/main || git rebase --abort || true
+          if [ "$REPO_OWNER" = "ARYANBHAIcool" ]; then
+            git config --global user.name "ARYANBHAIcool"
+            git config --global user.email "kingaryan69and@gmail.com"
+          else
+            git config --global user.name "Aryan Kumar Singh"
+            git config --global user.email "mearyankumarsingh@gmail.com"
+          fi
 
           git add data/fancode.m3u data/fancode.json
 
@@ -44,14 +51,17 @@ jobs:
             TIMESTAMP=$(date -u +"%d/%m/%Y, %I:%M:%S %p UTC")
             git commit -m "📡 refreshed playlist @ ${TIMESTAMP} • Catch the thrill live! ⚡" || true
             for attempt in 1 2 3; do
+              git fetch origin main || true
+              git rebase -X theirs origin/main || git rebase --abort || true
               if git push origin main; then
                 echo "Successfully pushed on attempt $attempt"
                 break
               fi
-              echo "Push attempt $attempt failed, rebasing..."
-              git fetch origin main
-              git rebase -X theirs origin/main || git rebase --abort || true
+              echo "Push attempt $attempt failed, retrying..."
               sleep 2
+              if [ "$attempt" -eq 3 ]; then
+                echo "Push skipped after 3 attempts; will retry on next cycle."
+              fi
             done
           else
             echo "Feeds are already completely up to date."
