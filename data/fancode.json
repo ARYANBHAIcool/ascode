@@ -3,13 +3,13 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/28/2026, 1:28:09 PM IST",
+  "last_updated": "12/28/2026, 3:58:34 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 35,
-  "live_matches": 2,
+  "total_matches": 33,
+  "live_matches": 3,
   "matches": [
     {
       "match_id": "4251129",
@@ -33,6 +33,29 @@
       "auto_streams": {}
     },
     {
+      "match_id": "4251281",
+      "match_name": "Brisbane Heat Vs Adelaide Strikers [English]",
+      "title": "Brisbane Heat Vs Adelaide Strikers [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-app_1797426127631.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251281_english_hls_3e3c28e3f233030_7ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251281_english_hls_3e3c28e3f233030_7ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "team_1": "Adelaide Strikers",
+      "team_2": "Melbourne Stars"
+    },
+    {
       "match_id": "4251691",
       "match_name": "Acme Vs Walton [English]",
       "title": "Acme Vs Walton [English]",
@@ -52,18 +75,6 @@
         "backup": {}
       },
       "auto_streams": {}
-    },
-    {
-      "match_id": 4251281,
-      "title": "Brisbane Heat vs Adelaide Strikers (Big Bash League, 2026-27)",
-      "match_name": "Brisbane Heat vs Adelaide Strikers",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251281_53175_HEA_STR_fc-web_1797426126262.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 28-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
     },
     {
       "match_id": 4251692,
@@ -186,18 +197,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251284,
-      "title": "Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27)",
-      "match_name": "Adelaide Strikers vs Melbourne Stars",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 31-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251696,
       "title": "Citizens Bank vs Fortune (BCB D3 Trophy T20 2026-27)",
       "match_name": "Citizens Bank vs Fortune",
@@ -254,18 +253,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "10:30:00 AM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251286,
-      "title": "Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27)",
-      "match_name": "Brisbane Heat vs Hobart Hurricanes",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 01-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
