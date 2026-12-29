@@ -3,71 +3,27 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "12/29/2026, 5:09:17 PM IST",
+  "last_updated": "12/30/2026, 12:38:47 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
   "total_matches": 35,
-  "live_matches": 3,
+  "live_matches": 1,
   "matches": [
     {
-      "match_id": "4251129",
-      "match_name": "South Africa Vs England [English]",
-      "title": "South Africa Vs England [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "match_id": "4250033",
+      "match_name": "Wrexham A.f.c. Vs Blackburn Rovers F.c. [English]",
+      "title": "Wrexham A.f.c. Vs Blackburn Rovers F.c. [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
       "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
+      "event_category": "Football",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250033_english_hls_c3790a1cf735830_1ta-di_h264/index.m3u8",
       "status": "LIVE",
       "startTime": "Live Now",
-      "event_name": "Cricket",
+      "event_name": "Football",
       "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
-    {
-      "match_id": "4251282",
-      "match_name": "Melbourne Stars Vs Hobart Hurricanes [English]",
-      "title": "Melbourne Stars Vs Hobart Hurricanes [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-app_1797426126876.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {},
-      "team_1": "Adelaide Strikers",
-      "team_2": "Melbourne Stars"
-    },
-    {
-      "match_id": "4251694",
-      "match_name": "Acme Vs Fortune [English]",
-      "title": "Acme Vs Fortune [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-App.jpg",
-      "language": "English",
-      "event_category": "Cricket",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251694_english_hls_5d823433804488_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Cricket",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251694_english_hls_5d823433804488_1ta-di_h264/index.m3u8",
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4250033_english_hls_c3790a1cf735830_1ta-di_h264/index.m3u8",
         "fancode_cdn": "",
         "fancode_bd_cdn": "",
         "fancode_np_cdn": "",
@@ -85,18 +41,6 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "01:45:00 PM 30-12-2026",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4250033,
-      "title": "Wrexham A.F.C. vs Blackburn Rovers F.C. (EFL Championship 2026-27)",
-      "match_name": "Wrexham A.F.C. vs Blackburn Rovers F.C.",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg",
-      "event_category": "Football",
-      "event_name": "EFL Championship 2026-27",
-      "language": "English",
-      "startTime": "11:30:00 PM 29-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -133,6 +77,18 @@
       "event_name": "A-League 2026-27",
       "language": "English",
       "startTime": "02:10:00 PM 30-12-2026",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251284,
+      "title": "Adelaide Strikers vs Melbourne Stars (Big Bash League, 2026-27)",
+      "match_name": "Adelaide Strikers vs Melbourne Stars",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-web_1797426126390.jpg",
+      "event_category": "Cricket",
+      "event_name": "Big Bash League, 2026-27",
+      "language": "English",
+      "startTime": "01:45:00 PM 31-12-2026",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -193,6 +149,18 @@
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
       "startTime": "10:30:00 AM 01-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251286,
+      "title": "Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27)",
+      "match_name": "Brisbane Heat vs Hobart Hurricanes",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
+      "event_category": "Cricket",
+      "event_name": "Big Bash League, 2026-27",
+      "language": "English",
+      "startTime": "01:45:00 PM 01-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -457,6 +425,18 @@
       "event_name": "BCB D3 Trophy T20 2026-27",
       "language": "English",
       "startTime": "12:00:00 PM 03-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251130,
+      "title": "South Africa vs England (England tour of South Africa, 2026-27)",
+      "match_name": "South Africa vs England",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "event_category": "Cricket",
+      "event_name": "England tour of South Africa, 2026-27",
+      "language": "English",
+      "startTime": "02:00:00 PM 03-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }

@@ -1,11 +1,7 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/29/2026, 5:09:17 PM IST
+# Verified: 12/30/2026, 12:38:47 AM IST
 
-#EXTINF:-1 tvg-id="4251129" tvg-name="South Africa Vs England [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Cricket",ENG | South Africa Vs England [English]
-https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251282" tvg-name="Melbourne Stars Vs Hobart Hurricanes [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251282_53175_HUR_STA_fc-app_1797426126876.jpg" tvg-language="English" group-title="Cricket",ENG | Melbourne Stars Vs Hobart Hurricanes [English]
-https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-id="4251694" tvg-name="Acme Vs Fortune [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251694_53196_ACM_FRT_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Acme Vs Fortune [English]
-https://in-mc-vod.fancode.com/mumbai/4251694_english_hls_5d823433804488_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4250033" tvg-name="Wrexham A.f.c. Vs Blackburn Rovers F.c. [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250033_52993_WRX_BLK_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Wrexham A.f.c. Vs Blackburn Rovers F.c. [English]
+https://in-mc-vod.fancode.com/mumbai/4250033_english_hls_c3790a1cf735830_1ta-di_h264/index.m3u8
