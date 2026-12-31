@@ -1,5 +1,13 @@
 #EXTM3U
 # ✦ HEAVEN STREAMS • FANCODE PRO LIVE HUB ✦
 # Official Telegram: https://t.me/HavenStreams
-# Verified: 12/31/2026, 7:22:05 AM IST
+# Verified: 12/31/2026, 2:26:59 PM IST
 
+#EXTINF:-1 tvg-id="4251284" tvg-name="Adelaide Strikers Vs Melbourne Stars [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251284_53175_STR_STA_fc-app_1797426128015.jpg" tvg-language="English" group-title="Cricket",ENG | Adelaide Strikers Vs Melbourne Stars [English]
+https://in-mc-vod.fancode.com/mumbai/4251284_english_hls_aabfe3315495512_7ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251696" tvg-name="Citizens Bank Vs Fortune [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251696_53196_CIB_FRT_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Citizens Bank Vs Fortune [English]
+https://in-mc-vod.fancode.com/mumbai/4251696_english_hls_33af64d1cb58752_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Citizens Bank Vs Acme [English]
+https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4249886" tvg-name="Central Coast Mariners Vs Melbourne City [English]" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg" tvg-language="English" group-title="Football",ENG | Central Coast Mariners Vs Melbourne City [English]
+https://in-mc-vod.fancode.com/mumbai/4249886_english_hls_a67bcd87ce52054_1ta-di_h264/index.m3u8
