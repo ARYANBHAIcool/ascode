@@ -3,47 +3,78 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "1/1/2027, 8:42:40 AM IST",
+  "last_updated": "1/1/2027, 4:49:30 PM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
-  "total_matches": 39,
-  "live_matches": 0,
+  "total_matches": 38,
+  "live_matches": 3,
   "matches": [
     {
-      "match_id": 4251285,
-      "title": "Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27)",
-      "match_name": "Melbourne Renegades vs Sydney Sixers",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-web_1797426126522.jpg",
+      "match_id": "4251286",
+      "match_name": "Hobart Hurricanes Vs Brisbane Heat [English]",
+      "title": "Hobart Hurricanes Vs Brisbane Heat [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-app_1797426127823.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {},
+      "team_1": "Perth Scorchers",
+      "team_2": "Brisbane Heat"
+    },
+    {
+      "match_id": "4251698",
+      "match_name": "Citizens Bank Vs Walton [English]",
+      "title": "Citizens Bank Vs Walton [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now",
+      "event_name": "Cricket",
+      "streams": {
+        "primary": "https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {}
+      },
+      "auto_streams": {}
+    },
+    {
+      "match_id": "4251687",
+      "match_name": "Citizens Bank Vs Acme [English]",
+      "title": "Citizens Bank Vs Acme [English]",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg",
+      "language": "English",
+      "event_category": "Cricket",
+      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8",
+      "status": "LIVE",
+      "startTime": "Live Now"
+    },
+    {
+      "match_id": 4251287,
+      "title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
+      "match_name": "Sydney Thunder vs Perth Scorchers",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
       "event_category": "Cricket",
       "event_name": "Big Bash League, 2026-27",
       "language": "English",
-      "startTime": "10:30:00 AM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251286,
-      "title": "Brisbane Heat vs Hobart Hurricanes (Big Bash League, 2026-27)",
-      "match_name": "Brisbane Heat vs Hobart Hurricanes",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251698,
-      "title": "Citizens Bank vs Walton (BCB D3 Trophy T20 2026-27)",
-      "match_name": "Citizens Bank vs Walton",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
-      "event_category": "Cricket",
-      "event_name": "BCB D3 Trophy T20 2026-27",
-      "language": "English",
-      "startTime": "01:15:00 PM 01-01-2027",
+      "startTime": "01:45:00 PM 02-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -132,54 +163,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4249887,
-      "title": "Auckland vs Adelaide United (A-League 2026-27)",
-      "match_name": "Auckland vs Adelaide United",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "09:30:00 AM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4251287,
-      "title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
-      "match_name": "Sydney Thunder vs Perth Scorchers",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-web_1797426127829.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
-      "language": "English",
-      "startTime": "01:45:00 PM 02-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4249888,
-      "title": "Western Sydney Wanderers vs Macarthur (A-League 2026-27)",
-      "match_name": "Western Sydney Wanderers vs Macarthur",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "01:30:00 PM 01-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
-      "match_id": 4249889,
-      "title": "Wellington Phoenix vs Newcastle Jets (A-League 2026-27)",
-      "match_name": "Wellington Phoenix vs Newcastle Jets",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "09:30:00 AM 02-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4247743,
       "title": "Rayo Vallecano vs Atletico de Madrid (LALIGA 2026-27)",
       "match_name": "Rayo Vallecano vs Atletico de Madrid",
@@ -192,18 +175,6 @@
       "stream_url": ""
     },
     {
-      "match_id": 4249890,
-      "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
-      "match_name": "Sydney FC vs Brisbane Roar",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
-      "event_category": "Football",
-      "event_name": "A-League 2026-27",
-      "language": "English",
-      "startTime": "02:15:00 PM 02-01-2027",
-      "status": "UPCOMING",
-      "stream_url": ""
-    },
-    {
       "match_id": 4251011,
       "title": "Diriyah vs Al-Shabab FC (Roshn Saudi League 2026-2027)",
       "match_name": "Diriyah vs Al-Shabab FC",
@@ -212,6 +183,18 @@
       "event_name": "Roshn Saudi League 2026-2027",
       "language": "English",
       "startTime": "08:25:00 PM 02-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249889,
+      "title": "Wellington Phoenix vs Newcastle Jets (A-League 2026-27)",
+      "match_name": "Wellington Phoenix vs Newcastle Jets",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249889_53101_WEL_NJ_fc-Web_1792223292705.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "09:30:00 AM 02-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -236,6 +219,18 @@
       "event_name": "Roshn Saudi League 2026-2027",
       "language": "English",
       "startTime": "10:00:00 PM 02-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249890,
+      "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
+      "match_name": "Sydney FC vs Brisbane Roar",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
+      "event_category": "Football",
+      "event_name": "A-League 2026-27",
+      "language": "English",
+      "startTime": "02:15:00 PM 02-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     },
@@ -468,14 +463,26 @@
       "stream_url": ""
     },
     {
-      "match_id": 4251290,
-      "title": "Perth Scorchers vs Brisbane Heat (Big Bash League, 2026-27)",
-      "match_name": "Perth Scorchers vs Brisbane Heat",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251290_53175_SCO_HEA_fc-web_1797426126395.jpg",
-      "event_category": "Cricket",
-      "event_name": "Big Bash League, 2026-27",
+      "match_id": 4247738,
+      "title": "Real Betis vs Deportivo Alaves (LALIGA 2026-27)",
+      "match_name": "Real Betis vs Deportivo Alaves",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4247738_53004_RB_ALA_FC-Web.png",
+      "event_category": "Football",
+      "event_name": "LALIGA 2026-27",
       "language": "English",
-      "startTime": "03:45:00 PM 04-01-2027",
+      "startTime": "01:30:00 AM 05-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251643,
+      "title": "Leganes vs RC Celta Fortuna (LALIGA Hypermotion 2026-27)",
+      "match_name": "Leganes vs RC Celta Fortuna",
+      "src": "https://images.fancode.com/aig/match/v1797164445601/4251643_CASACARDS_APP.png",
+      "event_category": "Football",
+      "event_name": "LALIGA Hypermotion 2026-27",
+      "language": "English",
+      "startTime": "11:30:00 PM 04-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
