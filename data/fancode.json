@@ -3,56 +3,14 @@
   "Brand": "Heaven Streams",
   "Telegram": "https://t.me/HavenStreams",
   "name": "Heaven Streams FanCode Live API",
-  "last_updated": "1/2/2027, 12:26:02 AM IST",
+  "last_updated": "1/2/2027, 5:59:25 AM IST",
   "headers": {
     "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
     "Referer": "https://fancode.com/"
   },
   "total_matches": 38,
-  "live_matches": 2,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "4251009",
-      "match_name": "Al Nassr Fc Vs Al Hilal Sfc [English]",
-      "title": "Al Nassr Fc Vs Al Hilal Sfc [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4251009_53025_ANF_AHS_FC-App_1795077050693.png",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251009_english_hls_53d7f1a03421179_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4251009_english_hls_53d7f1a03421179_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
-    {
-      "match_id": "4250037",
-      "match_name": "Burnley Vs Sheffield United F.c. [English]",
-      "title": "Burnley Vs Sheffield United F.c. [English]",
-      "src": "https://www.fancode.com/skillup-uploads/cms-media/4250037_52993_BUR_SHF_fc-web.jpg",
-      "language": "English",
-      "event_category": "Football",
-      "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250037_english_hls_25870b387313744_1ta-di_h264/index.m3u8",
-      "status": "LIVE",
-      "startTime": "Live Now",
-      "event_name": "Football",
-      "streams": {
-        "primary": "https://in-mc-vod.fancode.com/mumbai/4250037_english_hls_25870b387313744_1ta-di_h264/index.m3u8",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {}
-      },
-      "auto_streams": {}
-    },
     {
       "match_id": 4251287,
       "title": "Sydney Thunder vs Perth Scorchers (Big Bash League, 2026-27)",
@@ -482,6 +440,30 @@
       "event_name": "Copa del Rey 2026-27",
       "language": "English",
       "startTime": "01:30:00 AM 06-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4249541,
+      "title": "Queensland Fire vs ACT Meteors (Women's National Cricket League, 2026-27)",
+      "match_name": "Queensland Fire vs ACT Meteors",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/4249541_53075_QUN-W_AM-W_fc-web.jpg",
+      "event_category": "Cricket",
+      "event_name": "Women's National Cricket League, 2026-27",
+      "language": "English",
+      "startTime": "05:00:00 AM 06-01-2027",
+      "status": "UPCOMING",
+      "stream_url": ""
+    },
+    {
+      "match_id": 4251729,
+      "title": "ATP 250 - Hong Kong vs Hong Kong (ATP 250 - Hong Kong 2027)",
+      "match_name": "ATP 250 - Hong Kong",
+      "src": "https://www.fancode.com/skillup-uploads/cms-media/ATP-250---Hong-Kong-Open_2026_FC-WEB.jpg",
+      "event_category": "Tennis",
+      "event_name": "ATP 250 - Hong Kong 2027",
+      "language": "English",
+      "startTime": "08:30:00 PM 05-01-2027",
       "status": "UPCOMING",
       "stream_url": ""
     }
